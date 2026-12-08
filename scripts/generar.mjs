@@ -24,8 +24,9 @@ function linea(p) {
 }
 
 const archivos = []; // {nombre, titulo, uso, items}
+// El conjunto de archivos es FIJO: siempre se generan los mismos nombres, aunque estén vacíos.
+// Así la selección de archivos que se hace una sola vez en Meta nunca queda desactualizada.
 function agregar(nombre, titulo, uso, items, nota = "") {
-  if (!items.length) return;
   archivos.push({ nombre, titulo, uso, nota, items: [...items].sort((a, b) => (a.precio ?? 1e12) - (b.precio ?? 1e12)) });
 }
 const de = (tipo) => propiedades.filter((p) => p.tipo === tipo);
@@ -61,10 +62,12 @@ for (const [t, tit, slug] of OTROS) agregar(`${slug}`, `${tit} en venta`, `Para 
 // --- por zona (las zonas con 8 o más propiedades tienen archivo propio) ---
 const zonas = new Map();
 for (const p of propiedades) { const z = zonaVista(p); (zonas.get(z) || zonas.set(z, []).get(z)).push(p); }
-const zonasGrandes = [...zonas.entries()].filter(([, l]) => l.length >= 8).sort((a, b) => b[1].length - a[1].length);
+// Zonas con archivo propio: lista FIJA (no cambia según la cantidad de propiedades). Cualquier otra zona va a "otras zonas".
+const ZONAS_FIJAS = ["Álamos (Pinamar)", "Centro (Pinamar)", "Costa Esmeralda", "El Salvaje · Chacras Marítimas (Villa Gesell)", "Mar de las Pampas", "Northbeach (Pinamar)", "Pinamar Norte (Pinamar)", "Pinamar", "Sur Playa (Pinamar)", "Valeria del Mar", "Villarobles"];
 const slugZona = (z) => norm(z).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const zonasGrandes = ZONAS_FIJAS.map((z) => [z, zonas.get(z) || []]);
 for (const [z, l] of zonasGrandes) agregar(`zona-${slugZona(z)}`, `Propiedades en venta en ${z}`, `Para preguntas sobre ${z}, de cualquier tipo.`, l);
-const chicas = [...zonas.entries()].filter(([, l]) => l.length < 8).flatMap(([, l]) => l);
+const chicas = [...zonas.entries()].filter(([z]) => !ZONAS_FIJAS.includes(z)).flatMap(([, l]) => l);
 agregar("zona-otras-zonas", "Propiedades en venta en otras zonas", "Zonas con pocas propiedades; cada línea indica la zona.", chicas, "Zonas con pocas propiedades; cada línea indica la zona.");
 
 // --- temáticos ---
@@ -77,10 +80,14 @@ agregar("tema-bajaron-de-precio", "Propiedades que bajaron de precio en los últ
 agregar("tema-nuevas", "Propiedades publicadas en los últimos 15 días", "Novedades recientes.", propiedades.filter((p) => p.alta && (hoyMs - Date.parse(p.alta)) / 864e5 <= 15), "Novedades recientes.");
 
 // --- escritura ---
+// Control: el conjunto de archivos tiene que ser siempre el mismo (si cambia, hay que volver a marcarlos en Meta).
+const ARCHIVOS_ESPERADOS = 47;
+if (archivos.length !== ARCHIVOS_ESPERADOS) throw new Error(`Se esperaban ${ARCHIVOS_ESPERADOS} archivos fijos y hay ${archivos.length}. No se modifica nada.`);
 fs.rmSync(DOCS, { recursive: true, force: true });
 fs.mkdirSync(DOCS, { recursive: true });
 const cab = (t, uso, n) => `${t}\nActualizado: ${generado} · ${n} propiedades\nCuándo usar este archivo: ${uso}\nCada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.\nLos precios están en dólares estadounidenses (USD) y pueden cambiar.\n\n`;
-for (const f of archivos) fs.writeFileSync(path.join(DOCS, `${f.nombre}.txt`), cab(f.titulo, f.uso, f.items.length) + f.items.map(linea).join("\n") + "\n");
+const VACIO = "Sin propiedades para este archivo en este momento. No ofrezcas nada de este archivo.";
+for (const f of archivos) fs.writeFileSync(path.join(DOCS, `${f.nombre}.txt`), cab(f.titulo, f.uso, f.items.length) + (f.items.length ? f.items.map(linea).join("\n") : VACIO) + "\n");
 const ordenTipos = ["casa", "departamento", "lote", "ph", "campo", "chacra", "local", "hotel", "fondo de comercio", "galpón", "depósito", "nave industrial"];
 const completo = [...propiedades].sort((a, b) => ordenTipos.indexOf(a.tipo) - ordenTipos.indexOf(b.tipo) || a.zona.localeCompare(b.zona) || (a.precio ?? 1e12) - (b.precio ?? 1e12));
 const detalle = (p) => [linea(p), p.servicios.length ? `  Servicios: ${p.servicios.join(", ")}` : null, p.destacados.length ? `  Características: ${p.destacados.join(", ")}` : null, p.orientacion ? `  Orientación: ${p.orientacion}` : null].filter(Boolean).join("\n");
@@ -103,7 +110,7 @@ idx.push("CANTIDAD POR TIPO");
 porTipo.forEach(([t, n]) => idx.push(`- ${t}: ${n}`));
 idx.push("");
 idx.push("ATAJOS (nombre del archivo → cuándo usarlo)");
-for (const f of archivos) idx.push(`- ${f.nombre} (${f.items.length}) → ${f.titulo}${f.nota ? ". " + f.nota : ""}`);
+for (const f of archivos) idx.push(`- ${f.nombre} (${f.items.length}) → ${f.titulo}${f.nota ? ". " + f.nota : ""}${f.items.length ? "" : " (vacío por ahora)"}`);
 idx.push("- catalogo-completo → todas las propiedades con detalle.");
 idx.push("");
 idx.push("ZONAS CON ARCHIVO PROPIO");

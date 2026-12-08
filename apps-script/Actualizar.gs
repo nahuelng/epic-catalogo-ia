@@ -39,8 +39,9 @@ function actualizarCatalogo() {
     doc.saveAndClose();
   });
 
-  // Docs que ya no existen en el repositorio (por ejemplo una zona que dejó de tener propiedades) van a la papelera.
-  Object.keys(existentes).forEach(function (n) { if (!vigentes[n]) existentes[n].setTrashed(true); });
+  // Los archivos son siempre los mismos (se actualizan por dentro, conservando su identidad), así Meta no pierde la selección.
+  // Nunca se borra ni se manda a la papelera nada automáticamente; solo se avisa en el registro.
+  Object.keys(existentes).forEach(function (n) { if (!vigentes[n]) Logger.log("Aviso: el Doc '" + n + "' ya no está en el repositorio y no se actualiza."); });
   Logger.log("Catálogo actualizado: " + archivos.length + " documentos.");
 }
 

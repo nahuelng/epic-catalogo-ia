@@ -37,22 +37,26 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - casas-1-o-2-dormitorios (6) → Casas de 1 o 2 dormitorios
 - casas-3-dormitorios (23) → Casas de 3 dormitorios
 - casas-4-o-mas-dormitorios (35) → Casas de 4 o más dormitorios
+- ph (0) → PH en venta (vacío por ahora)
 - campos (1) → Campos en venta
+- chacras (0) → Chacras en venta (vacío por ahora)
 - locales (1) → Locales comerciales en venta
 - hoteles (1) → Hoteles en venta
 - fondos-de-comercio (1) → Fondos de comercio en venta
+- galpones (0) → Galpones en venta (vacío por ahora)
 - depositos (4) → Depósitos en venta
+- naves-industriales (0) → Naves industriales en venta (vacío por ahora)
+- zona-alamos-pinamar (8) → Propiedades en venta en Álamos (Pinamar)
+- zona-centro-pinamar (26) → Propiedades en venta en Centro (Pinamar)
+- zona-costa-esmeralda (14) → Propiedades en venta en Costa Esmeralda
+- zona-el-salvaje-chacras-maritimas-villa-gesell (9) → Propiedades en venta en El Salvaje · Chacras Marítimas (Villa Gesell)
+- zona-mar-de-las-pampas (10) → Propiedades en venta en Mar de las Pampas
+- zona-northbeach-pinamar (8) → Propiedades en venta en Northbeach (Pinamar)
 - zona-pinamar-norte-pinamar (49) → Propiedades en venta en Pinamar Norte (Pinamar)
 - zona-pinamar (46) → Propiedades en venta en Pinamar
-- zona-villarobles (26) → Propiedades en venta en Villarobles
-- zona-centro-pinamar (26) → Propiedades en venta en Centro (Pinamar)
-- zona-valeria-del-mar (18) → Propiedades en venta en Valeria del Mar
-- zona-costa-esmeralda (14) → Propiedades en venta en Costa Esmeralda
 - zona-sur-playa-pinamar (10) → Propiedades en venta en Sur Playa (Pinamar)
-- zona-mar-de-las-pampas (10) → Propiedades en venta en Mar de las Pampas
-- zona-el-salvaje-chacras-maritimas-villa-gesell (9) → Propiedades en venta en El Salvaje · Chacras Marítimas (Villa Gesell)
-- zona-alamos-pinamar (8) → Propiedades en venta en Álamos (Pinamar)
-- zona-northbeach-pinamar (8) → Propiedades en venta en Northbeach (Pinamar)
+- zona-valeria-del-mar (18) → Propiedades en venta en Valeria del Mar
+- zona-villarobles (26) → Propiedades en venta en Villarobles
 - zona-otras-zonas (83) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
 - tema-con-pileta-casas (33) → Con pileta (propia o del edificio) (casas). Casas o departamentos con pileta.
 - tema-con-pileta-departamentos (139) → Con pileta (propia o del edificio) (departamentos). Casas o departamentos con pileta.
@@ -60,18 +64,19 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - tema-con-cochera-departamentos (127) → Con cochera (departamentos). Casas o departamentos con cochera.
 - tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
 - tema-a-estrenar-o-en-construccion-departamentos (119) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
+- tema-bajaron-de-precio (0) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco. (vacío por ahora)
 - tema-nuevas (2) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
 - catalogo-completo → todas las propiedades con detalle.
 
 ZONAS CON ARCHIVO PROPIO
+- Álamos (Pinamar): 8 → zona-alamos-pinamar
+- Centro (Pinamar): 26 → zona-centro-pinamar
+- Costa Esmeralda: 14 → zona-costa-esmeralda
+- El Salvaje · Chacras Marítimas (Villa Gesell): 9 → zona-el-salvaje-chacras-maritimas-villa-gesell
+- Mar de las Pampas: 10 → zona-mar-de-las-pampas
+- Northbeach (Pinamar): 8 → zona-northbeach-pinamar
 - Pinamar Norte (Pinamar): 49 → zona-pinamar-norte-pinamar
 - Pinamar: 46 → zona-pinamar
-- Villarobles: 26 → zona-villarobles
-- Centro (Pinamar): 26 → zona-centro-pinamar
-- Valeria del Mar: 18 → zona-valeria-del-mar
-- Costa Esmeralda: 14 → zona-costa-esmeralda
 - Sur Playa (Pinamar): 10 → zona-sur-playa-pinamar
-- Mar de las Pampas: 10 → zona-mar-de-las-pampas
-- El Salvaje · Chacras Marítimas (Villa Gesell): 9 → zona-el-salvaje-chacras-maritimas-villa-gesell
-- Álamos (Pinamar): 8 → zona-alamos-pinamar
-- Northbeach (Pinamar): 8 → zona-northbeach-pinamar
+- Valeria del Mar: 18 → zona-valeria-del-mar
+- Villarobles: 26 → zona-villarobles
