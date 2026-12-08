@@ -8,7 +8,7 @@ const DOCS = path.join(RAIZ, "docs");
 const { generado, propiedades } = leerJSON("data/catalogo.json");
 const hoyMs = Date.parse(generado);
 const fmt = (n) => "USD " + Math.round(n).toLocaleString("es-AR");
-const m2 = (n) => (n ? `${Number.isInteger(n) ? n : String(Math.round(n * 10) / 10).replace(".", ",")} m²` : null);
+const m2 = (n) => (n >= 20000 ? `${Math.round(n / 100) / 100} ha`.replace(".", ",") : n ? `${Number.isInteger(n) ? n : String(Math.round(n * 10) / 10).replace(".", ",")} m²` : null);
 const plural = (n, a, b) => (n === 1 ? `${n} ${a}` : `${n} ${b}`);
 const norm = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 

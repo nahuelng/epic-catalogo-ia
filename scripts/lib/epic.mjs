@@ -18,10 +18,10 @@ export const LISTADOS = [
 ];
 // Nombre legible del tipo a partir del texto de la URL (Terreno, Casa, Fondo-de-Comercio...)
 const TIPOS = { terreno: "lote", casa: "casa", departamento: "departamento", ph: "ph", local: "local", campo: "campo", chacra: "chacra", hotel: "hotel", "fondo-de-comercio": "fondo de comercio", galpon: "galpón", deposito: "depósito", "nave-industrial": "nave industrial" };
-export const tipoDeUrl = (txt) => { const k = txt.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); return TIPOS[k] || k.replace(/-/g, " "); };
+export const tipoDeUrl = (txt) => { let t = txt; try { t = decodeURIComponent(txt); } catch (e) {} const k = t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); return TIPOS[k] || k.replace(/-/g, " "); };
 
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
-export async function pedir(url, { reintentos = 2, espera = 400 } = {}) {
+export async function pedir(url, { reintentos = 4, espera = 400 } = {}) {
   let ultimo;
   for (let i = 0; i <= reintentos; i++) {
     try {
@@ -29,7 +29,7 @@ export async function pedir(url, { reintentos = 2, espera = 400 } = {}) {
       if (r.status === 404) return null;
       if (!r.ok) throw new Error("HTTP " + r.status);
       return await r.text();
-    } catch (e) { ultimo = e; await dormir(espera * (i + 1) * 2); }
+    } catch (e) { ultimo = e; await dormir(/429/.test(e.message) ? 3000 * (i + 1) : espera * (i + 1) * 2); } // si la web pide ir más despacio (429), se espera más
   }
   throw new Error(`No se pudo leer ${url}: ${ultimo && ultimo.message}`);
 }

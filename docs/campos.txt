@@ -4,4 +4,4 @@ Cuándo usar este archivo: Para preguntas sobre campos.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
-- [ECS10169551] Campo en venta en Tio Domingo | USD 700.000 | Tio Domingo (General Madariaga), Colonia Tío Domingo, Gral. Madariaga | terreno 207841 m², construido 340,8 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/10169551-Campo-en-Venta-en-Tio-Domingo-Colonia-T%C3%ADo-Domingo,-Gral.-Madariaga-
+- [ECS10169551] Campo en venta en Tio Domingo | USD 700.000 | Tio Domingo (General Madariaga), Colonia Tío Domingo, Gral. Madariaga | terreno 20,78 ha, construido 340,8 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/10169551-Campo-en-Venta-en-Tio-Domingo-Colonia-T%C3%ADo-Domingo,-Gral.-Madariaga-
