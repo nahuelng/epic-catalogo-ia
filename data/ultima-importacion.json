@@ -1,27 +1,21 @@
 {
  "fecha": "2026-12-08",
- "publicadas": 305,
+ "publicadas": 307,
  "porTipo": {
   "campo": 1,
   "casa": 64,
-  "dep%c3%b3sito": 4,
-  "departamento": 180,
+  "departamento": 182,
+  "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
   "local": 1,
   "lote": 53
  },
- "conProblemas": 2,
- "fallas": [
-  {
-   "url": "https://www.epicrealestate.com.ar/p/10325408-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino--al-4600",
-   "motivo": "No se pudo leer https://www.epicrealestate.com.ar/p/10325408-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino--al-4600: HTTP 429"
-  },
-  {
-   "url": "https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200",
-   "motivo": "No se pudo leer https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200: HTTP 429"
-  }
+ "conProblemas": 0,
+ "fallas": [],
+ "nuevas": [
+  "EAP10325408",
+  "EAP7960802"
  ],
- "nuevas": [],
  "bajas": []
 }

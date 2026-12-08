@@ -1,5 +1,5 @@
 Propiedades en venta en otras zonas
-Actualizado: 2026-12-08 · 82 propiedades
+Actualizado: 2026-12-08 · 83 propiedades
 Cuándo usar este archivo: Zonas con pocas propiedades; cada línea indica la zona.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -28,6 +28,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [AP7761045] Departamento en venta en Náyades I | USD 72.810 | Náyades I (Pinamar), Xuum UF 100 | terreno 1000 m², construido 40,5 m² | 1 ambiente | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7761045-Departamento-en-Venta-en-Nayades-I-Xuum-UF-100
 - [EAP10341152] Departamento en venta en San Bernardo del Tuyú | USD 75.000 | San Bernardo del Tuyú, Av. Costanera al 4300 | construido 64 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/10341152-Departamento-en-Venta-en-San-Bernardo-Del-Tuyu-Av.-Costanera-al-4300
 - [EAP13738856] Departamento en venta en Valeria del Mar | USD 85.000 | Valeria del Mar (Pinamar), Azopardo y Garay | terreno 600 m², construido 37,9 m² | 1 dormitorio, 1 baño | cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/13738856-Departamento-en-Venta-en-Valeria-Del-Mar-Azopardo-y-Garay
+- [EAP7960802] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), De los Cornalitos al 1200 | construido 92,8 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200
 - [EAP6830669] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), UF 8 - Complejo Cortaderas Pinamar 1250 | terreno 657 m², construido 72 m² | 2 dormitorios, 2 baños | cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/6830669-Departamento-en-Venta-en-Duplex-UF-8---Complejo-Cortaderas-Pinamar--1250
 - [ELA7554214] Terreno en venta en Cariló | USD 85.000 | Cariló (Pinamar), Paraiso al 1336 | terreno 1123 m² | a estrenar | https://www.epicrealestate.com.ar/p/7554214-Terreno-en-Venta-en-Carilo-Paraiso--al-1336
 - [EAP8437814] Departamento en venta en Ostende | USD 89.000 | Ostende (Pinamar), Progreso al 252 | terreno 933 m², construido 56,3 m² | 2 dormitorios, 1 baño | cochera, antigüedad 25 años | https://www.epicrealestate.com.ar/p/8437814-Departamento-en-Venta-en-Ostende-Progreso-al-252

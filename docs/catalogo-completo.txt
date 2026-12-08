@@ -1,21 +1,9 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-08 · 305 propiedades
+Actualizado: 2026-12-08 · 307 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
-- [ST7832429] Dep%C3%B3sito en venta en Pinamar | USD 30.000 | Pinamar (Interior Buenos Aires), Nave 100 D5 | terreno 340 m², construido 180 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832429-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D5
-  Servicios: Internet, Electricidad, Wifi
-  Características: Seguridad
-- [ST7832111] Dep%C3%B3sito en venta en Pinamar | USD 32.000 | Pinamar (Interior Buenos Aires), Nave 100 D9 | terreno 297,5 m², construido 210 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832111-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D9
-  Servicios: Internet, Electricidad, Wifi
-  Características: Seguridad
-- [EGL8685330] Dep%C3%B3sito en venta en Pinamar | USD 120.000 | Pinamar, Ruta 11 km 400 - UF 2 | terreno 595 m², construido 200 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/8685330-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-2
-  Servicios: Internet, Electricidad, Wifi
-  Características: Seguridad, Playa de maniobras, Oficina
-- [EGL7586962] Dep%C3%B3sito en venta en Pinamar | USD 220.000 | Pinamar, Ruta 11 km 400 - UF 1 | terreno 595 m², construido 420 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7586962-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-1
-  Servicios: Internet, Electricidad, Wifi
-  Características: Seguridad, Playa de maniobras, Oficina
 - [EHO7742746] Casa en venta en Álamos | USD 189.000 | Álamos (Pinamar), De La Retama entre Nautilus y Argos al 300 | terreno 630 m², construido 150 m² | 4 dormitorios, 2 baños | cochera, antigüedad 49 años | https://www.epicrealestate.com.ar/p/7742746-Casa-en-Venta-en-Alamos-De-La-Retama-entre-Nautilus-y-Argos-al-300
   Servicios: Agua corriente, Alumbrado público, Electricidad, Wifi, Cable, Gas natural
   Características: Zonas verdes, Una planta, Ubicación tranquila, Luminoso, Apto mascotas, Parrilla, Techo de chapa, Calefacción tiro balanceado, Rejas de seguridad, Calefacción por gas, Alarma, Galería
@@ -380,6 +368,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Cable, Agua potable, Wifi, Alumbrado público, Encargado
   Características: Aire acondicionado individual, Calefacción, Gimnasio, Hidromasaje, Parrilla, Sala de juegos, Sauna, SUM, Seguridad, Pileta, Caldera, Estilo moderno
   Orientación: Sur
+- [EAP7960802] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), De los Cornalitos al 1200 | construido 92,8 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200
+  Servicios: Agua corriente, Cloaca, Internet, Electricidad, Teléfono, Wifi, Red de desagües pluviales
+  Características: Aire acondicionado individual, Alarma, Amoblado, Calefacción, Parrilla, Apto mascotas, Pileta, Pileta comunitaria, Armarios empotrados, Puerta de garaje automática, Portones eléctricos, Calefacción por aire
+  Orientación: Norte
 - [EAP6830669] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), UF 8 - Complejo Cortaderas Pinamar 1250 | terreno 657 m², construido 72 m² | 2 dormitorios, 2 baños | cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/6830669-Departamento-en-Venta-en-Duplex-UF-8---Complejo-Cortaderas-Pinamar--1250
   Servicios: Agua corriente, Agua potable, Internet, Alumbrado público, Electricidad, Gas natural, Cable
   Características: Amoblado, Aire acondicionado individual, Alarma, Apto mascotas, Carpintería de aluminio, Microondas, Parrilla, Portones eléctricos, Calefacción por gas, Cochera fija, Luminoso, Portón corredizo
@@ -636,6 +628,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Cable, Wifi, Alumbrado público, Encargado, TV cable en el edificio
   Características: Aire acondicionado individual, Amoblado, Calefacción, Gimnasio, Hidromasaje, Parrilla, Pileta, Riego automático, Pileta comunitaria, Detector de incendios, Caldera, Estilo moderno
   Orientación: Este
+- [EAP10325408] Departamento en venta en Pinamar Norte | USD 175.000 | Pinamar Norte (Pinamar), Florentino Ameghino al 4600 | construido 47,3 m² | 1 dormitorio | pileta, a estrenar | https://www.epicrealestate.com.ar/p/10325408-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino--al-4600
+  Servicios: Agua corriente, Wifi
+  Características: Aire acondicionado individual, Amenities, Accesibilidad c/ movilidad reducida, Pileta, Apto mascotas, Sauna, Luminoso, Gimnasio, SUM, Heladera, Doble acristalamiento, Parrilla techada
+  Orientación: Oeste
 - [EAP8383282] Departamento en venta en Pinamar Norte | USD 175.000 | Pinamar Norte (Pinamar), Boulevard Ameghino al 600 | terreno 11694 m², construido 65 m² | 1 dormitorio, 1 baño | pileta, antigüedad 5 años | https://www.epicrealestate.com.ar/p/8383282-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Ameghino-al-600
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Losa radiante general, TV por satélite
   Características: Aire acondicionado individual, Amoblado, Calefacción, Centro de deportes, Gimnasio, Hidromasaje, Parrilla, Sauna, Solarium, SUM, Seguridad, Apto mascotas
@@ -820,13 +816,13 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Agua potable, Electricidad, Alumbrado público, Encargado
   Características: Parrilla, Amenities, Sauna, SUM, Luminoso, Parrilla techada, Ubicación tranquila, Pileta, Estilo moderno, Zona apta para turismo, Vista al mar, Zonas verdes
   Orientación: Norte
-- [EAP8062778] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF F | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8062778-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-F
-  Servicios: Agua corriente, Cloaca, Electricidad, Alumbrado público
-  Características: SUM, Laundry, Cochera fija, Microcine, Calefacción por aire, Calefacción f/c, Pileta descubierta, Amenities, Balcón, Cocina, Comedor diario
-  Orientación: Norte
 - [EAP8060594] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF E | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8060594-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-E
   Servicios: Agua corriente, Alumbrado público, Cloaca, Electricidad
   Características: Amenities, SUM, Calefacción f/c, Calefacción por aire, Cochera fija, Laundry, Microcine, Pileta descubierta, Balcón, Cocina, Comedor diario
+  Orientación: Norte
+- [EAP8062778] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF F | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8062778-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-F
+  Servicios: Agua corriente, Cloaca, Electricidad, Alumbrado público
+  Características: SUM, Laundry, Cochera fija, Microcine, Calefacción por aire, Calefacción f/c, Pileta descubierta, Amenities, Balcón, Cocina, Comedor diario
   Orientación: Norte
 - [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
@@ -1188,3 +1184,15 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Gas natural, Internet, Electricidad, Teléfono, Wifi
   Características: Cocina
   Orientación: Sur
+- [ST7832429] Dep%C3%B3sito en venta en Pinamar | USD 30.000 | Pinamar (Interior Buenos Aires), Nave 100 D5 | terreno 340 m², construido 180 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832429-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D5
+  Servicios: Internet, Electricidad, Wifi
+  Características: Seguridad
+- [ST7832111] Dep%C3%B3sito en venta en Pinamar | USD 32.000 | Pinamar (Interior Buenos Aires), Nave 100 D9 | terreno 297,5 m², construido 210 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832111-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D9
+  Servicios: Internet, Electricidad, Wifi
+  Características: Seguridad
+- [EGL8685330] Dep%C3%B3sito en venta en Pinamar | USD 120.000 | Pinamar, Ruta 11 km 400 - UF 2 | terreno 595 m², construido 200 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/8685330-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-2
+  Servicios: Internet, Electricidad, Wifi
+  Características: Seguridad, Playa de maniobras, Oficina
+- [EGL7586962] Dep%C3%B3sito en venta en Pinamar | USD 220.000 | Pinamar, Ruta 11 km 400 - UF 1 | terreno 595 m², construido 420 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7586962-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-1
+  Servicios: Internet, Electricidad, Wifi
+  Características: Seguridad, Playa de maniobras, Oficina
