@@ -1,0 +1,14 @@
+Propiedades en venta en Álamos (Pinamar)
+Actualizado: 2026-12-08 · 8 propiedades
+Cuándo usar este archivo: Para preguntas sobre Álamos (Pinamar), de cualquier tipo.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [ELA11826495] Terreno en venta en Álamos | USD 79.000 | Álamos (Pinamar), Barrio Álamos, calle De la Bitácora entre De la Calandria y De las Garzas | terreno 899 m² | a estrenar | https://www.epicrealestate.com.ar/p/11826495-Terreno-en-Venta-en-Alamos-Barrio-%C3%81lamos,-calle-De-la-Bit%C3%A1cora-entre-De-la-Calandria-y-De-las-Garzas
+- [ELA7665295] Terreno en venta en Álamos | USD 108.000 | Álamos (Pinamar), Isla del Golf - Barrio Álamos | terreno 1445 m² | a estrenar | https://www.epicrealestate.com.ar/p/7665295-Terreno-en-Venta-en-Alamos-Isla-del-Golf---Barrio-%C3%81lamos
+- [EHO7742746] Casa en venta en Álamos | USD 189.000 | Álamos (Pinamar), De La Retama entre Nautilus y Argos al 300 | terreno 630 m², construido 150 m² | 4 dormitorios, 2 baños | cochera, antigüedad 49 años | https://www.epicrealestate.com.ar/p/7742746-Casa-en-Venta-en-Alamos-De-La-Retama-entre-Nautilus-y-Argos-al-300
+- [EHO7960414] Casa en venta en Álamos | USD 329.000 | Álamos (Pinamar), De las Garzas 1095 | terreno 769 m², construido 182,2 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7960414-Casa-en-Venta-en-Alamos-De-las-Garzas--1095
+- [EHO6819726] Casa en venta en Álamos | USD 390.000 | Álamos (Pinamar), Boulevard De Los Alamos y Calandria 1200 | terreno 1202 m², construido 227 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/6819726-Casa-en-Venta-en-Alamos-Boulevard-De-Los-Alamos-y-Calandria-1200
+- [EHO6636049] Casa en venta en Álamos | USD 399.000 | Álamos (Pinamar), De Los Álamos entre Sotavento y De La Calandria al 1500 | terreno 950 m², construido 273 m² | 4 dormitorios, 2 baños | cochera, antigüedad 5 años | https://www.epicrealestate.com.ar/p/6636049-Casa-en-Venta-en-Alamos-De-Los-%C3%81lamos-entre-Sotavento-y-De-La-Calandria-al-1500
+- [EHO6862522] Casa en venta en Álamos | USD 459.000 | Álamos (Pinamar), La Isla Del Golf al 300 | terreno 877 m², construido 275 m² | 4 dormitorios, 3 baños | en construcción | https://www.epicrealestate.com.ar/p/6862522-Casa-en-Venta-en-Alamos-La-Isla-Del-Golf-al-300
+- [EHO8172951] Casa en venta en Álamos | USD 479.000 | Álamos (Pinamar), Vela Mayor y Fragata Libertad al 100 | terreno 1051 m², construido 267,5 m² | 4 dormitorios, 3 baños | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/8172951-Casa-en-Venta-en-Alamos-Vela-Mayor-y-Fragata-Libertad-al-100

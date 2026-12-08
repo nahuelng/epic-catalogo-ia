@@ -1,0 +1,20 @@
+Propiedades en venta en Costa Esmeralda
+Actualizado: 2026-12-08 · 14 propiedades
+Cuándo usar este archivo: Para preguntas sobre Costa Esmeralda, de cualquier tipo.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [ELA9492329] Terreno en venta en Costa Esmeralda | USD 39.500 | Costa Esmeralda, Lote 658 - Barrio Golf al 600 | terreno 1179 m² | a estrenar | https://www.epicrealestate.com.ar/p/9492329-Terreno-en-Venta-en-Costa-Esmeralda-Lote-658---Barrio-Golf-al-600
+- [ELA7374437] Terreno en venta en Costa Esmeralda | USD 39.900 | Costa Esmeralda, Ecuestre al 100 | terreno 840 m² | a estrenar | https://www.epicrealestate.com.ar/p/7374437-Terreno-en-Venta-en-Costa-Esmeralda-Ecuestre-al-100
+- [ELA9866477] Terreno en venta en Costa Esmeralda | USD 54.900 | Costa Esmeralda, Senderos III | terreno 924 m² | a estrenar | https://www.epicrealestate.com.ar/p/9866477-Terreno-en-Venta-en-Costa-Esmeralda-Costa-Esmeralda-Senderos-III
+- [ELA8089315] Terreno en venta en Costa Esmeralda | USD 69.000 | Costa Esmeralda, Barrio ecuestre 417 | terreno 803 m² | a estrenar | https://www.epicrealestate.com.ar/p/8089315-Terreno-en-Venta-en-Costa-Esmeralda-Barrio-ecuestre-417
+- [ELA13112859] Terreno en venta en Costa Esmeralda | USD 115.000 | Costa Esmeralda, Residencial 2 lote 200 | terreno 1109 m² | a estrenar | https://www.epicrealestate.com.ar/p/13112859-Terreno-en-Venta-en-Costa-Esmeralda-Residencial-2-lote-200
+- [ELA7781801] Terreno en venta en Costa Esmeralda | USD 187.000 | Costa Esmeralda, Maritimo IV | terreno 1040 m² | a estrenar | https://www.epicrealestate.com.ar/p/7781801-Terreno-en-Venta-en-Costa-Esmeralda-Maritimo-IV
+- [EHO8080336] Casa en venta en Costa Esmeralda | USD 190.000 | Costa Esmeralda, Senderos III - Costa Esmeralda 300 | terreno 944,4 m², construido 168,4 m² | 4 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8080336-Casa-en-Venta-en-Costa-Esmeralda-Senderos-III----Costa-Esmeralda-300
+- [ELA8650966] Terreno en venta en Costa Esmeralda | USD 190.000 | Costa Esmeralda, Maritimo III al 100 Costa Esmeralda | terreno 995 m² | a estrenar | https://www.epicrealestate.com.ar/p/8650966-Terreno-en-Venta-en-Costa-Esmeralda-Maritimo-III-al-100--Costa-Esmeralda
+- [EHO8084727] Casa en venta en Costa Esmeralda | USD 280.000 | Costa Esmeralda, Barrio Golf Lote 318 | terreno 1000 m², construido 193 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/8084727-Casa-en-Venta-en-Costa-Esmeralda-Barrio-Golf-Lote-318
+- [EHO8095109] Casa en venta en Costa Esmeralda | USD 280.000 | Costa Esmeralda, Golf I Lote 139 | terreno 1000 m², construido 200 m² | 4 dormitorios, 3 baños | cochera, antigüedad 5 años | https://www.epicrealestate.com.ar/p/8095109-Casa-en-Venta-en-Costa-Esmeralda-Golf-I-Lote-139
+- [EHO8171031] Casa en venta en Costa Esmeralda | USD 299.000 | Costa Esmeralda, Ecuestre 331 | terreno 1000 m², construido 149,5 m² | 3 dormitorios, 3 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8171031-Casa-en-Venta-en-Costa-Esmeralda-Ecuestre-331
+- [EHO8093129] Casa en venta en Costa Esmeralda | USD 379.000 | Costa Esmeralda, Barrio Deportiva al 100 | terreno 1014 m², construido 335 m² | 4 dormitorios, 4 baños | cochera, antigüedad 8 años | https://www.epicrealestate.com.ar/p/8093129-Casa-en-Venta-en-Costa-Esmeralda-Barrio-Deportiva-al-100
+- [EHO7546493] Casa en venta en Costa Esmeralda | USD 600.000 | Costa Esmeralda, Marítimo III - Lote 19 | terreno 944 m², construido 294 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7546493-Casa-en-Venta-en-Costa-Esmeralda-Mar%C3%ADtimo-III---Lote-19
+- [EHO7676806] Casa en venta en Costa Esmeralda | Precio a consultar | Costa Esmeralda, Marítimo IV Lote 35 | terreno 1000 m², construido 296 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7676806-Casa-en-Venta-en-Costa-Esmeralda-Mar%C3%ADtimo-IV-Lote-35

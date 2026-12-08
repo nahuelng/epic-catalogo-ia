@@ -1,0 +1,10 @@
+Lotes en venta más de USD 200.000
+Actualizado: 2026-12-08 · 4 propiedades
+Cuándo usar este archivo: Para preguntas de lotes con ese presupuesto.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [ELA6850516] Terreno en venta en Marítimo IV | USD 209.000 | Marítimo IV (Costa Esmeralda), Lote 66 | terreno 1037 m² | a estrenar | https://www.epicrealestate.com.ar/p/6850516-Terreno-en-Venta-en-Mar%C3%ADtimo-IV-Mar%C3%ADtimo-IV-Lote-66
+- [ECO6321041] Terreno en venta en San José | USD 400.000 | San José (Pinamar), De Los Patos 1512 | terreno 1200 m², construido 3760 m² | a estrenar | https://www.epicrealestate.com.ar/p/6321041-Terreno-en-Venta-en-San-Jose-De-Los-Patos-1512
+- [ELA9863231] Terreno en venta en San José | USD 420.000 | San José (Pinamar), Júpiter y Del Cazón al 200 | terreno 625 m² | a estrenar | https://www.epicrealestate.com.ar/p/9863231-Terreno-en-Venta-en-San-Jose-J%C3%BApiter-y-Del-Caz%C3%B3n-al-200
+- [ELA9489220] Terreno en venta en Mar de las Pampas | USD 970.000 | Mar de las Pampas, Avenida 3 y Paseo 173 | terreno 12805 m² | a estrenar | https://www.epicrealestate.com.ar/p/9489220-Terreno-en-Venta-en-Mar-De-Las-Pampas-Avenida-3-y-Paseo-173

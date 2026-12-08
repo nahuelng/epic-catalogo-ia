@@ -1,0 +1,14 @@
+Propiedades en venta en Northbeach (Pinamar)
+Actualizado: 2026-12-08 · 8 propiedades
+Cuándo usar este archivo: Para preguntas sobre Northbeach (Pinamar), de cualquier tipo.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [ELA8684181] Terreno en venta en Northbeach | USD 40.000 | Northbeach (Pinamar), Santa Monica 56 | terreno 1227 m² | a estrenar | https://www.epicrealestate.com.ar/p/8684181-Terreno-en-Venta-en-Northbeach-Northbeach-Santa-Monica--56
+- [ELA11176840] Terreno en venta en Northbeach | USD 40.000 | Northbeach (Pinamar), Santa Barbara, Lote 101 | terreno 1062 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/11176840-Terreno-en-Venta-en-Northbeach-Northbeach---Santa-Barbara---Lote-101
+- [ELA7896750] Terreno en venta en Northbeach | USD 48.000 | Northbeach (Pinamar), Santa Barbara Lote 9 | terreno 1069 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7896750-Terreno-en-Venta-en-Northbeach-Northbeach---Santa-Barbara-Lote-9
+- [ELA7799093] Terreno en venta en Northbeach | USD 51.000 | Northbeach (Pinamar), Santa Bárbara Lote 78 - Northbeach | terreno 1050,1 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7799093-Terreno-en-Venta-en-Northbeach-Santa-B%C3%A1rbara-Lote-78---Northbeach
+- [ELA7741208] Terreno en venta en Northbeach | USD 52.000 | Northbeach (Pinamar), Santa Bárbara Lote 60 - Northbeach | terreno 1007 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7741208-Terreno-en-Venta-en-Northbeach-Santa-B%C3%A1rbara-Lote-60---Northbeach
+- [ELA7019444] Terreno en venta en Northbeach | USD 52.000 | Northbeach (Pinamar), Barrio Santa Barbara, Lote 12 | terreno 1011 m² | a estrenar | https://www.epicrealestate.com.ar/p/7019444-Terreno-en-Venta-en-Northbeach-Northbeach---Barrio-Santa-Barbara---Lote-12
+- [ELA7799124] Terreno en venta en Northbeach | USD 52.000 | Northbeach (Pinamar), Santa Bárbara Lote 79 - Northbeach | terreno 1061,8 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7799124-Terreno-en-Venta-en-Northbeach-Santa-B%C3%A1rbara-Lote-79---Northbeach
+- [EAP7482210] Departamento en venta en Northbeach | USD 325.000 | Northbeach (Pinamar), Costa Atlantica, Villa 1 2°E | terreno 243 m², construido 105 m² | 2 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7482210-Departamento-en-Venta-en-Northbeach-Northbeach---Costa-Atlantica---Villa-1-2%C2%B0E

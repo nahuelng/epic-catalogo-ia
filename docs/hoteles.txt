@@ -1,0 +1,7 @@
+Hoteles en venta
+Actualizado: 2026-12-08 · 1 propiedades
+Cuándo usar este archivo: Para preguntas sobre hoteles.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [EHL13221138] Hotel en venta en Valeria del Mar | USD 650.000 | Valeria del Mar, Piedrabuena al 300 | terreno 930 m², construido 300 m² | 9 dormitorios, 7 baños | pileta, cochera, antigüedad 20 años | https://www.epicrealestate.com.ar/p/13221138-Hotel-en-Venta-en-Valeria-Del-Mar-Piedrabuena--al-300

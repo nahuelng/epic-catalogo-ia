@@ -1,0 +1,23 @@
+Lotes en venta de USD 100.000 a USD 200.000
+Actualizado: 2026-12-08 · 17 propiedades
+Cuándo usar este archivo: Para preguntas de lotes con ese presupuesto.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [ELA7963969] Terreno en venta en Pioneros | USD 106.000 | Pioneros (Pinamar), Lote 40 - Barrio Pioneros | terreno 966 m² | a estrenar | https://www.epicrealestate.com.ar/p/7963969-Terreno-en-Venta-en-Pioneros-Lote-40---Barrio-Pioneros
+- [ELA7665295] Terreno en venta en Álamos | USD 108.000 | Álamos (Pinamar), Isla del Golf - Barrio Álamos | terreno 1445 m² | a estrenar | https://www.epicrealestate.com.ar/p/7665295-Terreno-en-Venta-en-Alamos-Isla-del-Golf---Barrio-%C3%81lamos
+- [ELA6729149] Terreno en venta en Bosque | USD 110.000 | Bosque (Pinamar), s Etapa 1 Lote 13 E | terreno 1050 m² | a estrenar | https://www.epicrealestate.com.ar/p/6729149-Terreno-en-Venta-en-Bosque-Bosques-Etapa-1-Lote-13-E
+- [ELA7987341] Terreno en venta en Pinamar | USD 110.000 | Pinamar, Lote 13 Etapa 1 - Barrio Bosques | terreno 1239 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7987341-Terreno-en-Venta-en-Pinamar-Lote-13-Etapa-1----Barrio-Bosques
+- [ELA11170183] Terreno en venta en Mar de Ostende | USD 110.000 | Mar de Ostende (Pinamar), Metz y Lautaro | terreno 348 m² | a estrenar | https://www.epicrealestate.com.ar/p/11170183-Terreno-en-Venta-en-Mar-de-ostende-Metz-y-Lautaro
+- [ELA8634175] Terreno en venta en Villarobles | USD 110.700 | Villarobles, Albatros 545 | terreno 921 m² | a estrenar | https://www.epicrealestate.com.ar/p/8634175-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-545
+- [ELA13112859] Terreno en venta en Costa Esmeralda | USD 115.000 | Costa Esmeralda, Residencial 2 lote 200 | terreno 1109 m² | a estrenar | https://www.epicrealestate.com.ar/p/13112859-Terreno-en-Venta-en-Costa-Esmeralda-Residencial-2-lote-200
+- [ELA8445013] Terreno en venta en Pinamar | USD 120.000 | Pinamar, Barrio Bosques Lote 3 | terreno 1187 m² | pileta, en construcción | https://www.epicrealestate.com.ar/p/8445013-Terreno-en-Venta-en-Pinamar-Barrio-Bosques-Lote-3
+- [ELA7761402] Terreno en venta en Pinamar Norte | USD 120.000 | Pinamar Norte (Pinamar), Av. Shaw y Olimpo | terreno 1074 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7761402-Terreno-en-Venta-en-Pinamar-Norte-Av.-Shaw-y-Olimpo
+- [ELA8634435] Terreno en venta en Villarobles | USD 121.600 | Villarobles, Albatros 546 | terreno 996,4 m² | a estrenar | https://www.epicrealestate.com.ar/p/8634435-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-546
+- [ELA6345186] Terreno en venta en Bosque | USD 128.000 | Bosque (Pinamar), Av. Shaw al 4000 | terreno 1099,1 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6345186-Terreno-en-Venta-en-Bosque-Av.-Shaw--al-4000
+- [ELA7626291] Terreno en venta en Cariló | USD 150.000 | Cariló, Cul de Sac Gorrión al 100 | terreno 916 m² | a estrenar | https://www.epicrealestate.com.ar/p/7626291-Terreno-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n--al-100
+- [ELA8357813] Terreno en venta en Pinamar | USD 159.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4
+- [ELA8358142] Terreno en venta en Pinamar | USD 162.000 | Pinamar, Av.Libertador E/ Selene y Penelope Lote 5 | terreno 1162 m² | a estrenar | https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5
+- [ELA7781801] Terreno en venta en Costa Esmeralda | USD 187.000 | Costa Esmeralda, Maritimo IV | terreno 1040 m² | a estrenar | https://www.epicrealestate.com.ar/p/7781801-Terreno-en-Venta-en-Costa-Esmeralda-Maritimo-IV
+- [ELA6291026] Terreno en venta en Villarobles | USD 190.000 | Villarobles, VILLA ROBLES BRISAS al 500 | terreno 1000 m² | a estrenar | https://www.epicrealestate.com.ar/p/6291026-Terreno-en-Venta-en-Villarobles-VILLA-ROBLES-BRISAS-al-500
+- [ELA8650966] Terreno en venta en Costa Esmeralda | USD 190.000 | Costa Esmeralda, Maritimo III al 100 Costa Esmeralda | terreno 995 m² | a estrenar | https://www.epicrealestate.com.ar/p/8650966-Terreno-en-Venta-en-Costa-Esmeralda-Maritimo-III-al-100--Costa-Esmeralda

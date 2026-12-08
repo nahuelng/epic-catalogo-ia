@@ -1,0 +1,11 @@
+Casas en venta hasta USD 150.000
+Actualizado: 2026-12-08 · 5 propiedades
+Cuándo usar este archivo: Para preguntas de casas con ese presupuesto.
+Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
+Los precios están en dólares estadounidenses (USD) y pueden cambiar.
+
+- [EHO14387781] Casa en venta en Santa Teresita | USD 72.000 | Santa Teresita (De La Costa), Misiones 57 | terreno 405 m², construido 94 m² | 1 dormitorio, 1 baño | cochera, antigüedad 20 años | https://www.epicrealestate.com.ar/p/14387781-Casa-en-Venta-en-Santa-Teresita-Misiones--57
+- [EHO13218199] Casa en venta en Valeria del Mar | USD 74.000 | Valeria del Mar, Garay al 700 | terreno 600 m², construido 67 m² | 2 dormitorios, 1 baño | antigüedad 2 años | https://www.epicrealestate.com.ar/p/13218199-Casa-en-Venta-en-Valeria-Del-Mar-Garay-al-700
+- [EHO11927735] Casa en venta en Mar del Tuyú | USD 97.000 | Mar del Tuyú, Calle 3 y Calle 95 | terreno 414 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 20 años | https://www.epicrealestate.com.ar/p/11927735-Casa-en-Venta-en-Mar-Del-Tuyu-Calle-3-y-Calle-95
+- [EHO6924569] Casa en venta en Ostende | USD 139.000 | Ostende, Las palmas condominio UF 20 | terreno 242 m², construido 141 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6924569-Casa-en-Venta-en-Ostende-Las-palmas-condominio-UF-20
+- [EHO9866209] Casa en venta en Villarobles | USD 140.000 | Villarobles, Serena 124 | terreno 983 m², construido 177 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/9866209-Casa-en-Venta-en-Villarobles-Villarobles---Serena-124

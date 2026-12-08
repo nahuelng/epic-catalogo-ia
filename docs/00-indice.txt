@@ -1,0 +1,74 @@
+ÍNDICE DEL CATÁLOGO DE EPIC REAL ESTATE (propiedades en venta)
+Actualizado: 2026-12-08 · 305 propiedades en venta (303 con precio publicado)
+
+CÓMO USAR ESTE ÍNDICE
+1. Leé siempre este índice primero y abrí solo el archivo que corresponde a la pregunta; no recorras todo el catálogo.
+2. Si la pregunta combina criterios (por ejemplo casa de 3 dormitorios hasta USD 300.000 en Pinamar Norte), abrí el archivo por tipo y precio y filtrá ahí por zona y dormitorios.
+3. Si ningún atajo alcanza, usá catalogo-completo.
+4. Compartí siempre el enlace de la ficha. No inventes datos: si algo no figura, decí que Nahuel lo confirma.
+5. Solo se informan propiedades EN VENTA. Nahuel no trabaja alquileres (ni anuales ni temporarios): no des información ni precios de alquiler.
+
+CANTIDAD POR TIPO
+- casa: 64
+- departamento: 180
+- lote: 53
+- campo: 1
+- local: 1
+- hotel: 1
+- fondo de comercio: 1
+
+ATAJOS (nombre del archivo → cuándo usarlo)
+- casas-hasta-150mil (5) → Casas en venta hasta USD 150.000
+- casas-150mil-a-300mil (23) → Casas en venta de USD 150.000 a USD 300.000
+- casas-300mil-a-500mil (24) → Casas en venta de USD 300.000 a USD 500.000
+- casas-mas-de-500mil (10) → Casas en venta más de USD 500.000
+- departamentos-hasta-100mil (34) → Departamentos en venta hasta USD 100.000
+- departamentos-100mil-a-200mil (73) → Departamentos en venta de USD 100.000 a USD 200.000
+- departamentos-200mil-a-350mil (56) → Departamentos en venta de USD 200.000 a USD 350.000
+- departamentos-mas-de-350mil (17) → Departamentos en venta más de USD 350.000
+- lotes-hasta-50mil (16) → Lotes en venta hasta USD 50.000
+- lotes-50mil-a-100mil (16) → Lotes en venta de USD 50.000 a USD 100.000
+- lotes-100mil-a-200mil (17) → Lotes en venta de USD 100.000 a USD 200.000
+- lotes-mas-de-200mil (4) → Lotes en venta más de USD 200.000
+- departamentos-monoambiente-y-1-dormitorio (75) → Departamentos de monoambiente y de 1 dormitorio
+- departamentos-2-dormitorios (89) → Departamentos de 2 dormitorios
+- departamentos-3-o-mas-dormitorios (16) → Departamentos de 3 o más dormitorios
+- casas-1-o-2-dormitorios (6) → Casas de 1 o 2 dormitorios
+- casas-3-dormitorios (23) → Casas de 3 dormitorios
+- casas-4-o-mas-dormitorios (35) → Casas de 4 o más dormitorios
+- campos (1) → Campos en venta
+- locales (1) → Locales comerciales en venta
+- hoteles (1) → Hoteles en venta
+- fondos-de-comercio (1) → Fondos de comercio en venta
+- zona-pinamar-norte-pinamar (48) → Propiedades en venta en Pinamar Norte (Pinamar)
+- zona-pinamar (46) → Propiedades en venta en Pinamar
+- zona-villarobles (26) → Propiedades en venta en Villarobles
+- zona-centro-pinamar (26) → Propiedades en venta en Centro (Pinamar)
+- zona-valeria-del-mar (18) → Propiedades en venta en Valeria del Mar
+- zona-costa-esmeralda (14) → Propiedades en venta en Costa Esmeralda
+- zona-sur-playa-pinamar (10) → Propiedades en venta en Sur Playa (Pinamar)
+- zona-mar-de-las-pampas (10) → Propiedades en venta en Mar de las Pampas
+- zona-el-salvaje-chacras-maritimas-villa-gesell (9) → Propiedades en venta en El Salvaje · Chacras Marítimas (Villa Gesell)
+- zona-alamos-pinamar (8) → Propiedades en venta en Álamos (Pinamar)
+- zona-northbeach-pinamar (8) → Propiedades en venta en Northbeach (Pinamar)
+- zona-otras-zonas (82) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
+- tema-con-pileta-casas (33) → Con pileta (propia o del edificio) (casas). Casas o departamentos con pileta.
+- tema-con-pileta-departamentos (137) → Con pileta (propia o del edificio) (departamentos). Casas o departamentos con pileta.
+- tema-con-cochera-casas (55) → Con cochera (casas). Casas o departamentos con cochera.
+- tema-con-cochera-departamentos (126) → Con cochera (departamentos). Casas o departamentos con cochera.
+- tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
+- tema-a-estrenar-o-en-construccion-departamentos (118) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
+- catalogo-completo → todas las propiedades con detalle.
+
+ZONAS CON ARCHIVO PROPIO
+- Pinamar Norte (Pinamar): 48 → zona-pinamar-norte-pinamar
+- Pinamar: 46 → zona-pinamar
+- Villarobles: 26 → zona-villarobles
+- Centro (Pinamar): 26 → zona-centro-pinamar
+- Valeria del Mar: 18 → zona-valeria-del-mar
+- Costa Esmeralda: 14 → zona-costa-esmeralda
+- Sur Playa (Pinamar): 10 → zona-sur-playa-pinamar
+- Mar de las Pampas: 10 → zona-mar-de-las-pampas
+- El Salvaje · Chacras Marítimas (Villa Gesell): 9 → zona-el-salvaje-chacras-maritimas-villa-gesell
+- Álamos (Pinamar): 8 → zona-alamos-pinamar
+- Northbeach (Pinamar): 8 → zona-northbeach-pinamar
