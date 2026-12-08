@@ -1,0 +1,16 @@
+{
+  "name": "epic-catalogo-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catálogo diario de propiedades en venta de Epic Real Estate, en archivos listos para el asistente de IA de WhatsApp Business",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "importar": "node scripts/importar.mjs",
+    "generar": "node scripts/generar.mjs",
+    "todo": "node scripts/importar.mjs && node scripts/generar.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

@@ -1,0 +1,59 @@
+name: Actualizar catálogo para la IA
+
+on:
+  schedule:
+    - cron: "0 15 * * *"   # 15:00 UTC = 12:00 en Argentina (después de la actualización de las 11 de la vitrina)
+  workflow_dispatch:       # también se puede correr a mano: pestaña Actions > "Actualizar catálogo para la IA" > Run workflow
+    inputs:
+      diagnostico_url:
+        description: "(Opcional) Dirección de UNA ficha de Epic, para ver cómo se lee. Si lo completás, no se actualiza nada."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-catalogo
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Diagnóstico de una ficha (solo si se pidió)
+        if: ${{ github.event.inputs.diagnostico_url != '' }}
+        env:
+          URL_FICHA: ${{ github.event.inputs.diagnostico_url }}
+        run: node scripts/importar.mjs --diagnostico="$URL_FICHA"
+
+      - name: Leer la web de Epic (solo ventas)
+        if: ${{ github.event.inputs.diagnostico_url == '' }}
+        run: node scripts/importar.mjs
+
+      - name: Armar los archivos para la IA
+        if: ${{ github.event.inputs.diagnostico_url == '' }}
+        run: node scripts/generar.mjs
+
+      - name: Guardar los cambios
+        if: ${{ github.event.inputs.diagnostico_url == '' }}
+        run: |
+          git config user.name "actualizador-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "Sin cambios hoy."
+          else
+            git commit -m "Actualización automática del catálogo ($(date -u +%F))"
+            git push
+          fi
