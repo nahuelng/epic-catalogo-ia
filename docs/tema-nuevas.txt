@@ -1,8 +1,9 @@
 Propiedades publicadas en los últimos 15 días
-Actualizado: 2026-12-08 · 2 propiedades
+Actualizado: 2026-12-08 · 3 propiedades
 Cuándo usar este archivo: Novedades recientes.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EAP7960802] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), De los Cornalitos al 1200 | construido 92,8 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200
+- [EAP11685375] Departamento en venta en Pinamar | USD 89.750 | Pinamar, Rivadavia al 1200 | terreno 800 m², construido 48 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/11685375-Departamento-en-Venta-en-Pinamar-Rivadavia--al-1200
 - [EAP10325408] Departamento en venta en Pinamar Norte | USD 175.000 | Pinamar Norte (Pinamar), Florentino Ameghino al 4600 | construido 47,3 m² | 1 dormitorio | pileta, a estrenar | https://www.epicrealestate.com.ar/p/10325408-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino--al-4600

@@ -1,5 +1,5 @@
 Lotes en venta de USD 50.000 a USD 100.000
-Actualizado: 2026-12-08 · 16 propiedades
+Actualizado: 2026-12-08 · 15 propiedades
 Cuándo usar este archivo: Para preguntas de lotes con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -8,7 +8,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA7741208] Terreno en venta en Northbeach | USD 52.000 | Northbeach (Pinamar), Santa Bárbara Lote 60 - Northbeach | terreno 1007 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7741208-Terreno-en-Venta-en-Northbeach-Santa-B%C3%A1rbara-Lote-60---Northbeach
 - [ELA7019444] Terreno en venta en Northbeach | USD 52.000 | Northbeach (Pinamar), Barrio Santa Barbara, Lote 12 | terreno 1011 m² | a estrenar | https://www.epicrealestate.com.ar/p/7019444-Terreno-en-Venta-en-Northbeach-Northbeach---Barrio-Santa-Barbara---Lote-12
 - [ELA7799124] Terreno en venta en Northbeach | USD 52.000 | Northbeach (Pinamar), Santa Bárbara Lote 79 - Northbeach | terreno 1061,8 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7799124-Terreno-en-Venta-en-Northbeach-Santa-B%C3%A1rbara-Lote-79---Northbeach
-- [ELA9866477] Terreno en venta en Costa Esmeralda | USD 54.900 | Costa Esmeralda, Senderos III | terreno 924 m² | a estrenar | https://www.epicrealestate.com.ar/p/9866477-Terreno-en-Venta-en-Costa-Esmeralda-Costa-Esmeralda-Senderos-III
 - [ELA9867428] Terreno en venta en Náyades I | USD 58.000 | Náyades I (Pinamar), Cronos entre Delfos y Nereidas | terreno 733 m² | a estrenar | https://www.epicrealestate.com.ar/p/9867428-Terreno-en-Venta-en-Nayades-I-Cronos-entre-Delfos-y-Nereidas
 - [ELA14275904] Terreno en venta en Costa del Este | USD 58.000 | Costa del Este, Las amapolas entre Av 6 y Av 7 | terreno 667,2 m² | a estrenar | https://www.epicrealestate.com.ar/p/14275904-Terreno-en-Venta-en-Costa-Del-Este-Las-amapolas-entre-Av-6-y-Av-7
 - [ELA7773177] Terreno en venta en El Salvaje · Chacras Marítimas | USD 65.000 | El Salvaje · Chacras Marítimas (Villa Gesell), El Salvaje - Lote 28 - Etapa 1 A | terreno 2666 m² | a estrenar | https://www.epicrealestate.com.ar/p/7773177-Terreno-en-Venta-en-El-Salvaje---Chacras-Mar%C3%ADtimas-El-Salvaje---Lote-28---Etapa-1-A

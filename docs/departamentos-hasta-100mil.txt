@@ -1,5 +1,5 @@
 Departamentos en venta hasta USD 100.000
-Actualizado: 2026-12-08 · 35 propiedades
+Actualizado: 2026-12-08 · 36 propiedades
 Cuándo usar este archivo: Para preguntas de departamentos con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -31,6 +31,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
 - [AP7956779] Departamento en venta en Valeria del Mar | USD 88.844 | Valeria del Mar, Pleamar UF 5 | terreno 2000 m², construido 49,4 m² | 1 dormitorio, 1 baño | pileta, en construcción | https://www.epicrealestate.com.ar/p/7956779-Departamento-en-Venta-en-Valeria-Del-Mar-Pleamar-UF-5
 - [EAP8437814] Departamento en venta en Ostende | USD 89.000 | Ostende (Pinamar), Progreso al 252 | terreno 933 m², construido 56,3 m² | 2 dormitorios, 1 baño | cochera, antigüedad 25 años | https://www.epicrealestate.com.ar/p/8437814-Departamento-en-Venta-en-Ostende-Progreso-al-252
+- [EAP11685375] Departamento en venta en Pinamar | USD 89.750 | Pinamar, Rivadavia al 1200 | terreno 800 m², construido 48 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/11685375-Departamento-en-Venta-en-Pinamar-Rivadavia--al-1200
 - [EAP11928899] Departamento en venta en Pinamar | USD 89.900 | Pinamar, Niza al 682 | construido 60 m² | 1 dormitorio, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/11928899-Departamento-en-Venta-en-Pinamar-Niza-al-682
 - [EAP7469677] Departamento en venta en Mar de las Pampas | USD 90.000 | Mar de las Pampas, Altos de Colonia - Colonia Marina - UF 10 | terreno 4800 m², construido 45,6 m² | 1 baño, 1 ambiente | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/7469677-Departamento-en-Venta-en-Mar-De-Las-Pampas-Altos-de-Colonia---Colonia-Marina---UF-10
 - [EAP8508901] Departamento en venta en Villarobles | USD 90.000 | Villarobles, Arenas Villarobles - Comunidad Autumn UF 309 | terreno 10662 m², construido 41 m² | 1 dormitorio, 1 baño | pileta, en construcción | https://www.epicrealestate.com.ar/p/8508901-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Autumn-UF-309

@@ -1,5 +1,5 @@
 Propiedades en venta en Pinamar
-Actualizado: 2026-12-08 · 46 propiedades
+Actualizado: 2026-12-08 · 47 propiedades
 Cuándo usar este archivo: Para preguntas sobre Pinamar, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -10,6 +10,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA7373625] Terreno en venta en Pinamar | USD 69.000 | Pinamar, Gulliver al 500 | terreno 787 m² | a estrenar | https://www.epicrealestate.com.ar/p/7373625-Terreno-en-Venta-en-Pinamar-Gulliver-al-500
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
 - [ELA7863042] Terreno en venta en Pinamar | USD 89.000 | Pinamar, Lote en Barrio Bosques Pinamar | terreno 1144,1 m² | a estrenar | https://www.epicrealestate.com.ar/p/7863042-Terreno-en-Venta-en-Pinamar-Lote-en-Barrio-Bosques-Pinamar
+- [EAP11685375] Departamento en venta en Pinamar | USD 89.750 | Pinamar, Rivadavia al 1200 | terreno 800 m², construido 48 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/11685375-Departamento-en-Venta-en-Pinamar-Rivadavia--al-1200
 - [EAP11928899] Departamento en venta en Pinamar | USD 89.900 | Pinamar, Niza al 682 | construido 60 m² | 1 dormitorio, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/11928899-Departamento-en-Venta-en-Pinamar-Niza-al-682
 - [ELA7388815] Terreno en venta en Pinamar | USD 90.000 | Pinamar, Lote 10 - Manzana 264 - Barrio Pioneros | terreno 798 m² | a estrenar | https://www.epicrealestate.com.ar/p/7388815-Terreno-en-Venta-en-Pinamar-Lote-10---Manzana-264---Barrio-Pioneros
 - [EAP8405945] Departamento en venta en Pinamar | USD 105.000 | Pinamar, Av. Enrique Shaw y Del Lenguado al 1300 | terreno 2241 m², construido 78 m² | 3 dormitorios, 2 baños | antigüedad 30 años | https://www.epicrealestate.com.ar/p/8405945-Departamento-en-Venta-en-Pinamar-Av.-Enrique-Shaw-y-Del-Lenguado-al-1300
