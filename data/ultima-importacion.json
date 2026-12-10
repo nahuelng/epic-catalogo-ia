@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-08",
- "publicadas": 308,
+ "fecha": "2026-12-10",
+ "publicadas": 313,
  "porTipo": {
   "campo": 1,
   "casa": 64,
-  "departamento": 183,
+  "departamento": 188,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
@@ -14,10 +14,13 @@
  "conProblemas": 0,
  "fallas": [],
  "nuevas": [
-  "EAP11685375"
+  "EAP14947661",
+  "EAP14947692",
+  "EAP14947715",
+  "EAP14947733",
+  "EAP14947671"
  ],
  "bajas": [
-  "ELA8634833: 27000 → 26900",
-  "ELA9866477: 54900 → 49900"
+  "EAP10339961: 24000 → 23900"
  ]
 }

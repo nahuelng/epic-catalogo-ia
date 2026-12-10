@@ -1,5 +1,5 @@
 A estrenar o en construcción (casas)
-Actualizado: 2026-12-08 · 32 propiedades
+Actualizado: 2026-12-10 · 32 propiedades
 Cuándo usar este archivo: Para quien busca algo nuevo o en obra.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -8,8 +8,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO8080336] Casa en venta en Costa Esmeralda | USD 190.000 | Costa Esmeralda, Senderos III - Costa Esmeralda 300 | terreno 944,4 m², construido 168,4 m² | 4 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8080336-Casa-en-Venta-en-Costa-Esmeralda-Senderos-III----Costa-Esmeralda-300
 - [EHO8066640] Casa en venta en Senderos III | USD 215.000 | Senderos III (Costa Esmeralda), 371 | terreno 800 m², construido 175 m² | 4 dormitorios, 3 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8066640-Casa-en-Venta-en-Senderos-III-Senderos-III-371
 - [EHO11816645] Casa en venta en Pinamar | USD 215.000 | Pinamar, Av. Chapeaurouge al 19 | terreno 615 m², construido 155 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/11816645-Casa-en-Venta-en-Pinamar-Av.-Chapeaurouge-al-19
-- [EHO12426572] Casa en venta en Pinamar | USD 260.000 | Pinamar, Cul de Sac, Félix de Azara s/n al 100 | terreno 9957 m², construido 113,7 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12426572-Casa-en-Venta-en-Pinamar-Cul-de-Sac,-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO9479508] Casa en venta en Lasalle | USD 260.000 | Lasalle (Pinamar), De Los Picaflores al 100 | terreno 600 m², construido 163 m² | 6 dormitorios, 4 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/9479508-Casa-en-Venta-en-Lasalle-De-Los-Picaflores-al-100
+- [EHO12426572] Casa en venta en Pinamar | USD 260.000 | Pinamar, Cul de Sac, Félix de Azara s/n al 100 | terreno 9957 m², construido 113,7 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12426572-Casa-en-Venta-en-Pinamar-Cul-de-Sac,-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO14350345] Casa en venta en Valeria del Mar | USD 270.000 | Valeria del Mar (Pinamar), Falucho San Martín entre Azopardo y Somellera | terreno 839,7 m², construido 230 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/14350345-Casa-en-Venta-en-Valeria-Del-Mar-Falucho-San-Mart%C3%ADn-entre-Azopardo-y-Somellera
 - [EHO8110312] Casa en venta en Ecuestre | USD 280.000 | Ecuestre (Costa Esmeralda), Barrio Ecuestre Lote 32 | terreno 900 m², construido 222 m² | 3 dormitorios, 3 baños | a estrenar | https://www.epicrealestate.com.ar/p/8110312-Casa-en-Venta-en-Ecuestre-Barrio-Ecuestre-Lote-32
 - [EHO6359249] Casa en venta en Senderos IV | USD 295.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441

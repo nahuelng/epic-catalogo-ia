@@ -1,12 +1,12 @@
 Casas en venta de USD 300.000 a USD 500.000
-Actualizado: 2026-12-08 · 24 propiedades
+Actualizado: 2026-12-10 · 24 propiedades
 Cuándo usar este archivo: Para preguntas de casas con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EHO8382792] Casa en venta en Pinamar Norte | USD 305.000 | Pinamar Norte (Pinamar), Alcino al 300 | terreno 719 m², construido 210 m² | 4 dormitorios, 3 baños | cochera, antigüedad 20 años | https://www.epicrealestate.com.ar/p/8382792-Casa-en-Venta-en-Pinamar-Norte-Alcino-al-300
-- [EHO6503095] Casa en venta en Villarobles | USD 320.000 | Villarobles, Serena al 400 | terreno 492 m², construido 348 m² | 4 dormitorios, 3 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6503095-Casa-en-Venta-en-Villarobles-Serena-al-400
 - [EHO10468191] Casa en venta en Ecuestre | USD 320.000 | Ecuestre (Costa Esmeralda), Costa Esmeralda - Barrio Ecuestre Lote 252 | terreno 1000 m², construido 225 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/10468191-Casa-en-Venta-en-Ecuestre-Costa-Esmeralda---Barrio-Ecuestre-Lote-252
+- [EHO6503095] Casa en venta en Villarobles | USD 320.000 | Villarobles, Serena al 400 | terreno 492 m², construido 348 m² | 4 dormitorios, 3 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6503095-Casa-en-Venta-en-Villarobles-Serena-al-400
 - [EHO9584876] Casa en venta en Álamos II | USD 320.000 | Álamos II (Pinamar), De Los Alamos 1378 | terreno 1226 m², construido 200,8 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 6 años | https://www.epicrealestate.com.ar/p/9584876-Casa-en-Venta-en-Alamos-II-De-Los-Alamos-1378
 - [EHO7960414] Casa en venta en Álamos | USD 329.000 | Álamos (Pinamar), De las Garzas 1095 | terreno 769 m², construido 182,2 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7960414-Casa-en-Venta-en-Alamos-De-las-Garzas--1095
 - [EHO11681337] Casa en venta en Álamos II | USD 335.000 | Álamos II (Pinamar), Del Ancla al 2921, Álamos II, Pinamar, | terreno 1121,3 m², construido 195 m² | 4 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/11681337-Casa-en-Venta-en-Alamos-II-Del-Ancla-al-2921,-%C3%81lamos-II,-Pinamar,

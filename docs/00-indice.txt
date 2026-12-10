@@ -1,5 +1,5 @@
 ÍNDICE DEL CATÁLOGO DE EPIC REAL ESTATE (propiedades en venta)
-Actualizado: 2026-12-08 · 308 propiedades en venta (306 con precio publicado)
+Actualizado: 2026-12-10 · 313 propiedades en venta (311 con precio publicado)
 
 CÓMO USAR ESTE ÍNDICE
 1. Leé siempre este índice primero y abrí solo el archivo que corresponde a la pregunta; no recorras todo el catálogo.
@@ -10,7 +10,7 @@ CÓMO USAR ESTE ÍNDICE
 
 CANTIDAD POR TIPO
 - casa: 64
-- departamento: 183
+- departamento: 188
 - lote: 53
 - campo: 1
 - local: 1
@@ -24,14 +24,14 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - casas-300mil-a-500mil (24) → Casas en venta de USD 300.000 a USD 500.000
 - casas-mas-de-500mil (10) → Casas en venta más de USD 500.000
 - departamentos-hasta-100mil (36) → Departamentos en venta hasta USD 100.000
-- departamentos-100mil-a-200mil (74) → Departamentos en venta de USD 100.000 a USD 200.000
+- departamentos-100mil-a-200mil (79) → Departamentos en venta de USD 100.000 a USD 200.000
 - departamentos-200mil-a-350mil (56) → Departamentos en venta de USD 200.000 a USD 350.000
 - departamentos-mas-de-350mil (17) → Departamentos en venta más de USD 350.000
 - lotes-hasta-50mil (17) → Lotes en venta hasta USD 50.000
 - lotes-50mil-a-100mil (15) → Lotes en venta de USD 50.000 a USD 100.000
 - lotes-100mil-a-200mil (17) → Lotes en venta de USD 100.000 a USD 200.000
 - lotes-mas-de-200mil (4) → Lotes en venta más de USD 200.000
-- departamentos-monoambiente-y-1-dormitorio (78) → Departamentos de monoambiente y de 1 dormitorio
+- departamentos-monoambiente-y-1-dormitorio (83) → Departamentos de monoambiente y de 1 dormitorio
 - departamentos-2-dormitorios (89) → Departamentos de 2 dormitorios
 - departamentos-3-o-mas-dormitorios (16) → Departamentos de 3 o más dormitorios
 - casas-1-o-2-dormitorios (6) → Casas de 1 o 2 dormitorios
@@ -47,7 +47,7 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - depositos (4) → Depósitos en venta
 - naves-industriales (0) → Naves industriales en venta (vacío por ahora)
 - zona-alamos-pinamar (8) → Propiedades en venta en Álamos (Pinamar)
-- zona-centro-pinamar (26) → Propiedades en venta en Centro (Pinamar)
+- zona-centro-pinamar (31) → Propiedades en venta en Centro (Pinamar)
 - zona-costa-esmeralda (14) → Propiedades en venta en Costa Esmeralda
 - zona-el-salvaje-chacras-maritimas-villa-gesell (9) → Propiedades en venta en El Salvaje · Chacras Marítimas (Villa Gesell)
 - zona-mar-de-las-pampas (10) → Propiedades en venta en Mar de las Pampas
@@ -59,18 +59,18 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - zona-villarobles (26) → Propiedades en venta en Villarobles
 - zona-otras-zonas (83) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
 - tema-con-pileta-casas (33) → Con pileta (propia o del edificio) (casas). Casas o departamentos con pileta.
-- tema-con-pileta-departamentos (140) → Con pileta (propia o del edificio) (departamentos). Casas o departamentos con pileta.
+- tema-con-pileta-departamentos (145) → Con pileta (propia o del edificio) (departamentos). Casas o departamentos con pileta.
 - tema-con-cochera-casas (55) → Con cochera (casas). Casas o departamentos con cochera.
-- tema-con-cochera-departamentos (128) → Con cochera (departamentos). Casas o departamentos con cochera.
+- tema-con-cochera-departamentos (133) → Con cochera (departamentos). Casas o departamentos con cochera.
 - tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
-- tema-a-estrenar-o-en-construccion-departamentos (120) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
-- tema-bajaron-de-precio (2) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
-- tema-nuevas (3) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
+- tema-a-estrenar-o-en-construccion-departamentos (125) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
+- tema-bajaron-de-precio (3) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
+- tema-nuevas (8) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
 - catalogo-completo → todas las propiedades con detalle.
 
 ZONAS CON ARCHIVO PROPIO
 - Álamos (Pinamar): 8 → zona-alamos-pinamar
-- Centro (Pinamar): 26 → zona-centro-pinamar
+- Centro (Pinamar): 31 → zona-centro-pinamar
 - Costa Esmeralda: 14 → zona-costa-esmeralda
 - El Salvaje · Chacras Marítimas (Villa Gesell): 9 → zona-el-salvaje-chacras-maritimas-villa-gesell
 - Mar de las Pampas: 10 → zona-mar-de-las-pampas

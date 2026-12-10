@@ -1,10 +1,10 @@
 Departamentos en venta hasta USD 100.000
-Actualizado: 2026-12-08 · 36 propiedades
+Actualizado: 2026-12-10 · 36 propiedades
 Cuándo usar este archivo: Para preguntas de departamentos con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
-- [EAP10339961] Departamento en venta en Santa Teresita | USD 24.000 | Santa Teresita, 27 al 400 | construido 45 m² | 1 dormitorio, 1 baño | antigüedad 30 años | https://www.epicrealestate.com.ar/p/10339961-Departamento-en-Venta-en-Santa-Teresita-27-al-400
+- [EAP10339961] Departamento en venta en Santa Teresita | USD 23.900 | Santa Teresita, 27 al 400 | construido 45 m² | 1 dormitorio, 1 baño | antigüedad 30 años, bajó de precio | https://www.epicrealestate.com.ar/p/10339961-Departamento-en-Venta-en-Santa-Teresita-27-al-400
 - [EAP8513147] Departamento en venta en San Clemente del Tuyú | USD 28.500 | San Clemente del Tuyú, Av Talas esquina Av II Piso 5 Departamento E | construido 35 m² | 1 dormitorio, 1 baño | antigüedad 30 años | https://www.epicrealestate.com.ar/p/8513147-Departamento-en-Venta-en-San-Clemente-Del-Tuy%C3%BA-Av-Talas-esquina-Av-II-Piso-5-Departamento-E
 - [EAP14597485] Departamento en venta en Las Toninas | USD 35.000 | Las Toninas, Calle 5 entre 22 y 24 al 930 | construido 45 m² | 1 dormitorio, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/14597485-Departamento-en-Venta-en-Las-Toninas-Calle-5-entre-22-y-24-al-930
 - [EAP10345525] Departamento en venta en San Bernardo del Tuyú | USD 37.500 | San Bernardo del Tuyú, Av. Costanera al 4300 | construido 64 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/10345525-Departamento-en-Venta-en-San-Bernardo-Del-Tuyu-Av.-Costanera-al-4300

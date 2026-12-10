@@ -1,5 +1,5 @@
 Casas de 1 o 2 dormitorios
-Actualizado: 2026-12-08 · 6 propiedades
+Actualizado: 2026-12-10 · 6 propiedades
 Cuándo usar este archivo: Casas chicas o medianas.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

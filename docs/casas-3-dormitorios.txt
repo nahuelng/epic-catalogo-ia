@@ -1,5 +1,5 @@
 Casas de 3 dormitorios
-Actualizado: 2026-12-08 · 23 propiedades
+Actualizado: 2026-12-10 · 23 propiedades
 Cuándo usar este archivo: Casas de 3 dormitorios.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -12,8 +12,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO8634514] Casa en venta en Villarobles | USD 238.000 | Villarobles, Albatros 204 | terreno 1000 m², construido 190 m² | 3 dormitorios, 3 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/8634514-Casa-en-Venta-en-Villarobles-Villarobles---Albatros-204
 - [EHO7682136] Casa en venta en Pinamar Norte | USD 255.000 | Pinamar Norte (Pinamar), Av. Libertador entre Olimpo y Priamo al 4000 | terreno 842 m², construido 203 m² | 3 dormitorios, 3 baños | cochera, antigüedad 24 años | https://www.epicrealestate.com.ar/p/7682136-Casa-en-Venta-en-Pinamar-Norte-Av.-Libertador-entre-Olimpo-y-Priamo-al-4000
 - [EHO14350345] Casa en venta en Valeria del Mar | USD 270.000 | Valeria del Mar (Pinamar), Falucho San Martín entre Azopardo y Somellera | terreno 839,7 m², construido 230 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/14350345-Casa-en-Venta-en-Valeria-Del-Mar-Falucho-San-Mart%C3%ADn-entre-Azopardo-y-Somellera
-- [EHO8084727] Casa en venta en Costa Esmeralda | USD 280.000 | Costa Esmeralda, Barrio Golf Lote 318 | terreno 1000 m², construido 193 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/8084727-Casa-en-Venta-en-Costa-Esmeralda-Barrio-Golf-Lote-318
 - [EHO8110312] Casa en venta en Ecuestre | USD 280.000 | Ecuestre (Costa Esmeralda), Barrio Ecuestre Lote 32 | terreno 900 m², construido 222 m² | 3 dormitorios, 3 baños | a estrenar | https://www.epicrealestate.com.ar/p/8110312-Casa-en-Venta-en-Ecuestre-Barrio-Ecuestre-Lote-32
+- [EHO8084727] Casa en venta en Costa Esmeralda | USD 280.000 | Costa Esmeralda, Barrio Golf Lote 318 | terreno 1000 m², construido 193 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/8084727-Casa-en-Venta-en-Costa-Esmeralda-Barrio-Golf-Lote-318
 - [EHO13195660] Casa en venta en Valeria del Mar | USD 295.000 | Valeria del Mar, Parquer al 300 | terreno 465 m², construido 200 m² | 3 dormitorios, 2 baños | cochera, antigüedad 6 años | https://www.epicrealestate.com.ar/p/13195660-Casa-en-Venta-en-Valeria-Del-Mar-Parquer--al-300
 - [EHO8171031] Casa en venta en Costa Esmeralda | USD 299.000 | Costa Esmeralda, Ecuestre 331 | terreno 1000 m², construido 149,5 m² | 3 dormitorios, 3 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8171031-Casa-en-Venta-en-Costa-Esmeralda-Ecuestre-331
 - [EHO10468191] Casa en venta en Ecuestre | USD 320.000 | Ecuestre (Costa Esmeralda), Costa Esmeralda - Barrio Ecuestre Lote 252 | terreno 1000 m², construido 225 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/10468191-Casa-en-Venta-en-Ecuestre-Costa-Esmeralda---Barrio-Ecuestre-Lote-252

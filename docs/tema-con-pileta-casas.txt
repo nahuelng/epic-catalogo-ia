@@ -1,5 +1,5 @@
 Con pileta (propia o del edificio) (casas)
-Actualizado: 2026-12-08 · 33 propiedades
+Actualizado: 2026-12-10 · 33 propiedades
 Cuándo usar este archivo: Casas o departamentos con pileta.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -10,8 +10,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO8084727] Casa en venta en Costa Esmeralda | USD 280.000 | Costa Esmeralda, Barrio Golf Lote 318 | terreno 1000 m², construido 193 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/8084727-Casa-en-Venta-en-Costa-Esmeralda-Barrio-Golf-Lote-318
 - [EHO6841292] Casa en venta en Residencial I | USD 280.000 | Residencial I (Costa Esmeralda), Lote 425 | terreno 1000 m², construido 180 m² | 4 dormitorios, 2 baños | pileta, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6841292-Casa-en-Venta-en-Residencial-I-Residencial-I-Lote-425
 - [EHO6359249] Casa en venta en Senderos IV | USD 295.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
-- [EHO6503095] Casa en venta en Villarobles | USD 320.000 | Villarobles, Serena al 400 | terreno 492 m², construido 348 m² | 4 dormitorios, 3 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6503095-Casa-en-Venta-en-Villarobles-Serena-al-400
 - [EHO10468191] Casa en venta en Ecuestre | USD 320.000 | Ecuestre (Costa Esmeralda), Costa Esmeralda - Barrio Ecuestre Lote 252 | terreno 1000 m², construido 225 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/10468191-Casa-en-Venta-en-Ecuestre-Costa-Esmeralda---Barrio-Ecuestre-Lote-252
+- [EHO6503095] Casa en venta en Villarobles | USD 320.000 | Villarobles, Serena al 400 | terreno 492 m², construido 348 m² | 4 dormitorios, 3 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6503095-Casa-en-Venta-en-Villarobles-Serena-al-400
 - [EHO9584876] Casa en venta en Álamos II | USD 320.000 | Álamos II (Pinamar), De Los Alamos 1378 | terreno 1226 m², construido 200,8 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 6 años | https://www.epicrealestate.com.ar/p/9584876-Casa-en-Venta-en-Alamos-II-De-Los-Alamos-1378
 - [EHO7960414] Casa en venta en Álamos | USD 329.000 | Álamos (Pinamar), De las Garzas 1095 | terreno 769 m², construido 182,2 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7960414-Casa-en-Venta-en-Alamos-De-las-Garzas--1095
 - [EHO12431938] Casa en venta en Pinamar | USD 340.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 166,6 m² | 3 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12431938-Casa-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
