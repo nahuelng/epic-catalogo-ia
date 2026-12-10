@@ -72,16 +72,37 @@ for (const r of ok) {
   else if (p.precio && r.precio && r.precio > p.precio) subas.push(`${r.id}: ${p.precio} → ${r.precio}`);
   else if (p.precioAnterior && p.bajoEl && r.precio === p.precio && (Date.parse(hoy) - Date.parse(p.bajoEl)) / 864e5 <= 45) { r.precioAnterior = p.precioAnterior; r.bajoEl = p.bajoEl; }
 }
+// salidas: propiedades que estaban publicadas ayer y hoy ya no (no significa que se vendieron: pueden estar alquiladas, pausadas o dadas de baja)
+const okIds = new Set(ok.map((r) => r.id));
+const fallaSinBorrar = new Set(fallas.filter((f) => !String(f.motivo).startsWith("404")).map((f) => f.url));
+const retiradasHoy = [];
+if (hayBase && !arg("max")) {
+  for (const p of prev.propiedades) {
+    if (okIds.has(p.id) || fallaSinBorrar.has(p.url)) continue;
+    retiradasHoy.push({
+      id: p.id, epicId: p.epicId, url: p.url, tipo: p.tipo, titulo: p.titulo, zona: p.zona, localidad: p.localidad, direccion: p.direccion,
+      ultimoPrecio: p.precio, precioAnterior: p.precioAnterior ?? null, terreno: p.terreno, cubierta: p.cubierta, total: p.total,
+      ambientes: p.ambientes, dormitorios: p.dormitorios, banos: p.banos, cocheras: p.cocheras, antiguedad: p.antiguedad,
+      publicadaDesde: p.alta ?? null, retiradaEl: hoy, estado: "salió de publicación",
+    });
+  }
+}
 ok.sort((a, b) => a.tipo.localeCompare(b.tipo) || (a.precio ?? 1e12) - (b.precio ?? 1e12));
 
 const porTipo = {};
 ok.forEach((r) => (porTipo[r.tipo] = (porTipo[r.tipo] || 0) + 1));
 log("3) Resumen:");
 log(`   En venta ahora: ${ok.length} → ${Object.entries(porTipo).map(([t, n]) => `${n} ${t}`).join(", ")}`);
-log(hayBase ? `   Nuevas: ${nuevas.length} · Bajas de precio: ${bajas.length} · Subas de precio: ${subas.length}` : "   (primera importación: no se calculan altas ni bajas de precio todavía)");
+log(hayBase ? `   Nuevas: ${nuevas.length} · Bajas de precio: ${bajas.length} · Subas de precio: ${subas.length} · Salieron: ${retiradasHoy.length}` : "   (primera importación: no se calculan altas ni bajas de precio todavía)");
 if (flag("simulacro") || arg("max")) { log("Prueba: no se escribió nada."); process.exit(0); }
 
 const cambio = JSON.stringify(ok) !== JSON.stringify(prev.propiedades);
 if (cambio) escribir("data/catalogo.json", { generado: hoy, origen: "importador", propiedades: ok });
-escribir("data/ultima-importacion.json", { fecha: hoy, publicadas: ok.length, porTipo, conProblemas: fallas.length, fallas: fallas.slice(0, 40), nuevas, bajas, subas });
+if (hayBase) {
+  // archivo acumulativo de salidas (se agrega cada día; si una propiedad vuelve a publicarse, se quita)
+  const hist = leerJSON("data/retiradas.json", { retiradas: [] });
+  const previas = hist.retiradas.filter((x) => !okIds.has(x.id) && !(x.retiradaEl === hoy));
+  escribir("data/retiradas.json", { actualizado: hoy, nota: "Propiedades que dejaron de figurar publicadas en Epic. No significa que se vendieron. El último precio publicado no es el precio de cierre.", retiradas: [...previas, ...retiradasHoy] });
+}
+escribir("data/ultima-importacion.json", { fecha: hoy, publicadas: ok.length, porTipo, conProblemas: fallas.length, fallas: fallas.slice(0, 40), nuevas, bajas, subas, retiradas: retiradasHoy.map((r) => `${r.id}: ${r.titulo} | ${r.ultimoPrecio}`) });
 log(cambio ? "✔ data/catalogo.json actualizado." : "✔ Sin cambios respecto de ayer.");
