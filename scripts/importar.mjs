@@ -62,13 +62,14 @@ if (ok.length < 20) { console.error("✖ Se pudieron leer muy pocas fichas. No s
 if (!arg("max") && prev.propiedades.length >= 50 && ok.length < prev.propiedades.length * 0.7) { console.error(`✖ Se leyeron ${ok.length} fichas contra ${prev.propiedades.length} de la última vez. No se modifica nada.`); process.exit(1); }
 
 // historial: altas y bajas de precio
-const nuevas = [], bajas = [];
+const nuevas = [], bajas = [], subas = [];
 for (const r of ok) {
   const p = prevMap.get(r.id);
   if (!hayBase) continue;
   if (!p) { r.alta = hoy; nuevas.push(r.id); continue; }
   if (p.alta) r.alta = p.alta;
   if (p.precio && r.precio && r.precio < p.precio) { r.precioAnterior = p.precio; r.bajoEl = hoy; bajas.push(`${r.id}: ${p.precio} → ${r.precio}`); }
+  else if (p.precio && r.precio && r.precio > p.precio) subas.push(`${r.id}: ${p.precio} → ${r.precio}`);
   else if (p.precioAnterior && p.bajoEl && r.precio === p.precio && (Date.parse(hoy) - Date.parse(p.bajoEl)) / 864e5 <= 45) { r.precioAnterior = p.precioAnterior; r.bajoEl = p.bajoEl; }
 }
 ok.sort((a, b) => a.tipo.localeCompare(b.tipo) || (a.precio ?? 1e12) - (b.precio ?? 1e12));
@@ -77,10 +78,10 @@ const porTipo = {};
 ok.forEach((r) => (porTipo[r.tipo] = (porTipo[r.tipo] || 0) + 1));
 log("3) Resumen:");
 log(`   En venta ahora: ${ok.length} → ${Object.entries(porTipo).map(([t, n]) => `${n} ${t}`).join(", ")}`);
-log(hayBase ? `   Nuevas: ${nuevas.length} · Bajas de precio: ${bajas.length}` : "   (primera importación: no se calculan altas ni bajas de precio todavía)");
+log(hayBase ? `   Nuevas: ${nuevas.length} · Bajas de precio: ${bajas.length} · Subas de precio: ${subas.length}` : "   (primera importación: no se calculan altas ni bajas de precio todavía)");
 if (flag("simulacro") || arg("max")) { log("Prueba: no se escribió nada."); process.exit(0); }
 
 const cambio = JSON.stringify(ok) !== JSON.stringify(prev.propiedades);
 if (cambio) escribir("data/catalogo.json", { generado: hoy, origen: "importador", propiedades: ok });
-escribir("data/ultima-importacion.json", { fecha: hoy, publicadas: ok.length, porTipo, conProblemas: fallas.length, fallas: fallas.slice(0, 40), nuevas, bajas });
+escribir("data/ultima-importacion.json", { fecha: hoy, publicadas: ok.length, porTipo, conProblemas: fallas.length, fallas: fallas.slice(0, 40), nuevas, bajas, subas });
 log(cambio ? "✔ data/catalogo.json actualizado." : "✔ Sin cambios respecto de ayer.");
