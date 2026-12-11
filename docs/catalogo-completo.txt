@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-10 · 313 propiedades
+Actualizado: 2026-12-11 · 314 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -36,6 +36,9 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Electricidad, Gas natural, Pozo negro
   Características: Apto mascotas, Armarios empotrados, Calefacción por aire, Carpintería de aluminio, Estilo moderno, Luminoso, Parrilla techada, Puerta de garaje automática, Riego automático, Ubicación tranquila, Una planta, Ventanas doble acristalamiento
   Orientación: Noroeste
+- [EHO14548113] Casa en venta en Barrio Costa Esmeralda | USD 270.000 | Barrio Costa Esmeralda (Pinamar), Barrio Golf II Lote 441 | terreno 1000 m², construido 191 m² | 4 dormitorios, 4 baños | antigüedad 10 años | https://www.epicrealestate.com.ar/p/14548113-Casa-en-Venta-en-Barrio-Costa-Esmeralda-Barrio-Golf-II-Lote-441
+  Servicios: Agua corriente, Electricidad, Losa radiante general, Wifi
+  Características: Aire acondicionado individual, Alarma, Amoblado, Armarios empotrados, Barrio privado, Caldera, Calefacción por losa radiante, Cerramientos de PVC, Control de acceso, Lavarropas, Luminoso, Parrilla
 - [EHO7623694] Casa en venta en Cariló | USD 360.000 | Cariló, Cul de Sac Gorrión 198 | terreno 936 m², construido 260 m² | 3 dormitorios, 4 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/7623694-Casa-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n-198
   Servicios: Agua corriente, Gas natural, Electricidad, Cable, Wifi, TV por satélite, Red de desagües pluviales
   Características: Aire acondicionado individual, Alarma, Hidromasaje, Parrilla, Al bosque, Apto mascotas, Riego automático, Una planta, Ubicación tranquila, Armarios empotrados, Luminoso, Calefacción por radiadores
@@ -119,7 +122,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Electricidad, Pozo negro, Gas envasado, Wifi
   Características: Parrilla, Sauna, Solarium, Seguridad, Apto mascotas, Pileta, Riego automático, Luminoso, Laundry, Seguridad 24hs, Ascensor, Arboleda autóctona
   Orientación: Este
-- [EHO6924569] Casa en venta en Ostende | USD 139.000 | Ostende, Las palmas condominio UF 20 | terreno 242 m², construido 141 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6924569-Casa-en-Venta-en-Ostende-Las-palmas-condominio-UF-20
+- [EHO6924569] Casa en venta en Ostende | USD 139.000 | Ostende, La Palmas - UF 20 | terreno 242 m², construido 141 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6924569-Casa-en-Venta-en-Ostende-La-Palmas---UF-20
   Servicios: Agua corriente, Electricidad, Cable, Teléfono, Alumbrado público, Wifi
   Características: Luminoso, Aire acondicionado individual, Armarios empotrados, Parrilla techada, Una planta, Zonas verdes, Amoblado, Alarma, Amenities, Pileta, Sala de juegos, Quincho
   Orientación: Este
@@ -215,7 +218,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cable, Electricidad, Gas natural, Wifi
   Características: Alarma, Aire acondicionado individual, Al bosque, Amenities, Arboleda autóctona, Caldera, Calefacción por gas, Calefacción tiro balanceado, Cancha de fútbol, Cancha de tenis, Cerramientos de PVC, Club house
   Orientación: Sur
-- [EHO6359249] Casa en venta en Senderos IV | USD 295.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
+- [EHO6359249] Casa en venta en Senderos IV | USD 290.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
   Servicios: Electricidad
   Características: Luminoso, Pileta, Seguridad, Amenities, Apto mascotas, Jardín, Cocina, Living comedor, Lavadero
   Orientación: Noreste
@@ -304,7 +307,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Teléfono, Cable, Agua potable, Wifi, Alumbrado público, Encargado, TV cable en el edificio
   Características: Aire acondicionado individual, Amoblado, Calefacción, Gimnasio, Parrilla, Sala de juegos, Solarium, Pileta, Riego automático, Carpintería de aluminio, Pileta comunitaria, Caldera
   Orientación: Este
-- [EAP8070381] Departamento en venta en Centro | USD 120.000 | Centro (Pinamar), Estilo Pinamar IV piso 2 UF 13 | construido 48,9 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 9 años | https://www.epicrealestate.com.ar/p/8070381-Departamento-en-Venta-en-Centro-Estilo-Pinamar-IV-piso-2-UF-13
+- [EAP8070381] Departamento en venta en Centro | USD 120.000 | Centro (Pinamar), Estilo IV - 2° UF 13 | construido 48,9 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 9 años | https://www.epicrealestate.com.ar/p/8070381-Departamento-en-Venta-en-Centro-Estilo-IV---2%C2%B0-UF-13
   Servicios: Agua corriente, Gas natural, Electricidad, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Amoblado, Parrilla, Sala de juegos, Solarium, SUM, Doble acristalamiento, Suelo radiante, Ventanas doble acristalamiento, Zona de parrillas, Portones eléctricos, Luminoso
   Orientación: Sudeste
@@ -320,7 +323,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Pavimento, Cable, Agua potable, Wifi, Alumbrado público
   Características: Solarium, Pileta, Pileta comunitaria, Estilo moderno, En construcción, Zona de parrillas, Restaurante, Luminoso, Zona apta para turismo, Cochera fija, Pileta descubierta, Amenities
   Orientación: Norte
-- [AP7205585] Departamento en venta en Centro | USD 135.932 | Centro (Pinamar), Acqua UF 203 | terreno 1905 m², construido 41 m² | 1 dormitorio, 1 baño | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7205585-Departamento-en-Venta-en-Centro-Acqua-UF-203
+- [AP7205585] Departamento en venta en Centro | USD 135.932 | Centro (Pinamar), Acqua - UF 203 | terreno 1905 m², construido 41 m² | 1 dormitorio, 1 baño | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7205585-Departamento-en-Venta-en-Centro-Acqua---UF-203
   Servicios: Agua corriente, Cloaca, Electricidad, Agua potable, Alumbrado público
   Características: Parrilla, Sala de juegos, Solarium, SUM, Pileta, Calefacción central, Pileta comunitaria, Estilo moderno, Armarios empotrados, Termo eléctrico, Portones eléctricos, Luminoso
   Orientación: Norte
@@ -360,7 +363,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Pavimento, Agua potable, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Amoblado, Gimnasio, Solarium, SUM, Pileta, Carpintería de aluminio, Doble acristalamiento, Suelo radiante, Termo eléctrico, Portones eléctricos, Luminoso
   Orientación: Este
-- [AP7398147] Departamento en venta en Centro | USD 284.872 | Centro (Pinamar), Acqua UF 401 | terreno 1905 m², construido 86,5 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7398147-Departamento-en-Venta-en-Centro-Acqua-UF-401
+- [AP7398147] Departamento en venta en Centro | USD 284.872 | Centro (Pinamar), Acqua - UF 201 | terreno 1905 m², construido 86,5 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7398147-Departamento-en-Venta-en-Centro-Acqua---UF-201
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Pavimento, Agua potable, Wifi, Alumbrado público
   Características: Parrilla, Solarium, SUM, Pileta, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Ventanas doble acristalamiento, Luminoso, Zona apta para turismo, Laundry, Cochera fija
   Orientación: Norte
@@ -472,7 +475,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Agua potable, Alumbrado público, Electricidad, Internet, Wifi
   Características: Zonas verdes, Zona apta para turismo, Ubicación tranquila, Doble acristalamiento, Estilo moderno, Luminoso, Preinstalación de aire acondicionado, Parrilla, Parrilla individual en departamento, En construcción, Cocina, Living comedor
   Orientación: Norte
-- [EAP7536937] Departamento en venta en Mar de Ostende | USD 290.000 | Mar de Ostende (Pinamar), Belgrano al 700 | terreno 2040 m², construido 78,2 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7536937-Departamento-en-Venta-en-Mar-de-ostende-Belgrano-al-700
+- [EAP7536937] Departamento en venta en Mar de Ostende | USD 290.000 | Mar de Ostende (Pinamar), Cercis - 1° A | terreno 2040 m², construido 78,2 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7536937-Departamento-en-Venta-en-Mar-de-ostende-Cercis---1%C2%B0-A
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
   Características: Calefacción, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas doble acristalamiento, Luminoso, Zona apta para turismo
   Orientación: Este
@@ -480,11 +483,11 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Internet, Electricidad
   Características: Gimnasio, Laundry, Solarium, SUM, Luminoso, Pileta, Amenities, Escritorio, Cocina, Oficina, Lavadero, Living comedor
   Orientación: Este
-- [AP7669286] Departamento en venta en Náyades I | USD 61.805 | Náyades I (Pinamar), Xuum UF 102 | terreno 1000 m², construido 35 m² | 1 ambiente | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7669286-Departamento-en-Venta-en-Nayades-I-Xuum-UF-102
+- [AP7761045] Departamento en venta en Náyades I | USD 61.805 | Náyades I (Pinamar), Xuum - UF 102 | terreno 1000 m², construido 34,5 m² | 1 ambiente | pileta, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7761045-Departamento-en-Venta-en-Nayades-I-Xuum---UF-102
   Servicios: Internet, Electricidad
   Características: Gimnasio, Solarium, SUM, Pileta, Luminoso, Laundry, Amenities, Cocina, Oficina, Lavadero, Living comedor, Toilette
   Orientación: Este
-- [AP7761045] Departamento en venta en Náyades I | USD 72.810 | Náyades I (Pinamar), Xuum UF 100 | terreno 1000 m², construido 40,5 m² | 1 ambiente | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7761045-Departamento-en-Venta-en-Nayades-I-Xuum-UF-100
+- [AP7669286] Departamento en venta en Náyades I | USD 72.810 | Náyades I (Pinamar), Xuum - UF 100 | terreno 1000 m², construido 40,5 m² | 1 ambiente | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7669286-Departamento-en-Venta-en-Nayades-I-Xuum---UF-100
   Servicios: Internet, Electricidad
   Características: Gimnasio, Solarium, SUM, Pileta, Luminoso, Laundry, Amenities, Cocina, Oficina, Lavadero, Living comedor, Toilette
   Orientación: Este
@@ -508,9 +511,9 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Electricidad, Instalación eléctrica subterránea.
   Características: Barrio privado, Calefacción f/c, Cancha de tenis, Doble acristalamiento, Estilo moderno, Grupo electrógeno, Gimnasio, Parrilla, Luminoso, Lavavajillas, Pileta descubierta, Seguridad
   Orientación: Sudeste
-- [EAP8437814] Departamento en venta en Ostende | USD 89.000 | Ostende (Pinamar), Progreso al 252 | terreno 933 m², construido 56,3 m² | 2 dormitorios, 1 baño | cochera, antigüedad 25 años | https://www.epicrealestate.com.ar/p/8437814-Departamento-en-Venta-en-Ostende-Progreso-al-252
-  Servicios: Agua corriente, Alumbrado público, Cloaca, Electricidad, Gas natural, Internet
-  Características: Armarios empotrados, Calefacción, Calefacción por gas, Cochera fija, Luminoso, Parrilla, Persianas, Termotanque individual, Ubicación tranquila, Zona apta para turismo, Zonas verdes, Balcón
+- [EAP8437814] Departamento en venta en Ostende | USD 85.000 | Ostende (Pinamar), Progreso al 252 | terreno 933 m², construido 56 m² | 2 dormitorios, 1 baño | cochera, antigüedad 25 años, bajó de precio | https://www.epicrealestate.com.ar/p/8437814-Departamento-en-Venta-en-Ostende-Progreso-al-252
+  Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Alumbrado público
+  Características: Parrilla, Cochera fija, Persianas, Luminoso, Termotanque individual, Ubicación tranquila, Zona apta para turismo, Zonas verdes, Calefacción por gas, Armarios empotrados, Calefacción, Jardín
   Orientación: Norte
 - [EAP13353736] Departamento en venta en Ostende | USD 129.000 | Ostende, Niza al 682 | terreno 290 m², construido 72 m² | 1 dormitorio, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/13353736-Departamento-en-Venta-en-Ostende-Niza-al-682
   Servicios: Agua corriente, Electricidad, Alumbrado público, Gas natural
@@ -520,14 +523,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Cloaca, Wifi, Pavimento, Gas natural, Electricidad
   Características: Apto mascotas, Luminoso, Termotanque individual, Zona apta para turismo, Ubicación tranquila, Calefacción, Cocina
   Orientación: Sur
-- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
-  Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
-  Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
-  Orientación: Sudeste
 - [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
   Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
   Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
   Orientación: Noreste
+- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+  Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
+  Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
+  Orientación: Sudeste
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
   Servicios: Cable, Gas natural, Wifi, Cloaca, Pavimento, Alumbrado público, Electricidad
   Características: Apto mascotas, Calefacción por gas, Amoblado, Calefacción, Cochera fija, Estilo moderno, Armarios empotrados, Luminoso, Parrilla individual en departamento, Parrilla, Cocina, Living comedor
@@ -855,7 +858,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Amoblado, Parrilla, Quincho, Solarium, SUM, Pileta, Pileta comunitaria, Estilo moderno, Ubicación tranquila, Luminoso, Zona apta para turismo
   Orientación: Oeste
-- [EAP8070100] Departamento en venta en Sur Playa | USD 205.000 | Sur Playa (Pinamar), Simbad el marino al 1200 | construido 148 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8070100-Departamento-en-Venta-en-Sur-Playa-Simbad-el-marino-al-1200
+- [EAP8070100] Departamento en venta en Sur Playa | USD 205.000 | Sur Playa (Pinamar), La Argentina Beach IV - 3° D | construido 148 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8070100-Departamento-en-Venta-en-Sur-Playa-La-Argentina-Beach-IV---3%C2%B0-D
   Servicios: Electricidad
   Características: Gimnasio, Parrilla, Quincho, SUM, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Video cámaras, Ubicación tranquila, Armarios empotrados, Ventanas doble acristalamiento
   Orientación: Suroeste
@@ -1207,10 +1210,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Gas natural, Internet, Electricidad, Teléfono, Wifi
   Características: Cocina
   Orientación: Sur
-- [ST7832429] Dep%C3%B3sito en venta en Pinamar | USD 30.000 | Pinamar (Interior Buenos Aires), Nave 100 D5 | terreno 340 m², construido 180 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832429-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D5
+- [ST7832429] Dep%C3%B3sito en venta en Pinamar | USD 32.000 | Pinamar (Interior Buenos Aires), Nave 100 - D4 | terreno 297,5 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832429-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100---D4
   Servicios: Internet, Electricidad, Wifi
   Características: Seguridad
-- [ST7832111] Dep%C3%B3sito en venta en Pinamar | USD 32.000 | Pinamar (Interior Buenos Aires), Nave 100 D9 | terreno 297,5 m², construido 210 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832111-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D9
+- [ST7832111] Dep%C3%B3sito en venta en Pinamar | USD 36.000 | Pinamar (Interior Buenos Aires), Nave 100 - D17 | terreno 297,5 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832111-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100---D17
   Servicios: Internet, Electricidad, Wifi
   Características: Seguridad
 - [EGL8685330] Dep%C3%B3sito en venta en Pinamar | USD 120.000 | Pinamar, Ruta 11 km 400 - UF 2 | terreno 595 m², construido 200 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/8685330-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-2

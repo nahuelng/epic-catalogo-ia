@@ -1,5 +1,5 @@
 Propiedades publicadas en los últimos 15 días
-Actualizado: 2026-12-10 · 8 propiedades
+Actualizado: 2026-12-11 · 9 propiedades
 Cuándo usar este archivo: Novedades recientes.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -12,3 +12,4 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP14947661] Departamento en venta en Centro | USD 125.000 | Centro (Pinamar), Nuevo Bunge - UF 46 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947661-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-46
 - [EAP14947671] Departamento en venta en Centro | USD 145.000 | Centro (Pinamar), Nuevo Bunge - UF 45 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947671-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-45
 - [EAP10325408] Departamento en venta en Pinamar Norte | USD 175.000 | Pinamar Norte (Pinamar), Florentino Ameghino al 4600 | construido 47,3 m² | 1 dormitorio | pileta, a estrenar | https://www.epicrealestate.com.ar/p/10325408-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-al-4600
+- [EHO14548113] Casa en venta en Barrio Costa Esmeralda | USD 270.000 | Barrio Costa Esmeralda (Pinamar), Barrio Golf II Lote 441 | terreno 1000 m², construido 191 m² | 4 dormitorios, 4 baños | antigüedad 10 años | https://www.epicrealestate.com.ar/p/14548113-Casa-en-Venta-en-Barrio-Costa-Esmeralda-Barrio-Golf-II-Lote-441

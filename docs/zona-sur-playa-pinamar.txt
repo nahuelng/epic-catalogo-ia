@@ -1,5 +1,5 @@
 Propiedades en venta en Sur Playa (Pinamar)
-Actualizado: 2026-12-10 · 10 propiedades
+Actualizado: 2026-12-11 · 10 propiedades
 Cuándo usar este archivo: Para preguntas sobre Sur Playa (Pinamar), de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -11,6 +11,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP8062778] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF F | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8062778-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-F
 - [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
 - [EAP7609530] Departamento en venta en Sur Playa | USD 190.000 | Sur Playa (Pinamar), Le Mar - 3° UF 46 | terreno 2148 m², construido 71,7 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7609530-Departamento-en-Venta-en-Sur-Playa-Le-Mar---3%C2%B0-UF-46
-- [EAP8070100] Departamento en venta en Sur Playa | USD 205.000 | Sur Playa (Pinamar), Simbad el marino al 1200 | construido 148 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8070100-Departamento-en-Venta-en-Sur-Playa-Simbad-el-marino-al-1200
+- [EAP8070100] Departamento en venta en Sur Playa | USD 205.000 | Sur Playa (Pinamar), La Argentina Beach IV - 3° D | construido 148 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8070100-Departamento-en-Venta-en-Sur-Playa-La-Argentina-Beach-IV---3%C2%B0-D
 - [EAP7795697] Departamento en venta en Sur Playa | USD 210.000 | Sur Playa (Pinamar), Le Mar - 3° UF 45 | terreno 2148 m², construido 71,2 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7795697-Departamento-en-Venta-en-Sur-Playa-Le-Mar---3%C2%B0-UF-45
 - [EAP7795467] Departamento en venta en Sur Playa | USD 287.000 | Sur Playa (Pinamar), Le Mar - PB UF 31 | terreno 2148 m², construido 102,1 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7795467-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-31

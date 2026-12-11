@@ -1,5 +1,5 @@
 ÍNDICE DEL CATÁLOGO DE EPIC REAL ESTATE (propiedades en venta)
-Actualizado: 2026-12-10 · 313 propiedades en venta (311 con precio publicado)
+Actualizado: 2026-12-11 · 314 propiedades en venta (312 con precio publicado)
 
 CÓMO USAR ESTE ÍNDICE
 1. Leé siempre este índice primero y abrí solo el archivo que corresponde a la pregunta; no recorras todo el catálogo.
@@ -9,7 +9,7 @@ CÓMO USAR ESTE ÍNDICE
 5. Solo se informan propiedades EN VENTA. Nahuel no trabaja alquileres (ni anuales ni temporarios): no des información ni precios de alquiler.
 
 CANTIDAD POR TIPO
-- casa: 64
+- casa: 65
 - departamento: 188
 - lote: 53
 - campo: 1
@@ -20,7 +20,7 @@ CANTIDAD POR TIPO
 
 ATAJOS (nombre del archivo → cuándo usarlo)
 - casas-hasta-150mil (5) → Casas en venta hasta USD 150.000
-- casas-150mil-a-300mil (23) → Casas en venta de USD 150.000 a USD 300.000
+- casas-150mil-a-300mil (24) → Casas en venta de USD 150.000 a USD 300.000
 - casas-300mil-a-500mil (24) → Casas en venta de USD 300.000 a USD 500.000
 - casas-mas-de-500mil (10) → Casas en venta más de USD 500.000
 - departamentos-hasta-100mil (36) → Departamentos en venta hasta USD 100.000
@@ -36,7 +36,7 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - departamentos-3-o-mas-dormitorios (16) → Departamentos de 3 o más dormitorios
 - casas-1-o-2-dormitorios (6) → Casas de 1 o 2 dormitorios
 - casas-3-dormitorios (23) → Casas de 3 dormitorios
-- casas-4-o-mas-dormitorios (35) → Casas de 4 o más dormitorios
+- casas-4-o-mas-dormitorios (36) → Casas de 4 o más dormitorios
 - ph (0) → PH en venta (vacío por ahora)
 - campos (1) → Campos en venta
 - chacras (0) → Chacras en venta (vacío por ahora)
@@ -57,15 +57,15 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - zona-sur-playa-pinamar (10) → Propiedades en venta en Sur Playa (Pinamar)
 - zona-valeria-del-mar (18) → Propiedades en venta en Valeria del Mar
 - zona-villarobles (26) → Propiedades en venta en Villarobles
-- zona-otras-zonas (83) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
+- zona-otras-zonas (84) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
 - tema-con-pileta-casas (33) → Con pileta (propia o del edificio) (casas). Casas o departamentos con pileta.
 - tema-con-pileta-departamentos (145) → Con pileta (propia o del edificio) (departamentos). Casas o departamentos con pileta.
 - tema-con-cochera-casas (55) → Con cochera (casas). Casas o departamentos con cochera.
 - tema-con-cochera-departamentos (133) → Con cochera (departamentos). Casas o departamentos con cochera.
 - tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
 - tema-a-estrenar-o-en-construccion-departamentos (125) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
-- tema-bajaron-de-precio (3) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
-- tema-nuevas (8) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
+- tema-bajaron-de-precio (6) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
+- tema-nuevas (9) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
 - catalogo-completo → todas las propiedades con detalle.
 
 ZONAS CON ARCHIVO PROPIO

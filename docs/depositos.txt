@@ -1,10 +1,10 @@
 Depósitos en venta
-Actualizado: 2026-12-10 · 4 propiedades
+Actualizado: 2026-12-11 · 4 propiedades
 Cuándo usar este archivo: Para preguntas sobre depósitos.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
-- [ST7832429] Dep%C3%B3sito en venta en Pinamar | USD 30.000 | Pinamar (Interior Buenos Aires), Nave 100 D5 | terreno 340 m², construido 180 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832429-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D5
-- [ST7832111] Dep%C3%B3sito en venta en Pinamar | USD 32.000 | Pinamar (Interior Buenos Aires), Nave 100 D9 | terreno 297,5 m², construido 210 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832111-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100-D9
+- [ST7832429] Dep%C3%B3sito en venta en Pinamar | USD 32.000 | Pinamar (Interior Buenos Aires), Nave 100 - D4 | terreno 297,5 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832429-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100---D4
+- [ST7832111] Dep%C3%B3sito en venta en Pinamar | USD 36.000 | Pinamar (Interior Buenos Aires), Nave 100 - D17 | terreno 297,5 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7832111-Dep%C3%B3sito-en-Venta-en-Pinamar-Nave-100---D17
 - [EGL8685330] Dep%C3%B3sito en venta en Pinamar | USD 120.000 | Pinamar, Ruta 11 km 400 - UF 2 | terreno 595 m², construido 200 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/8685330-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-2
 - [EGL7586962] Dep%C3%B3sito en venta en Pinamar | USD 220.000 | Pinamar, Ruta 11 km 400 - UF 1 | terreno 595 m², construido 420 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/7586962-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-1

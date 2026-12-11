@@ -1,5 +1,5 @@
 Propiedades en venta en Mar de las Pampas
-Actualizado: 2026-12-10 · 10 propiedades
+Actualizado: 2026-12-11 · 10 propiedades
 Cuándo usar este archivo: Para preguntas sobre Mar de las Pampas, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

@@ -1,5 +1,5 @@
 A estrenar o en construcción (casas)
-Actualizado: 2026-12-10 · 32 propiedades
+Actualizado: 2026-12-11 · 32 propiedades
 Cuándo usar este archivo: Para quien busca algo nuevo o en obra.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -12,7 +12,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO12426572] Casa en venta en Pinamar | USD 260.000 | Pinamar, Cul de Sac, Félix de Azara s/n al 100 | terreno 9957 m², construido 113,7 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12426572-Casa-en-Venta-en-Pinamar-Cul-de-Sac,-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO14350345] Casa en venta en Valeria del Mar | USD 270.000 | Valeria del Mar (Pinamar), Falucho San Martín entre Azopardo y Somellera | terreno 839,7 m², construido 230 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/14350345-Casa-en-Venta-en-Valeria-Del-Mar-Falucho-San-Mart%C3%ADn-entre-Azopardo-y-Somellera
 - [EHO8110312] Casa en venta en Ecuestre | USD 280.000 | Ecuestre (Costa Esmeralda), Barrio Ecuestre Lote 32 | terreno 900 m², construido 222 m² | 3 dormitorios, 3 baños | a estrenar | https://www.epicrealestate.com.ar/p/8110312-Casa-en-Venta-en-Ecuestre-Barrio-Ecuestre-Lote-32
-- [EHO6359249] Casa en venta en Senderos IV | USD 295.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
+- [EHO6359249] Casa en venta en Senderos IV | USD 290.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
 - [EHO8171031] Casa en venta en Costa Esmeralda | USD 299.000 | Costa Esmeralda, Ecuestre 331 | terreno 1000 m², construido 149,5 m² | 3 dormitorios, 3 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8171031-Casa-en-Venta-en-Costa-Esmeralda-Ecuestre-331
 - [EHO6503095] Casa en venta en Villarobles | USD 320.000 | Villarobles, Serena al 400 | terreno 492 m², construido 348 m² | 4 dormitorios, 3 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6503095-Casa-en-Venta-en-Villarobles-Serena-al-400
 - [EHO7960414] Casa en venta en Álamos | USD 329.000 | Álamos (Pinamar), De las Garzas 1095 | terreno 769 m², construido 182,2 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7960414-Casa-en-Venta-en-Alamos-De-las-Garzas--1095

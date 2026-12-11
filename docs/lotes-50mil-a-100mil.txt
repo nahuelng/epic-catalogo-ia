@@ -1,5 +1,5 @@
 Lotes en venta de USD 50.000 a USD 100.000
-Actualizado: 2026-12-10 · 15 propiedades
+Actualizado: 2026-12-11 · 15 propiedades
 Cuándo usar este archivo: Para preguntas de lotes con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

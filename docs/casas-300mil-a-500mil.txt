@@ -1,5 +1,5 @@
 Casas en venta de USD 300.000 a USD 500.000
-Actualizado: 2026-12-10 · 24 propiedades
+Actualizado: 2026-12-11 · 24 propiedades
 Cuándo usar este archivo: Para preguntas de casas con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -11,8 +11,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO7960414] Casa en venta en Álamos | USD 329.000 | Álamos (Pinamar), De las Garzas 1095 | terreno 769 m², construido 182,2 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7960414-Casa-en-Venta-en-Alamos-De-las-Garzas--1095
 - [EHO11681337] Casa en venta en Álamos II | USD 335.000 | Álamos II (Pinamar), Del Ancla al 2921, Álamos II, Pinamar, | terreno 1121,3 m², construido 195 m² | 4 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/11681337-Casa-en-Venta-en-Alamos-II-Del-Ancla-al-2921,-%C3%81lamos-II,-Pinamar,
 - [EHO11681934] Casa en venta en Pinamar | USD 339.000 | Pinamar, De Los Álamos al 1300 | terreno 960 m², construido 163 m² | 3 dormitorios, 2 baños | a estrenar | https://www.epicrealestate.com.ar/p/11681934-Casa-en-Venta-en-Pinamar-De-Los-%C3%81lamos-al-1300
-- [EHO12431938] Casa en venta en Pinamar | USD 340.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 166,6 m² | 3 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12431938-Casa-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO7932433] Casa en venta en La Herradura | USD 340.000 | La Herradura (Pinamar), De La Cincha al 679 | terreno 1717 m², construido 200 m² | 3 dormitorios, 3 baños | pileta, antigüedad 6 años | https://www.epicrealestate.com.ar/p/7932433-Casa-en-Venta-en-La-Herradura-De-La-Cincha-al-679
+- [EHO12431938] Casa en venta en Pinamar | USD 340.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 166,6 m² | 3 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12431938-Casa-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO9485335] Casa en venta en Centro | USD 349.000 | Centro (Pinamar), De Las Artes al 600 | terreno 721,3 m², construido 250 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 25 años | https://www.epicrealestate.com.ar/p/9485335-Casa-en-Venta-en-Centro-De-Las-Artes--al-600
 - [EHO7623694] Casa en venta en Cariló | USD 360.000 | Cariló, Cul de Sac Gorrión 198 | terreno 936 m², construido 260 m² | 3 dormitorios, 4 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/7623694-Casa-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n-198
 - [EHO8088425] Casa en venta en Golf 2 | USD 365.000 | Golf 2 (Costa Esmeralda), Barrio Golf Lote 368 | terreno 1038 m², construido 257 m² | 4 dormitorios, 3 baños | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8088425-Casa-en-Venta-en-Golf-2-Barrio-Golf-Lote-368

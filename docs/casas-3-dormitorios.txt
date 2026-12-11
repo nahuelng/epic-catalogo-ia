@@ -1,10 +1,10 @@
 Casas de 3 dormitorios
-Actualizado: 2026-12-10 · 23 propiedades
+Actualizado: 2026-12-11 · 23 propiedades
 Cuándo usar este archivo: Casas de 3 dormitorios.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
-- [EHO6924569] Casa en venta en Ostende | USD 139.000 | Ostende, Las palmas condominio UF 20 | terreno 242 m², construido 141 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6924569-Casa-en-Venta-en-Ostende-Las-palmas-condominio-UF-20
+- [EHO6924569] Casa en venta en Ostende | USD 139.000 | Ostende, La Palmas - UF 20 | terreno 242 m², construido 141 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6924569-Casa-en-Venta-en-Ostende-La-Palmas---UF-20
 - [EHO9866209] Casa en venta en Villarobles | USD 140.000 | Villarobles, Serena 124 | terreno 983 m², construido 177 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/9866209-Casa-en-Venta-en-Villarobles-Villarobles---Serena-124
 - [EHO12422600] Casa en venta en Valeria del Mar | USD 179.000 | Valeria del Mar, Juan Gaboto al 100 | terreno 499 m², construido 143 m² | 3 dormitorios, 2 baños | cochera, antigüedad 34 años | https://www.epicrealestate.com.ar/p/12422600-Casa-en-Venta-en-Valeria-Del-Mar-Juan-Gaboto-al-100
 - [EHO11816645] Casa en venta en Pinamar | USD 215.000 | Pinamar, Av. Chapeaurouge al 19 | terreno 615 m², construido 155 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/11816645-Casa-en-Venta-en-Pinamar-Av.-Chapeaurouge-al-19
@@ -20,8 +20,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO9584876] Casa en venta en Álamos II | USD 320.000 | Álamos II (Pinamar), De Los Alamos 1378 | terreno 1226 m², construido 200,8 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 6 años | https://www.epicrealestate.com.ar/p/9584876-Casa-en-Venta-en-Alamos-II-De-Los-Alamos-1378
 - [EHO7960414] Casa en venta en Álamos | USD 329.000 | Álamos (Pinamar), De las Garzas 1095 | terreno 769 m², construido 182,2 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7960414-Casa-en-Venta-en-Alamos-De-las-Garzas--1095
 - [EHO11681934] Casa en venta en Pinamar | USD 339.000 | Pinamar, De Los Álamos al 1300 | terreno 960 m², construido 163 m² | 3 dormitorios, 2 baños | a estrenar | https://www.epicrealestate.com.ar/p/11681934-Casa-en-Venta-en-Pinamar-De-Los-%C3%81lamos-al-1300
-- [EHO12431938] Casa en venta en Pinamar | USD 340.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 166,6 m² | 3 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12431938-Casa-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO7932433] Casa en venta en La Herradura | USD 340.000 | La Herradura (Pinamar), De La Cincha al 679 | terreno 1717 m², construido 200 m² | 3 dormitorios, 3 baños | pileta, antigüedad 6 años | https://www.epicrealestate.com.ar/p/7932433-Casa-en-Venta-en-La-Herradura-De-La-Cincha-al-679
+- [EHO12431938] Casa en venta en Pinamar | USD 340.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 166,6 m² | 3 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12431938-Casa-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EHO9485335] Casa en venta en Centro | USD 349.000 | Centro (Pinamar), De Las Artes al 600 | terreno 721,3 m², construido 250 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 25 años | https://www.epicrealestate.com.ar/p/9485335-Casa-en-Venta-en-Centro-De-Las-Artes--al-600
 - [EHO7623694] Casa en venta en Cariló | USD 360.000 | Cariló, Cul de Sac Gorrión 198 | terreno 936 m², construido 260 m² | 3 dormitorios, 4 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/7623694-Casa-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n-198
 - [EHO6819726] Casa en venta en Álamos | USD 390.000 | Álamos (Pinamar), Boulevard De Los Alamos y Calandria 1200 | terreno 1202 m², construido 227 m² | 3 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/6819726-Casa-en-Venta-en-Alamos-Boulevard-De-Los-Alamos-y-Calandria-1200
