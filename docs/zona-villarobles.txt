@@ -1,5 +1,5 @@
 Propiedades en venta en Villarobles
-Actualizado: 2026-12-11 · 26 propiedades
+Actualizado: 2026-12-12 · 26 propiedades
 Cuándo usar este archivo: Para preguntas sobre Villarobles, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

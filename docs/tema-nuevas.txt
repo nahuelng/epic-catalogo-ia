@@ -1,5 +1,5 @@
 Propiedades publicadas en los últimos 15 días
-Actualizado: 2026-12-11 · 9 propiedades
+Actualizado: 2026-12-12 · 9 propiedades
 Cuándo usar este archivo: Novedades recientes.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

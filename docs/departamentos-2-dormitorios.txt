@@ -1,5 +1,5 @@
 Departamentos de 2 dormitorios
-Actualizado: 2026-12-11 · 89 propiedades
+Actualizado: 2026-12-12 · 89 propiedades
 Cuándo usar este archivo: Para quien busca 2 dormitorios.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -27,9 +27,9 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP8453004] Departamento en venta en Valeria del Mar | USD 129.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 95,1 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
 - [EAP8090257] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Del Melgacho al 1200 | terreno 600 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8090257-Departamento-en-Venta-en-Pinamar-Del-Melgacho--al-1200
 - [EAP8090977] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Av Libertador Sur al 600 | construido 61,5 m² | 2 dormitorios, 1 baño | cochera, antigüedad 27 años | https://www.epicrealestate.com.ar/p/8090977-Departamento-en-Venta-en-Pinamar-Av-Libertador-Sur-al-600
+- [EAP7782500] Departamento en venta en Sur Playa | USD 149.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
 - [EAP8693276] Departamento en venta en Pinamar | USD 150.000 | Pinamar, Avenida Nayades al 100 | terreno 3701 m², construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8693276-Departamento-en-Venta-en-Pinamar-Avenida-Nayades-al-100
 - [EAP8572972] Departamento en venta en Valeria del Mar | USD 156.000 | Valeria del Mar, Pesquero Narwal 75 | construido 75 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/8572972-Departamento-en-Venta-en-Valeria-Del-Mar-Pesquero-Narwal-75
-- [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
 - [AP8110242] Departamento en venta en Villarobles | USD 160.000 | Villarobles, Woodland UF B Piso 2 | construido 80 m² | 2 dormitorios, 1 baño | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8110242-Departamento-en-Venta-en-Villarobles-Villarobles---Woodland-UF-B--Piso-2
 - [EAP6945246] Departamento en venta en Mar de las Pampas | USD 180.000 | Mar de las Pampas, Paseo 172 y Avenida 3 - Colonia Marina | terreno 4800 m², construido 112 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/6945246-Departamento-en-Venta-en-Mar-De-Las-Pampas-Paseo-172-y-Avenida-3---Colonia-Marina
 - [EAP7480190] Departamento en venta en Pinamar Norte | USD 185.000 | Pinamar Norte (Pinamar), Nativa II - 4° G | terreno 14000 m², construido 69 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/7480190-Departamento-en-Venta-en-Pinamar-Norte-Nativa-II---4%C2%B0-G

@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-11 · 314 propiedades
+Actualizado: 2026-12-12 · 314 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -523,14 +523,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Cloaca, Wifi, Pavimento, Gas natural, Electricidad
   Características: Apto mascotas, Luminoso, Termotanque individual, Zona apta para turismo, Ubicación tranquila, Calefacción, Cocina
   Orientación: Sur
-- [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
-  Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
-  Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
-  Orientación: Noreste
 - [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
   Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
   Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
   Orientación: Sudeste
+- [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+  Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
+  Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
+  Orientación: Noreste
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
   Servicios: Cable, Gas natural, Wifi, Cloaca, Pavimento, Alumbrado público, Electricidad
   Características: Apto mascotas, Calefacción por gas, Amoblado, Calefacción, Cochera fija, Estilo moderno, Armarios empotrados, Luminoso, Parrilla individual en departamento, Parrilla, Cocina, Living comedor
@@ -691,8 +691,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Características: Aire acondicionado individual, Amoblado, Calefacción, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas de aluminio
   Orientación: Norte
 - [EAP5867355] Departamento en venta en Pinamar Norte | USD 210.000 | Pinamar Norte (Pinamar), Zeus II - 1° B | construido 68 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5867355-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---1%C2%B0-B
-  Servicios: Agua corriente, Electricidad, Wifi, Losa radiante general
-  Características: Aire acondicionado individual, Amoblado, Gimnasio, Hidromasaje, Parrilla, Solarium, SUM, Pileta, Riego automático, Luminoso, Seguridad digital, Pileta descubierta
+  Servicios: Agua corriente, Losa radiante general, Wifi, Electricidad
+  Características: Aire acondicionado individual, Amenities, Pileta, Luminoso, Parrilla, SUM, Amoblado, Hidromasaje, Riego automático, Gimnasio, Solarium, Pileta descubierta
   Orientación: Norte
 - [EAP7954142] Departamento en venta en Pinamar Norte | USD 220.000 | Pinamar Norte (Pinamar), Zeus II - 2° C | terreno 1703 m², construido 83 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/7954142-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---2%C2%B0-C
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
@@ -850,7 +850,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Electricidad, Alumbrado público
   Características: SUM, Laundry, Cochera fija, Microcine, Calefacción por aire, Calefacción f/c, Pileta descubierta, Amenities, Balcón, Cocina, Comedor diario
   Orientación: Norte
-- [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
+- [EAP7782500] Departamento en venta en Sur Playa | USD 149.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Amoblado, Parrilla, Quincho, Solarium, SUM, Pileta, Pileta comunitaria, Estilo moderno, Ubicación tranquila, Luminoso, Zona apta para turismo
   Orientación: Noroeste
@@ -1007,8 +1007,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Características: Gimnasio, SUM, Apto mascotas, Pileta, Suelo radiante, Ubicación tranquila, Zona de parrillas, Restaurante, Zona apta para turismo, Cerramientos de PVC, Microcine, Zonas verdes
   Orientación: Oeste
 - [EAP7883383] Departamento en venta en Villarobles | USD 387.530 | Villarobles, Arenas Villarobles - Comunidad Summer UF 502 | terreno 10662 m², construido 117 m² | 3 dormitorios, 2 baños | pileta, en construcción | https://www.epicrealestate.com.ar/p/7883383-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-502
-  Servicios: Agua corriente, Electricidad, Cable, Agua potable
-  Características: Aire acondicionado individual, Calefacción, Centro de deportes, Gimnasio, Apto mascotas, Pileta, Doble acristalamiento, Estilo moderno, Armarios empotrados, En construcción, Laundry, Pileta climatizada
+  Servicios: Agua corriente, Cable, Agua potable, Electricidad
+  Características: Accesibilidad c/ movilidad reducida, Apto mascotas, Aire acondicionado individual, Amenities, Armarios empotrados, Calefacción, Cancha de tenis, Centro de deportes, Categoría, Cerramientos de PVC, Doble acristalamiento, En construcción
   Orientación: Este
 - [ELA11826495] Terreno en venta en Álamos | USD 79.000 | Álamos (Pinamar), Barrio Álamos, calle De la Bitácora entre De la Calandria y De las Garzas | terreno 899 m² | a estrenar | https://www.epicrealestate.com.ar/p/11826495-Terreno-en-Venta-en-Alamos-Barrio-%C3%81lamos,-calle-De-la-Bit%C3%A1cora-entre-De-la-Calandria-y-De-las-Garzas
   Orientación: Norte

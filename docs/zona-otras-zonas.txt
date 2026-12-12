@@ -1,5 +1,5 @@
 Propiedades en venta en otras zonas
-Actualizado: 2026-12-11 · 84 propiedades
+Actualizado: 2026-12-12 · 84 propiedades
 Cuándo usar este archivo: Zonas con pocas propiedades; cada línea indica la zona.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

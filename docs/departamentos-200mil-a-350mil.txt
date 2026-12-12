@@ -1,5 +1,5 @@
 Departamentos en venta de USD 200.000 a USD 350.000
-Actualizado: 2026-12-11 · 56 propiedades
+Actualizado: 2026-12-12 · 56 propiedades
 Cuándo usar este archivo: Para preguntas de departamentos con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

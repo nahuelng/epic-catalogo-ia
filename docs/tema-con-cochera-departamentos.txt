@@ -1,5 +1,5 @@
 Con cochera (departamentos)
-Actualizado: 2026-12-11 · 133 propiedades
+Actualizado: 2026-12-12 · 133 propiedades
 Cuándo usar este archivo: Casas o departamentos con cochera.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -55,9 +55,9 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP14947671] Departamento en venta en Centro | USD 145.000 | Centro (Pinamar), Nuevo Bunge - UF 45 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947671-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-45
 - [EHO12432564] Departamento en venta en Pinamar | USD 145.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 60,4 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12432564-Departamento-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EAP10346224] Departamento en venta en Valeria del Mar | USD 145.000 | Valeria del Mar, Coronel Azopardo al 1700 | construido 63,3 m² | 1 dormitorio, 2 baños | pileta, cochera, antigüedad 5 años | https://www.epicrealestate.com.ar/p/10346224-Departamento-en-Venta-en-Valeria-Del-Mar-Coronel-Azopardo--al-1700
+- [EAP7782500] Departamento en venta en Sur Playa | USD 149.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
 - [EAP8693276] Departamento en venta en Pinamar | USD 150.000 | Pinamar, Avenida Nayades al 100 | terreno 3701 m², construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8693276-Departamento-en-Venta-en-Pinamar-Avenida-Nayades-al-100
 - [EAP8572972] Departamento en venta en Valeria del Mar | USD 156.000 | Valeria del Mar, Pesquero Narwal 75 | construido 75 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/8572972-Departamento-en-Venta-en-Valeria-Del-Mar-Pesquero-Narwal-75
-- [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
 - [EAP7048856] Departamento en venta en Pinamar Norte | USD 159.000 | Pinamar Norte (Pinamar), Florentino Ameghino 4600 - UF 428 | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/7048856-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-4600---UF-428
 - [EAP6844869] Departamento en venta en Pinamar Norte | USD 165.000 | Pinamar Norte (Pinamar), Zeus II - 1° C - al 4000 | terreno 2000 m², construido 55 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/6844869-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---1%C2%B0-C---al-4000
 - [EAP8089675] Departamento en venta en Villa Gesell | USD 167.000 | Villa Gesell, Paseo 111 131 Piso 3 | construido 94,6 m² | 3 dormitorios, 2 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/8089675-Departamento-en-Venta-en-Villa-Gesell-Paseo-111-131-Piso-3

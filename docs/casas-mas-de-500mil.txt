@@ -1,5 +1,5 @@
 Casas en venta más de USD 500.000
-Actualizado: 2026-12-11 · 10 propiedades
+Actualizado: 2026-12-12 · 10 propiedades
 Cuándo usar este archivo: Para preguntas de casas con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

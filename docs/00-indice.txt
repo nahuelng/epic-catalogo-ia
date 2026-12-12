@@ -1,5 +1,5 @@
 ÍNDICE DEL CATÁLOGO DE EPIC REAL ESTATE (propiedades en venta)
-Actualizado: 2026-12-11 · 314 propiedades en venta (312 con precio publicado)
+Actualizado: 2026-12-12 · 314 propiedades en venta (312 con precio publicado)
 
 CÓMO USAR ESTE ÍNDICE
 1. Leé siempre este índice primero y abrí solo el archivo que corresponde a la pregunta; no recorras todo el catálogo.
@@ -64,7 +64,7 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - tema-con-cochera-departamentos (133) → Con cochera (departamentos). Casas o departamentos con cochera.
 - tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
 - tema-a-estrenar-o-en-construccion-departamentos (125) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
-- tema-bajaron-de-precio (6) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
+- tema-bajaron-de-precio (7) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
 - tema-nuevas (9) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
 - catalogo-completo → todas las propiedades con detalle.
 

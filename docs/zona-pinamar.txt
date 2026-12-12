@@ -1,12 +1,12 @@
 Propiedades en venta en Pinamar
-Actualizado: 2026-12-11 · 47 propiedades
+Actualizado: 2026-12-12 · 47 propiedades
 Cuándo usar este archivo: Para preguntas sobre Pinamar, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EAP12965495] Departamento en venta en Pinamar | USD 47.000 | Pinamar, Av. Constitución al 500 | construido 33 m² | 1 baño, 1 ambiente | antigüedad 40 años | https://www.epicrealestate.com.ar/p/12965495-Departamento-en-Venta-en-Pinamar-Av.-Constituci%C3%B3n--al-500
-- [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
 - [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+- [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
 - [ELA7373625] Terreno en venta en Pinamar | USD 69.000 | Pinamar, Gulliver al 500 | terreno 787 m² | a estrenar | https://www.epicrealestate.com.ar/p/7373625-Terreno-en-Venta-en-Pinamar-Gulliver-al-500
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
 - [ELA7863042] Terreno en venta en Pinamar | USD 89.000 | Pinamar, Lote en Barrio Bosques Pinamar | terreno 1144,1 m² | a estrenar | https://www.epicrealestate.com.ar/p/7863042-Terreno-en-Venta-en-Pinamar-Lote-en-Barrio-Bosques-Pinamar

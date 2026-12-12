@@ -1,5 +1,5 @@
 Propiedades que bajaron de precio en los últimos 45 días
-Actualizado: 2026-12-11 · 6 propiedades
+Actualizado: 2026-12-12 · 7 propiedades
 Cuándo usar este archivo: Oportunidades: bajaron de precio hace poco.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -9,4 +9,5 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA9866477] Terreno en venta en Costa Esmeralda | USD 49.900 | Costa Esmeralda, Senderos III | terreno 924 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/9866477-Terreno-en-Venta-en-Costa-Esmeralda-Costa-Esmeralda-Senderos-III
 - [AP7761045] Departamento en venta en Náyades I | USD 61.805 | Náyades I (Pinamar), Xuum - UF 102 | terreno 1000 m², construido 34,5 m² | 1 ambiente | pileta, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7761045-Departamento-en-Venta-en-Nayades-I-Xuum---UF-102
 - [EAP8437814] Departamento en venta en Ostende | USD 85.000 | Ostende (Pinamar), Progreso al 252 | terreno 933 m², construido 56 m² | 2 dormitorios, 1 baño | cochera, antigüedad 25 años, bajó de precio | https://www.epicrealestate.com.ar/p/8437814-Departamento-en-Venta-en-Ostende-Progreso-al-252
+- [EAP7782500] Departamento en venta en Sur Playa | USD 149.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
 - [EHO6359249] Casa en venta en Senderos IV | USD 290.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
