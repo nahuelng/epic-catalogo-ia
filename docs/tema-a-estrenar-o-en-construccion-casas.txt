@@ -1,5 +1,5 @@
 A estrenar o en construcción (casas)
-Actualizado: 2026-12-12 · 32 propiedades
+Actualizado: 2026-12-13 · 32 propiedades
 Cuándo usar este archivo: Para quien busca algo nuevo o en obra.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -25,8 +25,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO6728132] Casa en venta en Residencial I | USD 400.000 | Residencial I (Costa Esmeralda), 200 | terreno 1054 m², construido 323 m² | 4 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6728132-Casa-en-Venta-en-Residencial-I-Residencial-I-200
 - [EHO7959789] Casa en venta en Pioneros | USD 419.000 | Pioneros (Pinamar), Lote 3 – Barrio Pioneros | terreno 843 m², construido 240 m² | 3 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7959789-Casa-en-Venta-en-Pioneros-Lote-3-%E2%80%93-Barrio-Pioneros
 - [EHO6862522] Casa en venta en Álamos | USD 459.000 | Álamos (Pinamar), La Isla Del Golf al 300 | terreno 877 m², construido 275 m² | 4 dormitorios, 3 baños | en construcción | https://www.epicrealestate.com.ar/p/6862522-Casa-en-Venta-en-Alamos-La-Isla-Del-Golf-al-300
-- [EHO5925207] Casa en venta en Villarobles | USD 530.000 | Villarobles, Villa Robles Brisas al 500 | terreno 800 m², construido 262 m² | 5 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5925207-Casa-en-Venta-en-Villarobles-Villa-Robles-Brisas-al-500
 - [EHO7622060] Casa en venta en Pinamar Norte | USD 530.000 | Pinamar Norte (Pinamar), Artemisa al 300 | terreno 1239 m², construido 311 m² | 5 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7622060-Casa-en-Venta-en-Pinamar-Norte-Artemisa--al-300
+- [EHO5925207] Casa en venta en Villarobles | USD 530.000 | Villarobles, Villa Robles Brisas al 500 | terreno 800 m², construido 262 m² | 5 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5925207-Casa-en-Venta-en-Villarobles-Villa-Robles-Brisas-al-500
 - [EHO5837460] Casa en venta en Villarobles | USD 530.000 | Villarobles, Brisas 498 | terreno 800 m², construido 305 m² | 5 dormitorios, 5 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5837460-Casa-en-Venta-en-Villarobles-Villarobles---Brisas-498
 - [EHO7957272] Casa en venta en Residencial I | USD 530.000 | Residencial I (Costa Esmeralda), Residencial 1 | terreno 1226,8 m², construido 254,8 m² | 5 dormitorios, 4 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7957272-Casa-en-Venta-en-Residencial-I-Residencial--1
 - [EHO12025569] Casa en venta en Pioneros | USD 545.000 | Pioneros (Pinamar), Barrio Pioneros Lote 4 | terreno 700 m², construido 310 m² | 4 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/12025569-Casa-en-Venta-en-Pioneros-Barrio-Pioneros-Lote-4

@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-12 · 314 propiedades
+Actualizado: 2026-12-13 · 314 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -39,6 +39,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO14548113] Casa en venta en Barrio Costa Esmeralda | USD 270.000 | Barrio Costa Esmeralda (Pinamar), Barrio Golf II Lote 441 | terreno 1000 m², construido 191 m² | 4 dormitorios, 4 baños | antigüedad 10 años | https://www.epicrealestate.com.ar/p/14548113-Casa-en-Venta-en-Barrio-Costa-Esmeralda-Barrio-Golf-II-Lote-441
   Servicios: Agua corriente, Electricidad, Losa radiante general, Wifi
   Características: Aire acondicionado individual, Alarma, Amoblado, Armarios empotrados, Barrio privado, Caldera, Calefacción por losa radiante, Cerramientos de PVC, Control de acceso, Lavarropas, Luminoso, Parrilla
+  Orientación: Oeste
 - [EHO7623694] Casa en venta en Cariló | USD 360.000 | Cariló, Cul de Sac Gorrión 198 | terreno 936 m², construido 260 m² | 3 dormitorios, 4 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/7623694-Casa-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n-198
   Servicios: Agua corriente, Gas natural, Electricidad, Cable, Wifi, TV por satélite, Red de desagües pluviales
   Características: Aire acondicionado individual, Alarma, Hidromasaje, Parrilla, Al bosque, Apto mascotas, Riego automático, Una planta, Ubicación tranquila, Armarios empotrados, Luminoso, Calefacción por radiadores
@@ -415,11 +416,11 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Teléfono, Cable, Agua potable, Wifi, Alumbrado público, Red de desagües pluviales, Encargado
   Características: Aire acondicionado individual, Gimnasio, Parrilla, Sauna, Solarium, SUM, Apto mascotas, Pileta, Riego automático, Pileta comunitaria, Doble acristalamiento, Caldera
   Orientación: Norte
-- [EAP14597485] Departamento en venta en Las Toninas | USD 35.000 | Las Toninas, Calle 5 entre 22 y 24 al 930 | construido 45 m² | 1 dormitorio, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/14597485-Departamento-en-Venta-en-Las-Toninas-Calle-5-entre-22-y-24-al-930
+- [EAP14597485] Departamento en venta en Las Toninas | USD 28.000 | Las Toninas, Calle 5 entre 22 y 24 al 930 | construido 45 m² | 1 dormitorio, 1 baño | cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/14597485-Departamento-en-Venta-en-Las-Toninas-Calle-5-entre-22-y-24-al-930
   Servicios: Cloaca, Energia trifasica, Wifi, Instalación eléctrica subterránea.
   Características: Parrilla, Quincho, Solarium, Seguridad, Apto mascotas, Carpintería de aluminio, Parquet, Armarios empotrados, Puerta blindada, Termo eléctrico, Zona apta para turismo, Cochera fija
   Orientación: Oeste
-- [EAP14597514] Departamento en venta en Las Toninas | USD 40.000 | Las Toninas, Calle 5 entre 22 y 24 al 930 | construido 55 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/14597514-Departamento-en-Venta-en-Las-Toninas-Calle-5-entre-22-y-24-al-930
+- [EAP14597514] Departamento en venta en Las Toninas | USD 35.000 | Las Toninas, Calle 5 entre 22 y 24 al 930 | construido 55 m² | 2 dormitorios, 1 baño | cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/14597514-Departamento-en-Venta-en-Las-Toninas-Calle-5-entre-22-y-24-al-930
   Servicios: Cloaca, Electricidad, Energia trifasica, Wifi, Alumbrado público, Red de desagües pluviales, TV cable en el edificio
   Características: Parrilla, Quincho, Solarium, Apto mascotas, Carpintería de aluminio, Estilo moderno, Ubicación tranquila, Puerta blindada, Termo eléctrico, Puerta de garaje automática, Luminoso, Zona apta para turismo
   Orientación: Oeste
@@ -691,8 +692,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Características: Aire acondicionado individual, Amoblado, Calefacción, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas de aluminio
   Orientación: Norte
 - [EAP5867355] Departamento en venta en Pinamar Norte | USD 210.000 | Pinamar Norte (Pinamar), Zeus II - 1° B | construido 68 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5867355-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---1%C2%B0-B
-  Servicios: Agua corriente, Losa radiante general, Wifi, Electricidad
-  Características: Aire acondicionado individual, Amenities, Pileta, Luminoso, Parrilla, SUM, Amoblado, Hidromasaje, Riego automático, Gimnasio, Solarium, Pileta descubierta
+  Servicios: Agua corriente, Electricidad, Wifi, Losa radiante general
+  Características: Aire acondicionado individual, Amoblado, Gimnasio, Hidromasaje, Parrilla, Solarium, SUM, Pileta, Riego automático, Luminoso, Seguridad digital, Pileta descubierta
   Orientación: Norte
 - [EAP7954142] Departamento en venta en Pinamar Norte | USD 220.000 | Pinamar Norte (Pinamar), Zeus II - 2° C | terreno 1703 m², construido 83 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/7954142-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---2%C2%B0-C
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
@@ -886,6 +887,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Teléfono, Cable, Alumbrado público
   Características: Parrilla, Apto mascotas, Carpintería de aluminio, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Ubicación tranquila, Armarios empotrados, En construcción, Ventanas de aluminio, Luminoso, Zona apta para turismo
   Orientación: Norte
+- [EAP8453004] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
+  Servicios: Agua corriente, Alumbrado público, Cable, Electricidad, Gas natural
+  Características: Apto mascotas, Cochera fija, En construcción, Estilo moderno, Picos de gas, Preinstalación de aire acondicionado, Video cámaras, Ubicación tranquila, Semi piso, Parrilla, Calefacción por gas, Aire acondicionado individual
+  Orientación: Noroeste
 - [EAP8452882] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar, INTI X - UF 3 (1° piso) | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8452882-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-3-(1%C2%B0-piso)
   Servicios: Agua corriente, Alumbrado público, Cloaca, Cable, Electricidad, Gas natural, Teléfono
   Características: Accesibilidad c/ movilidad reducida, Aire acondicionado individual, Apto mascotas, Calefacción por gas, Carpintería de aluminio, Cochera fija, En construcción, Estilo moderno, Preinstalación de aire acondicionado, Portón levadizo, Termotanque individual, Video cámaras
@@ -898,10 +903,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Agua potable, Alumbrado público, Losa radiante general, Gas natural, Pavimento
   Características: Accesibilidad c/ movilidad reducida, Amenities, Armarios empotrados, Cochera fija, Estilo moderno, Luminoso, Parrilla techada, Parrilla individual en departamento, Portones eléctricos, Preinstalación de aire acondicionado, SUM, Balcón
   Orientación: Norte
-- [EAP8453004] Departamento en venta en Valeria del Mar | USD 129.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 95,1 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
-  Servicios: Agua corriente, Alumbrado público, Cable, Electricidad, Gas natural
-  Características: Apto mascotas, Cochera fija, En construcción, Estilo moderno, Picos de gas, Preinstalación de aire acondicionado, Video cámaras, Ubicación tranquila, Semi piso, Parrilla, Calefacción por gas, Aire acondicionado individual
-  Orientación: Noroeste
 - [EAP10346224] Departamento en venta en Valeria del Mar | USD 145.000 | Valeria del Mar, Coronel Azopardo al 1700 | construido 63,3 m² | 1 dormitorio, 2 baños | pileta, cochera, antigüedad 5 años | https://www.epicrealestate.com.ar/p/10346224-Departamento-en-Venta-en-Valeria-Del-Mar-Coronel-Azopardo--al-1700
   Servicios: Agua corriente, Losa radiante general, Gas natural, Electricidad
   Características: Aire acondicionado individual, Cerramientos de PVC, Amenities, Parrilla, Parrilla individual en departamento, Pileta comunitaria, Solarium, Suelo radiante, SPA, Calefacción por aire, Amoblado, Seguridad
@@ -1007,8 +1008,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Características: Gimnasio, SUM, Apto mascotas, Pileta, Suelo radiante, Ubicación tranquila, Zona de parrillas, Restaurante, Zona apta para turismo, Cerramientos de PVC, Microcine, Zonas verdes
   Orientación: Oeste
 - [EAP7883383] Departamento en venta en Villarobles | USD 387.530 | Villarobles, Arenas Villarobles - Comunidad Summer UF 502 | terreno 10662 m², construido 117 m² | 3 dormitorios, 2 baños | pileta, en construcción | https://www.epicrealestate.com.ar/p/7883383-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-502
-  Servicios: Agua corriente, Cable, Agua potable, Electricidad
-  Características: Accesibilidad c/ movilidad reducida, Apto mascotas, Aire acondicionado individual, Amenities, Armarios empotrados, Calefacción, Cancha de tenis, Centro de deportes, Categoría, Cerramientos de PVC, Doble acristalamiento, En construcción
+  Servicios: Agua corriente, Electricidad, Cable, Agua potable
+  Características: Aire acondicionado individual, Calefacción, Centro de deportes, Gimnasio, Apto mascotas, Pileta, Doble acristalamiento, Estilo moderno, Armarios empotrados, En construcción, Laundry, Pileta climatizada
   Orientación: Este
 - [ELA11826495] Terreno en venta en Álamos | USD 79.000 | Álamos (Pinamar), Barrio Álamos, calle De la Bitácora entre De la Calandria y De las Garzas | terreno 899 m² | a estrenar | https://www.epicrealestate.com.ar/p/11826495-Terreno-en-Venta-en-Alamos-Barrio-%C3%81lamos,-calle-De-la-Bit%C3%A1cora-entre-De-la-Calandria-y-De-las-Garzas
   Orientación: Norte
