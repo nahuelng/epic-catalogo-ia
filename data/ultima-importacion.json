@@ -1,24 +1,24 @@
 {
- "fecha": "2026-12-13",
- "publicadas": 314,
+ "fecha": "2026-12-14",
+ "publicadas": 311,
  "porTipo": {
   "campo": 1,
   "casa": 65,
-  "departamento": 188,
+  "departamento": 186,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
   "local": 1,
-  "lote": 53
+  "lote": 52
  },
  "conProblemas": 0,
  "fallas": [],
  "nuevas": [],
- "bajas": [
-  "EAP14597514: 40000 → 35000",
-  "EAP14597485: 35000 → 28000",
-  "EAP8453004: 129000 → 119000"
- ],
+ "bajas": [],
  "subas": [],
- "retiradas": []
+ "retiradas": [
+  "EAP7796428: Departamento en venta en Centro | 119000",
+  "EAP7567326: Departamento en venta en Pinamar | 179000",
+  "ELA9867428: Terreno en venta en Náyades I | 58000"
+ ]
 }

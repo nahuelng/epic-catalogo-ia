@@ -1,5 +1,5 @@
 Departamentos de monoambiente y de 1 dormitorio
-Actualizado: 2026-12-13 · 83 propiedades
+Actualizado: 2026-12-14 · 82 propiedades
 Cuándo usar este archivo: Para quien busca algo chico: monoambiente o 1 dormitorio.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -74,7 +74,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP10325408] Departamento en venta en Pinamar Norte | USD 175.000 | Pinamar Norte (Pinamar), Florentino Ameghino al 4600 | construido 47,3 m² | 1 dormitorio | pileta, a estrenar | https://www.epicrealestate.com.ar/p/10325408-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-al-4600
 - [EAP8021402] Departamento en venta en Centro | USD 175.000 | Centro (Pinamar), Av. Bunge 1678 Nesting 1° A | construido 78 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/8021402-Departamento-en-Venta-en-Centro-Av.-Bunge-1678-Nesting-1%C2%B0-A
 - [EAP8383282] Departamento en venta en Pinamar Norte | USD 175.000 | Pinamar Norte (Pinamar), Boulevard Ameghino al 600 | terreno 11694 m², construido 65 m² | 1 dormitorio, 1 baño | pileta, antigüedad 5 años | https://www.epicrealestate.com.ar/p/8383282-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Ameghino-al-600
-- [EAP7567326] Departamento en venta en Pinamar | USD 179.000 | Pinamar, Imareas I - 2A | construido 76 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/7567326-Departamento-en-Venta-en-Pinamar-Imareas-I---2A
 - [EAP8664299] Departamento en venta en Pinamar Norte | USD 179.605 | Pinamar Norte (Pinamar), Zeus IV - 1A al 4000 | terreno 2000 m², construido 69 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8664299-Departamento-en-Venta-en-Pinamar-Norte-Zeus-IV---1A-al-4000
 - [EAP8452141] Departamento en venta en Centro | USD 180.000 | Centro (Pinamar), Zeus I - 2° A | terreno 1000 m², construido 64 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8452141-Departamento-en-Venta-en-Centro-Zeus-I---2%C2%B0-A
 - [EAP7287919] Departamento en venta en Pinamar Norte | USD 185.000 | Pinamar Norte (Pinamar), Boulevard Florentino Ameghino 1200 | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7287919-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Florentino-Ameghino-1200

@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-13 · 314 propiedades
+Actualizado: 2026-12-14 · 311 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -304,10 +304,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Pavimento, Cable, Agua potable, Wifi, Alumbrado público
   Características: Solarium, Pileta, Pileta comunitaria, Estilo moderno, En construcción, Zona de parrillas, Restaurante, Luminoso, Zona apta para turismo, Cochera fija, Pileta descubierta, Amenities
   Orientación: Norte
-- [EAP7796428] Departamento en venta en Centro | USD 119.000 | Centro (Pinamar), Del Tuyu al 1126 | terreno 815 m², construido 80,2 m² | 2 dormitorios, 1 baño | pileta, cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/7796428-Departamento-en-Venta-en-Centro-Del-Tuyu--al-1126
-  Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Teléfono, Cable, Agua potable, Wifi, Alumbrado público, Encargado, TV cable en el edificio
-  Características: Aire acondicionado individual, Amoblado, Calefacción, Gimnasio, Parrilla, Sala de juegos, Solarium, Pileta, Riego automático, Carpintería de aluminio, Pileta comunitaria, Caldera
-  Orientación: Este
 - [EAP8070381] Departamento en venta en Centro | USD 120.000 | Centro (Pinamar), Estilo IV - 2° UF 13 | construido 48,9 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 9 años | https://www.epicrealestate.com.ar/p/8070381-Departamento-en-Venta-en-Centro-Estilo-IV---2%C2%B0-UF-13
   Servicios: Agua corriente, Gas natural, Electricidad, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Amoblado, Parrilla, Sala de juegos, Solarium, SUM, Doble acristalamiento, Suelo radiante, Ventanas doble acristalamiento, Zona de parrillas, Portones eléctricos, Luminoso
@@ -591,10 +587,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Losa radiante general, Electricidad
   Características: Laundry, Puerta de garaje automática, Parrilla individual en departamento, Suelo radiante, Cochera fija, Pileta comunitaria, Preinstalación de aire acondicionado, Accesibilidad c/ movilidad reducida, Caldera, Estilo moderno, Cerramientos de PVC, Calefacción por gas
   Orientación: Norte
-- [EAP7567326] Departamento en venta en Pinamar | USD 179.000 | Pinamar, Imareas I - 2A | construido 76 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/7567326-Departamento-en-Venta-en-Pinamar-Imareas-I---2A
-  Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Cable, Wifi, Alumbrado público, Encargado, TV cable en el edificio
-  Características: Aire acondicionado individual, Amoblado, Calefacción, Gimnasio, Hidromasaje, Parrilla, Pileta, Riego automático, Pileta comunitaria, Detector de incendios, Caldera, Estilo moderno
-  Orientación: Este
 - [EAP8663497] Departamento en venta en Pinamar | USD 206.000 | Pinamar, Zeus III - 4° B | terreno 2000 m², construido 74 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8663497-Departamento-en-Venta-en-Pinamar-Zeus-III---4%C2%B0-B
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Agua potable, Wifi, Losa radiante general, Alumbrado público
   Características: Parrilla, Quincho, Solarium, SUM, Apto mascotas, Pileta, Riego automático, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Ubicación tranquila
@@ -1120,10 +1112,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA6850516] Terreno en venta en Marítimo IV | USD 209.000 | Marítimo IV (Costa Esmeralda), Lote 66 | terreno 1037 m² | a estrenar | https://www.epicrealestate.com.ar/p/6850516-Terreno-en-Venta-en-Mar%C3%ADtimo-IV-Mar%C3%ADtimo-IV-Lote-66
   Servicios: Gas natural, Internet, Electricidad, Agua potable, Wifi
   Características: Centro de deportes, Gimnasio, Seguridad, Apto mascotas, Lote interno, Seguridad nocturna, Seguridad de día, Arboleda autóctona, Zonas verdes, Amenities, Jardín
-- [ELA9867428] Terreno en venta en Náyades I | USD 58.000 | Náyades I (Pinamar), Cronos entre Delfos y Nereidas | terreno 733 m² | a estrenar | https://www.epicrealestate.com.ar/p/9867428-Terreno-en-Venta-en-Nayades-I-Cronos-entre-Delfos-y-Nereidas
-  Servicios: Agua corriente, Gas natural, Electricidad, Alumbrado público
-  Características: Con proyecto de construccion, Arboleda autóctona
-  Orientación: Noreste
 - [ELA8684181] Terreno en venta en Northbeach | USD 40.000 | Northbeach (Pinamar), Santa Monica 56 | terreno 1227 m² | a estrenar | https://www.epicrealestate.com.ar/p/8684181-Terreno-en-Venta-en-Northbeach-Northbeach-Santa-Monica--56
   Servicios: Alumbrado público, Gas envasado, Instalación eléctrica subterránea.
   Características: Cancha de golf, Club house, Guarda de seguridad, Seguridad, Zonas verdes, Amenities, Cancha de paddle, Centro de deportes
