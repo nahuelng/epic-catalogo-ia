@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-14",
- "publicadas": 311,
+ "fecha": "2026-12-15",
+ "publicadas": 312,
  "porTipo": {
   "campo": 1,
-  "casa": 65,
+  "casa": 66,
   "departamento": 186,
   "depósito": 4,
   "fondo de comercio": 1,
@@ -13,12 +13,10 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [],
+ "nuevas": [
+  "EHO14982699"
+ ],
  "bajas": [],
  "subas": [],
- "retiradas": [
-  "EAP7796428: Departamento en venta en Centro | 119000",
-  "EAP7567326: Departamento en venta en Pinamar | 179000",
-  "ELA9867428: Terreno en venta en Náyades I | 58000"
- ]
+ "retiradas": []
 }

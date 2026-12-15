@@ -1,13 +1,13 @@
 Con pileta (propia o del edificio) (departamentos)
-Actualizado: 2026-12-14 · 143 propiedades
+Actualizado: 2026-12-15 · 143 propiedades
 Cuándo usar este archivo: Casas o departamentos con pileta.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EAP6640607] Departamento en venta en Náyades I | USD 59.186 | Náyades I (Pinamar), De Las Náyades al 1900 | terreno 1000 m², construido 38 m² | 1 ambiente | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6640607-Departamento-en-Venta-en-Nayades-I-De-Las-N%C3%A1yades-al-1900
 - [AP7761045] Departamento en venta en Náyades I | USD 61.805 | Náyades I (Pinamar), Xuum - UF 102 | terreno 1000 m², construido 34,5 m² | 1 ambiente | pileta, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7761045-Departamento-en-Venta-en-Nayades-I-Xuum---UF-102
-- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
 - [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
 - [AP7669286] Departamento en venta en Náyades I | USD 72.810 | Náyades I (Pinamar), Xuum - UF 100 | terreno 1000 m², construido 40,5 m² | 1 ambiente | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7669286-Departamento-en-Venta-en-Nayades-I-Xuum---UF-100
 - [EAP7342744] Departamento en venta en Sur Playa | USD 75.000 | Sur Playa (Pinamar), Dunas 748 - Le Petit - Piso 3 - UF 317 | terreno 2148 m², construido 39 m² | 1 baño, 1 ambiente | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/7342744-Departamento-en-Venta-en-Sur-Playa-Dunas-748---Le-Petit---Piso-3---UF-317
 - [EAP7960802] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), De los Cornalitos al 1200 | construido 92,8 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200

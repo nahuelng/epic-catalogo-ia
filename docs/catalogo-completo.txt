@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-14 · 311 propiedades
+Actualizado: 2026-12-15 · 312 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -227,6 +227,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Electricidad, Wifi
   Características: Arboleda autóctona, Apto mascotas, Amoblado, Alarma, No posee calefacción, Con proyecto de construccion, Parrilla, Rejas de seguridad, Cocina, Comedor diario, Living comedor, Jardín
   Orientación: Oeste
+- [EHO14982699] Casa en venta en Valeria del Mar | USD 95.000 | Valeria del Mar (Pinamar), Andes 164 | terreno 416 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, antigüedad 44 años | https://www.epicrealestate.com.ar/p/14982699-Casa-en-Venta-en-Valeria-Del-Mar-Andes-164
+  Orientación: Este
 - [EHO12422600] Casa en venta en Valeria del Mar | USD 179.000 | Valeria del Mar, Juan Gaboto al 100 | terreno 499 m², construido 143 m² | 3 dormitorios, 2 baños | cochera, antigüedad 34 años | https://www.epicrealestate.com.ar/p/12422600-Casa-en-Venta-en-Valeria-Del-Mar-Juan-Gaboto-al-100
   Servicios: Agua corriente, Gas natural, Electricidad, Teléfono, Cable, Wifi, Alumbrado público
   Características: Alarma, Parrilla, Apto mascotas, Riego automático, Ubicación tranquila, Luminoso, Deck, Calefacción por gas, Cochera fija, Zonas verdes, Techo de teja, Parrilla techada
@@ -520,14 +522,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Cloaca, Wifi, Pavimento, Gas natural, Electricidad
   Características: Apto mascotas, Luminoso, Termotanque individual, Zona apta para turismo, Ubicación tranquila, Calefacción, Cocina
   Orientación: Sur
-- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
-  Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
-  Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
-  Orientación: Sudeste
 - [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
   Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
   Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
   Orientación: Noreste
+- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+  Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
+  Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
+  Orientación: Sudeste
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
   Servicios: Cable, Gas natural, Wifi, Cloaca, Pavimento, Alumbrado público, Electricidad
   Características: Apto mascotas, Calefacción por gas, Amoblado, Calefacción, Cochera fija, Estilo moderno, Armarios empotrados, Luminoso, Parrilla individual en departamento, Parrilla, Cocina, Living comedor

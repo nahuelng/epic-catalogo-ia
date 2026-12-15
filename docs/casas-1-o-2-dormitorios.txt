@@ -1,11 +1,12 @@
 Casas de 1 o 2 dormitorios
-Actualizado: 2026-12-14 · 6 propiedades
+Actualizado: 2026-12-15 · 7 propiedades
 Cuándo usar este archivo: Casas chicas o medianas.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EHO14387781] Casa en venta en Santa Teresita | USD 72.000 | Santa Teresita (De La Costa), Misiones 57 | terreno 405 m², construido 94 m² | 1 dormitorio, 1 baño | cochera, antigüedad 20 años | https://www.epicrealestate.com.ar/p/14387781-Casa-en-Venta-en-Santa-Teresita-Misiones--57
 - [EHO13218199] Casa en venta en Valeria del Mar | USD 74.000 | Valeria del Mar, Garay al 700 | terreno 600 m², construido 67 m² | 2 dormitorios, 1 baño | antigüedad 2 años | https://www.epicrealestate.com.ar/p/13218199-Casa-en-Venta-en-Valeria-Del-Mar-Garay-al-700
+- [EHO14982699] Casa en venta en Valeria del Mar | USD 95.000 | Valeria del Mar (Pinamar), Andes 164 | terreno 416 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, antigüedad 44 años | https://www.epicrealestate.com.ar/p/14982699-Casa-en-Venta-en-Valeria-Del-Mar-Andes-164
 - [EAP8009255] Casa en venta en Pinamar | USD 175.000 | Pinamar, Berlin Woods - UF 14 al 400 | terreno 222 m², construido 86 m² | 2 dormitorios, 1 baño | cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8009255-Casa-en-Venta-en-Pinamar-Berlin-Woods---UF-14-al-400
 - [EHO13968562] Casa en venta en San Clemente del Tuyú | USD 190.000 | San Clemente del Tuyú, Calle 9 al 9500 | terreno 1000 m², construido 240 m² | 2 dormitorios, 2 baños | cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/13968562-Casa-en-Venta-en-San-Clemente-Del-Tuy%C3%BA-Calle-9-al-9500
 - [EHO7295239] Casa en venta en Pinamar Norte | USD 225.000 | Pinamar Norte (Pinamar), Berlin Woods - UF 30 | terreno 220 m², construido 86 m² | 2 dormitorios, 1 baño | antigüedad 2 años | https://www.epicrealestate.com.ar/p/7295239-Casa-en-Venta-en-Pinamar-Norte-Berlin-Woods---UF-30
