@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-15 · 312 propiedades
+Actualizado: 2026-12-16 · 309 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -462,18 +462,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Electricidad, Wifi, Internet
   Características: Calefacción por aire, Amoblado, Calefacción, Termo eléctrico, Alarma, Estilo moderno, Heladera, Luminoso, Zona apta para turismo, Termotanque individual, Armarios empotrados, Parrilla
   Orientación: Sur
-- [EAP8676222] Departamento en venta en Mar de Ostende | USD 132.776 | Mar de Ostende (Pinamar), Altos de Niza - Piso 2 - UF 8 | terreno 574 m², construido 77,4 m² | 1 dormitorio, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8676222-Departamento-en-Venta-en-Mar-de-ostende-Altos-de-Niza---Piso-2---UF-8
-  Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público, Gas natural
-  Características: Parrilla, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Ubicación tranquila, En construcción, Luminoso, Zona apta para turismo, Zonas verdes, Parrilla individual en departamento, Balcón, Cocina
-  Orientación: Norte
-- [EAP8675915] Departamento en venta en Mar de Ostende | USD 134.000 | Mar de Ostende (Pinamar), Altos de Niza - Piso 1 - UF 6 | terreno 574 m², construido 87,9 m² | 1 dormitorio, 1 baño | en construcción | https://www.epicrealestate.com.ar/p/8675915-Departamento-en-Venta-en-Mar-de-ostende-Altos-de-Niza---Piso-1---UF-6
-  Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
-  Características: Parrilla, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Ubicación tranquila, En construcción, Luminoso, Zona apta para turismo, Zonas verdes, Parrilla individual en departamento, Cocina, Living comedor
-  Orientación: Norte
-- [EAP8675835] Departamento en venta en Mar de Ostende | USD 137.847 | Mar de Ostende (Pinamar), Altos de Niza - PB - UF 3 | terreno 574 m², construido 92,6 m² | 1 dormitorio, 1 baño | en construcción | https://www.epicrealestate.com.ar/p/8675835-Departamento-en-Venta-en-Mar-de-ostende-Altos-de-Niza---PB---UF-3
-  Servicios: Agua corriente, Agua potable, Alumbrado público, Electricidad, Internet, Wifi
-  Características: Zonas verdes, Zona apta para turismo, Ubicación tranquila, Doble acristalamiento, Estilo moderno, Luminoso, Preinstalación de aire acondicionado, Parrilla, Parrilla individual en departamento, En construcción, Cocina, Living comedor
-  Orientación: Norte
 - [EAP7536937] Departamento en venta en Mar de Ostende | USD 290.000 | Mar de Ostende (Pinamar), Cercis - 1° A | terreno 2040 m², construido 78,2 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7536937-Departamento-en-Venta-en-Mar-de-ostende-Cercis---1%C2%B0-A
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
   Características: Calefacción, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas doble acristalamiento, Luminoso, Zona apta para turismo
@@ -522,14 +510,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Cloaca, Wifi, Pavimento, Gas natural, Electricidad
   Características: Apto mascotas, Luminoso, Termotanque individual, Zona apta para turismo, Ubicación tranquila, Calefacción, Cocina
   Orientación: Sur
-- [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
-  Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
-  Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
-  Orientación: Noreste
 - [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
   Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
   Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
   Orientación: Sudeste
+- [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+  Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
+  Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
+  Orientación: Noreste
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
   Servicios: Cable, Gas natural, Wifi, Cloaca, Pavimento, Alumbrado público, Electricidad
   Características: Apto mascotas, Calefacción por gas, Amoblado, Calefacción, Cochera fija, Estilo moderno, Armarios empotrados, Luminoso, Parrilla individual en departamento, Parrilla, Cocina, Living comedor
@@ -686,8 +674,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Características: Aire acondicionado individual, Amoblado, Calefacción, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas de aluminio
   Orientación: Norte
 - [EAP5867355] Departamento en venta en Pinamar Norte | USD 210.000 | Pinamar Norte (Pinamar), Zeus II - 1° B | construido 68 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5867355-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---1%C2%B0-B
-  Servicios: Agua corriente, Electricidad, Wifi, Losa radiante general
-  Características: Aire acondicionado individual, Amoblado, Gimnasio, Hidromasaje, Parrilla, Solarium, SUM, Pileta, Riego automático, Luminoso, Seguridad digital, Pileta descubierta
+  Servicios: Agua corriente, Losa radiante general, Wifi, Electricidad
+  Características: Aire acondicionado individual, Amenities, Pileta, Luminoso, Parrilla, SUM, Amoblado, Hidromasaje, Riego automático, Gimnasio, Solarium, Pileta descubierta
   Orientación: Norte
 - [EAP7954142] Departamento en venta en Pinamar Norte | USD 220.000 | Pinamar Norte (Pinamar), Zeus II - 2° C | terreno 1703 m², construido 83 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/7954142-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---2%C2%B0-C
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
@@ -758,8 +746,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Características: Aire acondicionado individual, Alarma, Amoblado, Calefacción, Centro de deportes, Gimnasio, Hidromasaje, Parrilla, Quincho, Sala de juegos, Sauna, Solarium
   Orientación: Noreste
 - [EAP8651877] Departamento en venta en Pinamar Norte | USD 299.929 | Pinamar Norte (Pinamar), The Kalem IV - 1C al 1200 | terreno 2000 m², construido 120 m² | 2 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8651877-Departamento-en-Venta-en-Pinamar-Norte-The-Kalem-IV---1C-al-1200
-  Servicios: Agua corriente, Internet, Electricidad, Cable, Agua potable, Wifi, Alumbrado público
-  Características: Aire acondicionado individual, Gimnasio, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas doble acristalamiento, Luminoso
+  Servicios: Agua corriente, Internet, Electricidad, Cable, Agua potable, Alumbrado público, Wifi
+  Características: Aire acondicionado individual, Parrilla, SUM, Pileta, Pileta comunitaria, Estilo moderno, Ubicación tranquila, Ventanas doble acristalamiento, Luminoso, Zona apta para turismo, Pileta descubierta, Amenities
   Orientación: Norte
 - [EAP8591309] Departamento en venta en Pinamar Norte | USD 320.000 | Pinamar Norte (Pinamar), Imareas III - 1°B | construido 115 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8591309-Departamento-en-Venta-en-Pinamar-Norte-Imareas-III---1%C2%B0B
   Servicios: Electricidad, Losa radiante general, Gas natural
@@ -845,7 +833,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Electricidad, Alumbrado público
   Características: SUM, Laundry, Cochera fija, Microcine, Calefacción por aire, Calefacción f/c, Pileta descubierta, Amenities, Balcón, Cocina, Comedor diario
   Orientación: Norte
-- [EAP7782500] Departamento en venta en Sur Playa | USD 149.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
+- [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Amoblado, Parrilla, Quincho, Solarium, SUM, Pileta, Pileta comunitaria, Estilo moderno, Ubicación tranquila, Luminoso, Zona apta para turismo
   Orientación: Noroeste
@@ -881,14 +869,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Teléfono, Cable, Alumbrado público
   Características: Parrilla, Apto mascotas, Carpintería de aluminio, Doble acristalamiento, Estilo moderno, Preinstalación de aire acondicionado, Ubicación tranquila, Armarios empotrados, En construcción, Ventanas de aluminio, Luminoso, Zona apta para turismo
   Orientación: Norte
-- [EAP8453004] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
-  Servicios: Agua corriente, Alumbrado público, Cable, Electricidad, Gas natural
-  Características: Apto mascotas, Cochera fija, En construcción, Estilo moderno, Picos de gas, Preinstalación de aire acondicionado, Video cámaras, Ubicación tranquila, Semi piso, Parrilla, Calefacción por gas, Aire acondicionado individual
-  Orientación: Noroeste
 - [EAP8452882] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar, INTI X - UF 3 (1° piso) | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8452882-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-3-(1%C2%B0-piso)
   Servicios: Agua corriente, Alumbrado público, Cloaca, Cable, Electricidad, Gas natural, Teléfono
   Características: Accesibilidad c/ movilidad reducida, Aire acondicionado individual, Apto mascotas, Calefacción por gas, Carpintería de aluminio, Cochera fija, En construcción, Estilo moderno, Preinstalación de aire acondicionado, Portón levadizo, Termotanque individual, Video cámaras
   Orientación: Noreste
+- [EAP8453004] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
+  Servicios: Agua corriente, Alumbrado público, Cable, Electricidad, Gas natural
+  Características: Apto mascotas, Cochera fija, En construcción, Estilo moderno, Picos de gas, Preinstalación de aire acondicionado, Video cámaras, Ubicación tranquila, Semi piso, Parrilla, Calefacción por gas, Aire acondicionado individual
+  Orientación: Noroeste
 - [EAP8452057] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 6 Piso 2 | terreno 411 m², construido 70 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8452057-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-6-Piso-2
   Servicios: Agua corriente, Alumbrado público, Cloaca, Internet, Gas natural, Energia trifasica
   Características: Calefacción por gas, Carpintería de aluminio, Cochera fija, Doble acristalamiento, En construcción, Estilo moderno, Luminoso, Parrilla individual en departamento, Riego automático, Termotanque individual, Ubicación tranquila, Ventanas doble acristalamiento
@@ -1178,10 +1166,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA8634833] Terreno en venta en Villarobles | USD 26.900 | Villarobles, Serena Lote 399 | terreno 945,5 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8634833-Terreno-en-Venta-en-Villarobles-Villarobles---Serena-Lote-399
   Servicios: Electricidad
   Características: Arboleda autóctona, Cerramiento perimetral, Guarda de seguridad, Seguridad, Seguridad privada, Seguridad nocturna, Zonas verdes, Seguridad de día, Lote interno, Gimnasio, Amenities
-- [ELA8634175] Terreno en venta en Villarobles | USD 110.700 | Villarobles, Albatros 545 | terreno 921 m² | a estrenar | https://www.epicrealestate.com.ar/p/8634175-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-545
+- [ELA8634175] Terreno en venta en Villarobles | USD 82.195 | Villarobles, Albatros 545 | terreno 921 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8634175-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-545
   Servicios: Electricidad
   Características: Amenities, Arboleda autóctona, Seguridad de día, Seguridad privada, Cancha de paddle, Al lago, Cancha de tenis, Cancha de fútbol
-- [ELA8634435] Terreno en venta en Villarobles | USD 121.600 | Villarobles, Albatros 546 | terreno 996,4 m² | a estrenar | https://www.epicrealestate.com.ar/p/8634435-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-546
+- [ELA8634435] Terreno en venta en Villarobles | USD 90.288 | Villarobles, Albatros 546 | terreno 996,4 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8634435-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-546
   Servicios: Electricidad
   Características: Al lago, Seguridad privada, Seguridad de día, Arboleda autóctona, Cancha de fútbol, Cancha de tenis, Cancha de paddle, Amenities
 - [ELA6291026] Terreno en venta en Villarobles | USD 190.000 | Villarobles, VILLA ROBLES BRISAS al 500 | terreno 1000 m² | a estrenar | https://www.epicrealestate.com.ar/p/6291026-Terreno-en-Venta-en-Villarobles-VILLA-ROBLES-BRISAS-al-500

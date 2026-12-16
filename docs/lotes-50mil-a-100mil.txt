@@ -1,5 +1,5 @@
 Lotes en venta de USD 50.000 a USD 100.000
-Actualizado: 2026-12-15 · 14 propiedades
+Actualizado: 2026-12-16 · 16 propiedades
 Cuándo usar este archivo: Para preguntas de lotes con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -15,6 +15,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA7373625] Terreno en venta en Pinamar | USD 69.000 | Pinamar, Gulliver al 500 | terreno 787 m² | a estrenar | https://www.epicrealestate.com.ar/p/7373625-Terreno-en-Venta-en-Pinamar-Gulliver-al-500
 - [ELA8089315] Terreno en venta en Costa Esmeralda | USD 69.000 | Costa Esmeralda, Barrio ecuestre 417 | terreno 803 m² | a estrenar | https://www.epicrealestate.com.ar/p/8089315-Terreno-en-Venta-en-Costa-Esmeralda-Barrio-ecuestre-417
 - [ELA11826495] Terreno en venta en Álamos | USD 79.000 | Álamos (Pinamar), Barrio Álamos, calle De la Bitácora entre De la Calandria y De las Garzas | terreno 899 m² | a estrenar | https://www.epicrealestate.com.ar/p/11826495-Terreno-en-Venta-en-Alamos-Barrio-%C3%81lamos,-calle-De-la-Bit%C3%A1cora-entre-De-la-Calandria-y-De-las-Garzas
+- [ELA8634175] Terreno en venta en Villarobles | USD 82.195 | Villarobles, Albatros 545 | terreno 921 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8634175-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-545
 - [ELA7554214] Terreno en venta en Cariló | USD 85.000 | Cariló (Pinamar), Paraiso al 1336 | terreno 1123 m² | a estrenar | https://www.epicrealestate.com.ar/p/7554214-Terreno-en-Venta-en-Carilo-Paraiso--al-1336
 - [ELA7863042] Terreno en venta en Pinamar | USD 89.000 | Pinamar, Lote en Barrio Bosques Pinamar | terreno 1144,1 m² | a estrenar | https://www.epicrealestate.com.ar/p/7863042-Terreno-en-Venta-en-Pinamar-Lote-en-Barrio-Bosques-Pinamar
 - [ELA7388815] Terreno en venta en Pinamar | USD 90.000 | Pinamar, Lote 10 - Manzana 264 - Barrio Pioneros | terreno 798 m² | a estrenar | https://www.epicrealestate.com.ar/p/7388815-Terreno-en-Venta-en-Pinamar-Lote-10---Manzana-264---Barrio-Pioneros
+- [ELA8634435] Terreno en venta en Villarobles | USD 90.288 | Villarobles, Albatros 546 | terreno 996,4 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8634435-Terreno-en-Venta-en-Villarobles-Villarobles-Albatros-546

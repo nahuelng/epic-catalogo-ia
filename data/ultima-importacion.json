@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-15",
- "publicadas": 312,
+ "fecha": "2026-12-16",
+ "publicadas": 309,
  "porTipo": {
   "campo": 1,
   "casa": 66,
-  "departamento": 186,
+  "departamento": 183,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
@@ -13,10 +13,17 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [
-  "EHO14982699"
+ "nuevas": [],
+ "bajas": [
+  "ELA8634175: 110700 → 82195",
+  "ELA8634435: 121600 → 90288"
  ],
- "bajas": [],
- "subas": [],
- "retiradas": []
+ "subas": [
+  "EAP7782500: 149000 → 156000"
+ ],
+ "retiradas": [
+  "EAP8676222: Departamento en venta en Mar de Ostende | 132776",
+  "EAP8675915: Departamento en venta en Mar de Ostende | 134000",
+  "EAP8675835: Departamento en venta en Mar de Ostende | 137847"
+ ]
 }

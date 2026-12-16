@@ -1,5 +1,5 @@
 Propiedades en venta en otras zonas
-Actualizado: 2026-12-15 · 84 propiedades
+Actualizado: 2026-12-16 · 81 propiedades
 Cuándo usar este archivo: Zonas con pocas propiedades; cada línea indica la zona.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -44,9 +44,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP6809093] Departamento en venta en Golf Nuevo | USD 125.000 | Golf Nuevo (Pinamar), Av. Shaw al 1400 | terreno 890 m², construido 70 m² | 3 dormitorios, 2 baños | cochera, antigüedad 30 años | https://www.epicrealestate.com.ar/p/6809093-Departamento-en-Venta-en-Golf-Nuevo-Av.-Shaw--al-1400
 - [ELA6345186] Terreno en venta en Bosque | USD 128.000 | Bosque (Pinamar), Av. Shaw al 4000 | terreno 1099,1 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6345186-Terreno-en-Venta-en-Bosque-Av.-Shaw--al-4000
 - [EAP13353736] Departamento en venta en Ostende | USD 129.000 | Ostende, Niza al 682 | terreno 290 m², construido 72 m² | 1 dormitorio, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/13353736-Departamento-en-Venta-en-Ostende-Niza-al-682
-- [EAP8676222] Departamento en venta en Mar de Ostende | USD 132.776 | Mar de Ostende (Pinamar), Altos de Niza - Piso 2 - UF 8 | terreno 574 m², construido 77,4 m² | 1 dormitorio, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8676222-Departamento-en-Venta-en-Mar-de-ostende-Altos-de-Niza---Piso-2---UF-8
-- [EAP8675915] Departamento en venta en Mar de Ostende | USD 134.000 | Mar de Ostende (Pinamar), Altos de Niza - Piso 1 - UF 6 | terreno 574 m², construido 87,9 m² | 1 dormitorio, 1 baño | en construcción | https://www.epicrealestate.com.ar/p/8675915-Departamento-en-Venta-en-Mar-de-ostende-Altos-de-Niza---Piso-1---UF-6
-- [EAP8675835] Departamento en venta en Mar de Ostende | USD 137.847 | Mar de Ostende (Pinamar), Altos de Niza - PB - UF 3 | terreno 574 m², construido 92,6 m² | 1 dormitorio, 1 baño | en construcción | https://www.epicrealestate.com.ar/p/8675835-Departamento-en-Venta-en-Mar-de-ostende-Altos-de-Niza---PB---UF-3
 - [EHO6924569] Casa en venta en Ostende | USD 139.000 | Ostende, La Palmas - UF 20 | terreno 242 m², construido 141 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6924569-Casa-en-Venta-en-Ostende-La-Palmas---UF-20
 - [ELA7626291] Terreno en venta en Cariló | USD 150.000 | Cariló, Cul de Sac Gorrión al 100 | terreno 916 m² | a estrenar | https://www.epicrealestate.com.ar/p/7626291-Terreno-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n--al-100
 - [EAP8089675] Departamento en venta en Villa Gesell | USD 167.000 | Villa Gesell, Paseo 111 131 Piso 3 | construido 94,6 m² | 3 dormitorios, 2 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/8089675-Departamento-en-Venta-en-Villa-Gesell-Paseo-111-131-Piso-3
