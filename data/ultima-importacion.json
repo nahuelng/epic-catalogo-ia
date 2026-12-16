@@ -1,10 +1,10 @@
 {
  "fecha": "2026-12-16",
- "publicadas": 309,
+ "publicadas": 308,
  "porTipo": {
   "campo": 1,
-  "casa": 66,
-  "departamento": 183,
+  "casa": 67,
+  "departamento": 181,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
@@ -13,17 +13,16 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [],
+ "nuevas": [
+  "EHO15000339"
+ ],
  "bajas": [
-  "ELA8634175: 110700 → 82195",
-  "ELA8634435: 121600 → 90288"
+  "EHO7742746: 189000 → 179000",
+  "EHO5841541: 730000 → 699000"
  ],
- "subas": [
-  "EAP7782500: 149000 → 156000"
- ],
+ "subas": [],
  "retiradas": [
-  "EAP8676222: Departamento en venta en Mar de Ostende | 132776",
-  "EAP8675915: Departamento en venta en Mar de Ostende | 134000",
-  "EAP8675835: Departamento en venta en Mar de Ostende | 137847"
+  "EAP7683024: Departamento en venta en Pinamar | 105000",
+  "EAP6809093: Departamento en venta en Golf Nuevo | 125000"
  ]
 }

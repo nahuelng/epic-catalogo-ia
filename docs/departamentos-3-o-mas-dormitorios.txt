@@ -1,12 +1,11 @@
 Departamentos de 3 o más dormitorios
-Actualizado: 2026-12-16 · 16 propiedades
+Actualizado: 2026-12-16 · 15 propiedades
 Cuándo usar este archivo: Para quien busca 3 dormitorios o más.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EAP10340374] Departamento en venta en San Bernardo del Tuyú | USD 92.000 | San Bernardo del Tuyú (De La Costa), Av. Costanera al 4300 | construido 84 m² | 3 dormitorios, 2 baños | a estrenar | https://www.epicrealestate.com.ar/p/10340374-Departamento-en-Venta-en-San-Bernardo-Del-Tuyu-Av.-Costanera--al-4300
 - [EAP8405945] Departamento en venta en Pinamar | USD 105.000 | Pinamar, Av. Enrique Shaw y Del Lenguado al 1300 | terreno 2241 m², construido 78 m² | 3 dormitorios, 2 baños | antigüedad 30 años | https://www.epicrealestate.com.ar/p/8405945-Departamento-en-Venta-en-Pinamar-Av.-Enrique-Shaw-y-Del-Lenguado-al-1300
-- [EAP6809093] Departamento en venta en Golf Nuevo | USD 125.000 | Golf Nuevo (Pinamar), Av. Shaw al 1400 | terreno 890 m², construido 70 m² | 3 dormitorios, 2 baños | cochera, antigüedad 30 años | https://www.epicrealestate.com.ar/p/6809093-Departamento-en-Venta-en-Golf-Nuevo-Av.-Shaw--al-1400
 - [EAP8089675] Departamento en venta en Villa Gesell | USD 167.000 | Villa Gesell, Paseo 111 131 Piso 3 | construido 94,6 m² | 3 dormitorios, 2 baños | cochera, antigüedad 40 años | https://www.epicrealestate.com.ar/p/8089675-Departamento-en-Venta-en-Villa-Gesell-Paseo-111-131-Piso-3
 - [EAP9489335] Departamento en venta en Náyades I | USD 200.000 | Náyades I (Pinamar), De Las Nayades 100 - Torgugas 2 - 4°C | terreno 3071 m², construido 189 m² | 3 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/9489335-Departamento-en-Venta-en-Nayades-I-De-Las-Nayades-100---Torgugas-2---4%C2%B0C
 - [EAP7034853] Departamento en venta en Pinamar Norte | USD 330.000 | Pinamar Norte (Pinamar), Florentino Ameghino 4600 - 4° C | terreno 11694 m², construido 118 m² | 3 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7034853-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-4600---4%C2%B0-C
