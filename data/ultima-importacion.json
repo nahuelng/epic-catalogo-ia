@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "publicadas": 308,
  "porTipo": {
   "campo": 1,
@@ -13,16 +13,8 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [
-  "EHO15000339"
- ],
- "bajas": [
-  "EHO7742746: 189000 → 179000",
-  "EHO5841541: 730000 → 699000"
- ],
+ "nuevas": [],
+ "bajas": [],
  "subas": [],
- "retiradas": [
-  "EAP7683024: Departamento en venta en Pinamar | 105000",
-  "EAP6809093: Departamento en venta en Golf Nuevo | 125000"
- ]
+ "retiradas": []
 }

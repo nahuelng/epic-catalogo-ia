@@ -1,5 +1,5 @@
 Departamentos en venta de USD 100.000 a USD 200.000
-Actualizado: 2026-12-16 · 72 propiedades
+Actualizado: 2026-12-17 · 72 propiedades
 Cuándo usar este archivo: Para preguntas de departamentos con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -25,8 +25,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP14798104] Departamento en venta en Pinamar | USD 120.000 | Pinamar, De la Merluza al 1100 | construido 53 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14798104-Departamento-en-Venta-en-Pinamar-De-la-Merluza--al-1100
 - [EAP13979362] Departamento en venta en Pinamar | USD 120.000 | Pinamar, Xuum UF 200 y 201 | construido 70 m² | 1 ambiente | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/13979362-Departamento-en-Venta-en-Pinamar-Xuum-UF-200-y-201
 - [EAP5991383] Departamento en venta en Centro | USD 120.000 | Centro (Pinamar), Constitución al 1900 | terreno 62 m², construido 61,4 m² | 1 dormitorio, 1 baño | pileta, antigüedad 7 años | https://www.epicrealestate.com.ar/p/5991383-Departamento-en-Venta-en-Centro-Constituci%C3%B3n-al-1900
-- [EAP7194306] Departamento en venta en Valeria del Mar | USD 120.000 | Valeria del Mar, Av. Espora esq. Loria al 600 | construido 78 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/7194306-Departamento-en-Venta-en-Valeria-Del-Mar-Av.-Espora-esq.-Loria-al-600
 - [EAP8487516] Departamento en venta en Pinamar | USD 120.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 50 m² | 2 dormitorios, 1 baño | pileta, antigüedad 2 años | https://www.epicrealestate.com.ar/p/8487516-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+- [EAP7194306] Departamento en venta en Valeria del Mar | USD 120.000 | Valeria del Mar, Av. Espora esq. Loria al 600 | construido 78 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/7194306-Departamento-en-Venta-en-Valeria-Del-Mar-Av.-Espora-esq.-Loria-al-600
 - [EAP8574898] Departamento en venta en Pinamar | USD 124.000 | Pinamar, Zeus I - 1 de Julio 1723 Pinamar | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8574898-Departamento-en-Venta-en-Pinamar-Zeus-I---1-de-Julio-1723-Pinamar
 - [EAP10491129] Departamento en venta en Pinamar | USD 125.000 | Pinamar, Del Dorado al 1228 - UF 301 | terreno 466 m², construido 79 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/10491129-Departamento-en-Venta-en-Pinamar-Del-Dorado-al-1228---UF-301
 - [EAP14947661] Departamento en venta en Centro | USD 125.000 | Centro (Pinamar), Nuevo Bunge - UF 46 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947661-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-46

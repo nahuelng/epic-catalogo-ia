@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-16 · 308 propiedades
+Actualizado: 2026-12-17 · 308 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -56,7 +56,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Electricidad, Pavimento, Teléfono, Cable, Energia trifasica, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Alarma, Amoblado, Parrilla, Riego automático, Calefacción central, Armarios empotrados, Luminoso, Calefacción por radiadores, Calefacción por gas, Caldera individual, Cochera fija
   Orientación: Oeste
-- [EHO15000339] Casa en venta en Costa del Este | USD 179.000 | Costa del Este, Los Lirios 699 - Costa del Este | terreno 401 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/15000339-Casa-en-Venta-en-Costa-Del-Este-Los-Lirios-699---Costa-del-Este
+- [EHO15000339] Casa en venta en Costa del Este | USD 179.000 | Costa del Este, Los Lirios 699 Costa del Este | terreno 401 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/15000339-Casa-en-Venta-en-Costa-Del-Este-Los-Lirios-699--Costa-del-Este
   Servicios: Alumbrado público, Electricidad, Gas envasado
   Características: Aire acondicionado individual, Ubicación tranquila, Termo eléctrico, Parrilla, Apto mascotas, Amoblado, Alarma, Calefacción por aire, Chimenea, Heladera, Luminoso, Microondas
   Orientación: Suroeste
@@ -394,14 +394,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Cable, Agua potable, Wifi, Alumbrado público, Encargado
   Características: Aire acondicionado individual, Calefacción, Gimnasio, Hidromasaje, Parrilla, Sala de juegos, Sauna, SUM, Seguridad, Pileta, Caldera, Estilo moderno
   Orientación: Sur
-- [EAP6830669] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), UF 8 - Complejo Cortaderas Pinamar 1250 | terreno 657 m², construido 72 m² | 2 dormitorios, 2 baños | cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/6830669-Departamento-en-Venta-en-Duplex-UF-8---Complejo-Cortaderas-Pinamar--1250
-  Servicios: Agua corriente, Agua potable, Internet, Alumbrado público, Electricidad, Gas natural, Cable
-  Características: Amoblado, Aire acondicionado individual, Alarma, Apto mascotas, Carpintería de aluminio, Microondas, Parrilla, Portones eléctricos, Calefacción por gas, Cochera fija, Luminoso, Portón corredizo
-  Orientación: Noreste
 - [EAP7960802] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), De los Cornalitos al 1200 | construido 92,8 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/7960802-Departamento-en-Venta-en-Duplex-De-los-Cornalitos-al-1200
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Teléfono, Wifi, Red de desagües pluviales
   Características: Aire acondicionado individual, Alarma, Amoblado, Calefacción, Parrilla, Apto mascotas, Pileta, Pileta comunitaria, Armarios empotrados, Puerta de garaje automática, Portones eléctricos, Calefacción por aire
   Orientación: Norte
+- [EAP6830669] Departamento en venta en Duplex | USD 85.000 | Duplex (Pinamar), UF 8 - Complejo Cortaderas Pinamar 1250 | terreno 657 m², construido 72 m² | 2 dormitorios, 2 baños | cochera, antigüedad 14 años | https://www.epicrealestate.com.ar/p/6830669-Departamento-en-Venta-en-Duplex-UF-8---Complejo-Cortaderas-Pinamar--1250
+  Servicios: Agua corriente, Agua potable, Internet, Alumbrado público, Electricidad, Gas natural, Cable
+  Características: Amoblado, Aire acondicionado individual, Alarma, Apto mascotas, Carpintería de aluminio, Microondas, Parrilla, Portones eléctricos, Calefacción por gas, Cochera fija, Luminoso, Portón corredizo
+  Orientación: Noreste
 - [EAP8504651] Departamento en venta en Duplex | USD 110.000 | Duplex (Pinamar), Av. Shaw y Merluza 1365 | terreno 700 m², construido 68 m² | 1 dormitorio, 1 baño | pileta, antigüedad 30 años | https://www.epicrealestate.com.ar/p/8504651-Departamento-en-Venta-en-Duplex-Av.-Shaw-y-Merluza-1365
   Servicios: Agua corriente, Agua potable, Alumbrado público, Cable, Cloaca, Electricidad, Wifi, Teléfono, Internet
   Características: Zonas verdes, Zona apta para turismo, Ubicación tranquila, Zona de parrillas, Pileta comunitaria, Pileta, Pileta descubierta, Calefacción, Luminoso, Parrilla, Amenities, Parrilla individual en departamento

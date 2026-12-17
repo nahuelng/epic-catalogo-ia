@@ -1,11 +1,11 @@
 Casas de 4 o más dormitorios
-Actualizado: 2026-12-16 · 37 propiedades
+Actualizado: 2026-12-17 · 37 propiedades
 Cuándo usar este archivo: Casas grandes.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EHO11927735] Casa en venta en Mar del Tuyú | USD 97.000 | Mar del Tuyú, Calle 3 y Calle 95 | terreno 414 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 20 años | https://www.epicrealestate.com.ar/p/11927735-Casa-en-Venta-en-Mar-Del-Tuyu-Calle-3-y-Calle-95
-- [EHO15000339] Casa en venta en Costa del Este | USD 179.000 | Costa del Este, Los Lirios 699 - Costa del Este | terreno 401 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/15000339-Casa-en-Venta-en-Costa-Del-Este-Los-Lirios-699---Costa-del-Este
+- [EHO15000339] Casa en venta en Costa del Este | USD 179.000 | Costa del Este, Los Lirios 699 Costa del Este | terreno 401 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/15000339-Casa-en-Venta-en-Costa-Del-Este-Los-Lirios-699--Costa-del-Este
 - [EHO7742746] Casa en venta en Álamos | USD 179.000 | Álamos (Pinamar), De La Retama entre Nautilus y Argos al 300 | terreno 630 m², construido 150 m² | 4 dormitorios, 2 baños | cochera, antigüedad 49 años, bajó de precio | https://www.epicrealestate.com.ar/p/7742746-Casa-en-Venta-en-Alamos-De-La-Retama-entre-Nautilus-y-Argos-al-300
 - [EHO8080336] Casa en venta en Costa Esmeralda | USD 190.000 | Costa Esmeralda, Senderos III - Costa Esmeralda 300 | terreno 944,4 m², construido 168,4 m² | 4 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8080336-Casa-en-Venta-en-Costa-Esmeralda-Senderos-III----Costa-Esmeralda-300
 - [EHO8066640] Casa en venta en Senderos III | USD 215.000 | Senderos III (Costa Esmeralda), 371 | terreno 800 m², construido 175 m² | 4 dormitorios, 3 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8066640-Casa-en-Venta-en-Senderos-III-Senderos-III-371
