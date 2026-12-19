@@ -1,5 +1,5 @@
 Departamentos de 2 dormitorios
-Actualizado: 2026-12-18 · 88 propiedades
+Actualizado: 2026-12-19 · 88 propiedades
 Cuándo usar este archivo: Para quien busca 2 dormitorios.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.

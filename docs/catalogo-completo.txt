@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-18 · 308 propiedades
+Actualizado: 2026-12-19 · 308 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -1065,13 +1065,13 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Electricidad, Agua potable
   Características: SUM, Seguridad, Apto mascotas, Pileta, Seguridad privada, Laguna interior, Área recreativa, Club house, Zonas verdes, Amenities, Jardín
   Orientación: Norte
-- [ELA8489701] Terreno en venta en El Salvaje · Chacras Marítimas | USD 45.000 | El Salvaje · Chacras Marítimas (Villa Gesell), El Salvaje Lote 64 - Etapa 1 A | terreno 2750 m² | a estrenar | https://www.epicrealestate.com.ar/p/8489701-Terreno-en-Venta-en-El-Salvaje---Chacras-Mar%C3%ADtimas-El-Salvaje-Lote-64----Etapa-1-A
-  Servicios: Agua potable, Electricidad, Gas envasado
-  Características: Laguna interior, Cancha de paddle, Centro de deportes, Amenities, Jardín
 - [ELA8487940] Terreno en venta en El Salvaje · Chacras Marítimas | USD 45.000 | El Salvaje · Chacras Marítimas (Villa Gesell), El Salvaje- Lote 32 - Etapa 1 A | terreno 2565 m² | a estrenar | https://www.epicrealestate.com.ar/p/8487940-Terreno-en-Venta-en-El-Salvaje---Chacras-Mar%C3%ADtimas-El-Salvaje--Lote-32---Etapa-1-A
   Servicios: Electricidad, Gas envasado, Agua potable
   Características: Amenities, Arboleda autóctona, Club house, Zonas verdes, Seguridad portería, Laguna interior, Centro de deportes, Cancha de paddle, Seguridad, Jardín
   Orientación: Este
+- [ELA8489701] Terreno en venta en El Salvaje · Chacras Marítimas | USD 45.000 | El Salvaje · Chacras Marítimas (Villa Gesell), El Salvaje Lote 64 - Etapa 1 A | terreno 2750 m² | a estrenar | https://www.epicrealestate.com.ar/p/8489701-Terreno-en-Venta-en-El-Salvaje---Chacras-Mar%C3%ADtimas-El-Salvaje-Lote-64----Etapa-1-A
+  Servicios: Agua potable, Electricidad, Gas envasado
+  Características: Laguna interior, Cancha de paddle, Centro de deportes, Amenities, Jardín
 - [ELA7773177] Terreno en venta en El Salvaje · Chacras Marítimas | USD 65.000 | El Salvaje · Chacras Marítimas (Villa Gesell), El Salvaje - Lote 28 - Etapa 1 A | terreno 2666 m² | a estrenar | https://www.epicrealestate.com.ar/p/7773177-Terreno-en-Venta-en-El-Salvaje---Chacras-Mar%C3%ADtimas-El-Salvaje---Lote-28---Etapa-1-A
   Servicios: Agua potable, Electricidad
   Características: Amenities, Club house, Zonas verdes, Seguridad, Apto mascotas, Jardín
