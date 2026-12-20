@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-19 · 308 propiedades
+Actualizado: 2026-12-20 · 308 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -821,13 +821,13 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Agua potable, Electricidad, Alumbrado público, Encargado
   Características: Parrilla, Amenities, Sauna, SUM, Luminoso, Parrilla techada, Ubicación tranquila, Pileta, Estilo moderno, Zona apta para turismo, Vista al mar, Zonas verdes
   Orientación: Norte
-- [EAP8060594] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF E | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8060594-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-E
-  Servicios: Agua corriente, Alumbrado público, Cloaca, Electricidad
-  Características: Amenities, SUM, Calefacción f/c, Calefacción por aire, Cochera fija, Laundry, Microcine, Pileta descubierta, Balcón, Cocina, Comedor diario
-  Orientación: Norte
 - [EAP8062778] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF F | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8062778-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-F
   Servicios: Agua corriente, Cloaca, Electricidad, Alumbrado público
   Características: SUM, Laundry, Cochera fija, Microcine, Calefacción por aire, Calefacción f/c, Pileta descubierta, Amenities, Balcón, Cocina, Comedor diario
+  Orientación: Norte
+- [EAP8060594] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF E | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8060594-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-E
+  Servicios: Agua corriente, Alumbrado público, Cloaca, Electricidad
+  Características: Amenities, SUM, Calefacción f/c, Calefacción por aire, Cochera fija, Laundry, Microcine, Pileta descubierta, Balcón, Cocina, Comedor diario
   Orientación: Norte
 - [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
