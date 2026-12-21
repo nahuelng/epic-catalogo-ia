@@ -1,5 +1,5 @@
 Propiedades en venta en Villarobles
-Actualizado: 2026-12-20 · 26 propiedades
+Actualizado: 2026-12-21 · 26 propiedades
 Cuándo usar este archivo: Para preguntas sobre Villarobles, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -19,8 +19,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP7883468] Departamento en venta en Villarobles | USD 164.994 | Villarobles, Arenas Villarobles - Comunidad Autumn UF 311 | terreno 10662 m², construido 55 m² | 1 dormitorio, 2 baños | pileta, en construcción | https://www.epicrealestate.com.ar/p/7883468-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Autumn-UF-311
 - [AP8110856] Departamento en venta en Villarobles | USD 185.000 | Villarobles, Woodland UF F Piso 3 | construido 81 m² | 2 dormitorios, 1 baño | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8110856-Departamento-en-Venta-en-Villarobles-Villarobles---Woodland-UF-F--Piso-3
 - [ELA6291026] Terreno en venta en Villarobles | USD 190.000 | Villarobles, VILLA ROBLES BRISAS al 500 | terreno 1000 m² | a estrenar | https://www.epicrealestate.com.ar/p/6291026-Terreno-en-Venta-en-Villarobles-VILLA-ROBLES-BRISAS-al-500
+- [EHO8634514] Casa en venta en Villarobles | USD 225.000 | Villarobles, Albatros 204 | terreno 1000 m², construido 190 m² | 3 dormitorios, 3 baños | cochera, antigüedad 10 años, bajó de precio | https://www.epicrealestate.com.ar/p/8634514-Casa-en-Venta-en-Villarobles-Villarobles---Albatros-204
 - [EAP14308267] Departamento en venta en Villarobles | USD 226.819 | Villarobles, Arenas Villarobles - Comunidad Spring UF 505 | terreno 10622 m², construido 77 m² | 2 dormitorios, 1 baño | pileta, en construcción | https://www.epicrealestate.com.ar/p/14308267-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Spring-UF-505
-- [EHO8634514] Casa en venta en Villarobles | USD 238.000 | Villarobles, Albatros 204 | terreno 1000 m², construido 190 m² | 3 dormitorios, 3 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/8634514-Casa-en-Venta-en-Villarobles-Villarobles---Albatros-204
 - [EAP9584252] Departamento en venta en Villarobles | USD 255.000 | Villarobles, Departemento de 3 ambientes Arenas Villarobles - Comunidad Spring | terreno 10622 m², construido 87 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/9584252-Departamento-en-Venta-en-Villarobles-Departemento-de-3-ambientes-Arenas-Villarobles---Comunidad-Spring
 - [EAP7877678] Departamento en venta en Villarobles | USD 270.380 | Villarobles, Arenas Villarobles - Comunidad Summer UF 206 | terreno 10662 m², construido 83 m² | 2 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7877678-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-206
 - [EAP14308235] Departamento en venta en Villarobles | USD 274.548 | Villarobles, Arenas Villarobles - Comunidad Summer UF 404 | terreno 10622 m², construido 88,9 m² | 2 dormitorios, 1 baño | pileta, en construcción | https://www.epicrealestate.com.ar/p/14308235-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-404

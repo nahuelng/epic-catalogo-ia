@@ -1,5 +1,5 @@
 Propiedades en venta en Centro (Pinamar)
-Actualizado: 2026-12-20 · 30 propiedades
+Actualizado: 2026-12-21 · 30 propiedades
 Cuándo usar este archivo: Para preguntas sobre Centro (Pinamar), de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -28,7 +28,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP7800642] Departamento en venta en Centro | USD 230.000 | Centro (Pinamar), Av. Bunge y Del Tridente Pinamar centro | construido 89 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/7800642-Departamento-en-Venta-en-Centro-Av.-Bunge-y-Del-Tridente-Pinamar-centro
 - [EAP7995716] Departamento en venta en Centro | USD 279.000 | Centro (Pinamar), Positive Tower III y IV - Av. Bunge al 1700 | construido 191,8 m² | 2 dormitorios, 1 baño | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/7995716-Departamento-en-Venta-en-Centro-Positive-Tower-III-y-IV---Av.-Bunge--al-1700
 - [AP7398147] Departamento en venta en Centro | USD 284.872 | Centro (Pinamar), Acqua - UF 201 | terreno 1905 m², construido 86,5 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7398147-Departamento-en-Venta-en-Centro-Acqua---UF-201
-- [ELO8642066] Local en venta en Centro | USD 309.000 | Centro (Pinamar), Av. Arquitecto Jorge Bunge al 1500 | construido 85 m² | 1 baño, 3 ambientes | antigüedad 2 años | https://www.epicrealestate.com.ar/p/8642066-Local-en-Venta-en-Centro-Av.-Arquitecto-Jorge-Bunge-al-1500
+- [ELO8642066] Local en venta en Centro | USD 307.000 | Centro (Pinamar), Av. Arquitecto Jorge Bunge al 1500 | construido 85 m² | 1 baño, 3 ambientes | antigüedad 2 años, bajó de precio | https://www.epicrealestate.com.ar/p/8642066-Local-en-Venta-en-Centro-Av.-Arquitecto-Jorge-Bunge-al-1500
 - [EAP8651324] Departamento en venta en Centro | USD 338.000 | Centro (Pinamar), The Kalem III Plaza - 1C al 1800 | terreno 2000 m², construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8651324-Departamento-en-Venta-en-Centro-The-Kalem-III-Plaza---1C-al-1800
 - [EHO9485335] Casa en venta en Centro | USD 349.000 | Centro (Pinamar), De Las Artes al 600 | terreno 721,3 m², construido 250 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 25 años | https://www.epicrealestate.com.ar/p/9485335-Casa-en-Venta-en-Centro-De-Las-Artes--al-600
 - [EAP8651397] Departamento en venta en Centro | USD 370.000 | Centro (Pinamar), The Kalem III Plaza - 3D al 1800 | terreno 2000 m², construido 92 m² | 2 dormitorios, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8651397-Departamento-en-Venta-en-Centro-The-Kalem-III-Plaza---3D-al-1800

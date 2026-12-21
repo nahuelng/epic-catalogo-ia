@@ -1,5 +1,5 @@
 ÍNDICE DEL CATÁLOGO DE EPIC REAL ESTATE (propiedades en venta)
-Actualizado: 2026-12-20 · 308 propiedades en venta (306 con precio publicado)
+Actualizado: 2026-12-21 · 308 propiedades en venta (306 con precio publicado)
 
 CÓMO USAR ESTE ÍNDICE
 1. Leé siempre este índice primero y abrí solo el archivo que corresponde a la pregunta; no recorras todo el catálogo.
@@ -23,8 +23,8 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - casas-150mil-a-300mil (25) → Casas en venta de USD 150.000 a USD 300.000
 - casas-300mil-a-500mil (24) → Casas en venta de USD 300.000 a USD 500.000
 - casas-mas-de-500mil (10) → Casas en venta más de USD 500.000
-- departamentos-hasta-100mil (36) → Departamentos en venta hasta USD 100.000
-- departamentos-100mil-a-200mil (72) → Departamentos en venta de USD 100.000 a USD 200.000
+- departamentos-hasta-100mil (37) → Departamentos en venta hasta USD 100.000
+- departamentos-100mil-a-200mil (71) → Departamentos en venta de USD 100.000 a USD 200.000
 - departamentos-200mil-a-350mil (56) → Departamentos en venta de USD 200.000 a USD 350.000
 - departamentos-mas-de-350mil (17) → Departamentos en venta más de USD 350.000
 - lotes-hasta-50mil (17) → Lotes en venta hasta USD 50.000
@@ -64,7 +64,7 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - tema-con-cochera-departamentos (129) → Con cochera (departamentos). Casas o departamentos con cochera.
 - tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
 - tema-a-estrenar-o-en-construccion-departamentos (122) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
-- tema-bajaron-de-precio (13) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
+- tema-bajaron-de-precio (17) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
 - tema-nuevas (11) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
 - catalogo-completo → todas las propiedades con detalle.
 
