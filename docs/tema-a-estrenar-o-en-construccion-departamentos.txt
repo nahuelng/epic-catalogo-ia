@@ -1,5 +1,5 @@
 A estrenar o en construcción (departamentos)
-Actualizado: 2026-12-21 · 122 propiedades
+Actualizado: 2026-12-22 · 121 propiedades
 Cuándo usar este archivo: Para quien busca algo nuevo o en obra.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -31,7 +31,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP12839782] Departamento en venta en Pinamar | USD 119.000 | Pinamar, Niza al 682 | construido 71 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/12839782-Departamento-en-Venta-en-Pinamar-Niza-al-682
 - [EAP8453004] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
 - [EAP8452882] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar, INTI X - UF 3 (1° piso) | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8452882-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-3-(1%C2%B0-piso)
-- [EAP8452057] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 6 Piso 2 | terreno 411 m², construido 70 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8452057-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-6-Piso-2
 - [EAP14798104] Departamento en venta en Pinamar | USD 120.000 | Pinamar, De la Merluza al 1100 | construido 53 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14798104-Departamento-en-Venta-en-Pinamar-De-la-Merluza--al-1100
 - [EAP13979362] Departamento en venta en Pinamar | USD 120.000 | Pinamar, Xuum UF 200 y 201 | construido 70 m² | 1 ambiente | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/13979362-Departamento-en-Venta-en-Pinamar-Xuum-UF-200-y-201
 - [EAP7194306] Departamento en venta en Valeria del Mar | USD 120.000 | Valeria del Mar, Av. Espora esq. Loria al 600 | construido 78 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/7194306-Departamento-en-Venta-en-Valeria-Del-Mar-Av.-Espora-esq.-Loria-al-600

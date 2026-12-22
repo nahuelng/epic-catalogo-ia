@@ -1,5 +1,5 @@
 ÍNDICE DEL CATÁLOGO DE EPIC REAL ESTATE (propiedades en venta)
-Actualizado: 2026-12-21 · 308 propiedades en venta (306 con precio publicado)
+Actualizado: 2026-12-22 · 307 propiedades en venta (305 con precio publicado)
 
 CÓMO USAR ESTE ÍNDICE
 1. Leé siempre este índice primero y abrí solo el archivo que corresponde a la pregunta; no recorras todo el catálogo.
@@ -10,7 +10,7 @@ CÓMO USAR ESTE ÍNDICE
 
 CANTIDAD POR TIPO
 - casa: 67
-- departamento: 181
+- departamento: 180
 - lote: 52
 - campo: 1
 - local: 1
@@ -20,11 +20,11 @@ CANTIDAD POR TIPO
 
 ATAJOS (nombre del archivo → cuándo usarlo)
 - casas-hasta-150mil (6) → Casas en venta hasta USD 150.000
-- casas-150mil-a-300mil (25) → Casas en venta de USD 150.000 a USD 300.000
-- casas-300mil-a-500mil (24) → Casas en venta de USD 300.000 a USD 500.000
+- casas-150mil-a-300mil (26) → Casas en venta de USD 150.000 a USD 300.000
+- casas-300mil-a-500mil (23) → Casas en venta de USD 300.000 a USD 500.000
 - casas-mas-de-500mil (10) → Casas en venta más de USD 500.000
 - departamentos-hasta-100mil (37) → Departamentos en venta hasta USD 100.000
-- departamentos-100mil-a-200mil (71) → Departamentos en venta de USD 100.000 a USD 200.000
+- departamentos-100mil-a-200mil (70) → Departamentos en venta de USD 100.000 a USD 200.000
 - departamentos-200mil-a-350mil (56) → Departamentos en venta de USD 200.000 a USD 350.000
 - departamentos-mas-de-350mil (17) → Departamentos en venta más de USD 350.000
 - lotes-hasta-50mil (17) → Lotes en venta hasta USD 50.000
@@ -32,7 +32,7 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - lotes-100mil-a-200mil (15) → Lotes en venta de USD 100.000 a USD 200.000
 - lotes-mas-de-200mil (4) → Lotes en venta más de USD 200.000
 - departamentos-monoambiente-y-1-dormitorio (78) → Departamentos de monoambiente y de 1 dormitorio
-- departamentos-2-dormitorios (88) → Departamentos de 2 dormitorios
+- departamentos-2-dormitorios (87) → Departamentos de 2 dormitorios
 - departamentos-3-o-mas-dormitorios (15) → Departamentos de 3 o más dormitorios
 - casas-1-o-2-dormitorios (7) → Casas de 1 o 2 dormitorios
 - casas-3-dormitorios (23) → Casas de 3 dormitorios
@@ -57,14 +57,14 @@ ATAJOS (nombre del archivo → cuándo usarlo)
 - zona-sur-playa-pinamar (10) → Propiedades en venta en Sur Playa (Pinamar)
 - zona-valeria-del-mar (18) → Propiedades en venta en Valeria del Mar
 - zona-villarobles (26) → Propiedades en venta en Villarobles
-- zona-otras-zonas (81) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
+- zona-otras-zonas (80) → Propiedades en venta en otras zonas. Zonas con pocas propiedades; cada línea indica la zona.
 - tema-con-pileta-casas (33) → Con pileta (propia o del edificio) (casas). Casas o departamentos con pileta.
 - tema-con-pileta-departamentos (143) → Con pileta (propia o del edificio) (departamentos). Casas o departamentos con pileta.
 - tema-con-cochera-casas (57) → Con cochera (casas). Casas o departamentos con cochera.
-- tema-con-cochera-departamentos (129) → Con cochera (departamentos). Casas o departamentos con cochera.
+- tema-con-cochera-departamentos (128) → Con cochera (departamentos). Casas o departamentos con cochera.
 - tema-a-estrenar-o-en-construccion-casas (32) → A estrenar o en construcción (casas). Para quien busca algo nuevo o en obra.
-- tema-a-estrenar-o-en-construccion-departamentos (122) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
-- tema-bajaron-de-precio (17) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
+- tema-a-estrenar-o-en-construccion-departamentos (121) → A estrenar o en construcción (departamentos). Para quien busca algo nuevo o en obra.
+- tema-bajaron-de-precio (18) → Propiedades que bajaron de precio en los últimos 45 días. Oportunidades: bajaron de precio hace poco.
 - tema-nuevas (11) → Propiedades publicadas en los últimos 15 días. Novedades recientes.
 - catalogo-completo → todas las propiedades con detalle.
 

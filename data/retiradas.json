@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "nota": "Propiedades que dejaron de figurar publicadas en Epic. No significa que se vendieron. El último precio publicado no es el precio de cierre.",
  "retiradas": [
   {
@@ -115,6 +115,29 @@
    "antiguedad": "30 años",
    "publicadaDesde": null,
    "retiradaEl": "2026-12-16",
+   "estado": "salió de publicación"
+  },
+  {
+   "id": "EAP8452057",
+   "epicId": "8452057",
+   "url": "https://www.epicrealestate.com.ar/p/8452057-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-6-Piso-2",
+   "tipo": "departamento",
+   "titulo": "Departamento en venta en Valeria del Mar",
+   "zona": "Valeria del Mar",
+   "localidad": "Pinamar",
+   "direccion": "INTI X - UF 6 Piso 2",
+   "ultimoPrecio": 119000,
+   "precioAnterior": null,
+   "terreno": 411,
+   "cubierta": 53,
+   "total": 70,
+   "ambientes": 3,
+   "dormitorios": 2,
+   "banos": 1,
+   "cocheras": 1,
+   "antiguedad": "A estrenar",
+   "publicadaDesde": null,
+   "retiradaEl": "2026-12-22",
    "estado": "salió de publicación"
   }
  ]

@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-21 · 308 propiedades
+Actualizado: 2026-12-22 · 307 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -92,7 +92,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Gas natural, Electricidad, Wifi
   Características: Barrio privado, Calefacción por losa radiante, Calefacción tiro balanceado, Con proyecto de construccion, Luminoso, Aire acondicionado individual, Amoblado, Zonas verdes, Una planta, Parrilla techada, Entrada vehicular, Amenities
   Orientación: Noroeste
-- [EHO10468191] Casa en venta en Ecuestre | USD 320.000 | Ecuestre (Costa Esmeralda), Costa Esmeralda - Barrio Ecuestre Lote 252 | terreno 1000 m², construido 225 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/10468191-Casa-en-Venta-en-Ecuestre-Costa-Esmeralda---Barrio-Ecuestre-Lote-252
+- [EHO10468191] Casa en venta en Ecuestre | USD 295.000 | Ecuestre (Costa Esmeralda), Costa Esmeralda - Barrio Ecuestre Lote 252 | terreno 1000 m², construido 225 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años, bajó de precio | https://www.epicrealestate.com.ar/p/10468191-Casa-en-Venta-en-Ecuestre-Costa-Esmeralda---Barrio-Ecuestre-Lote-252
   Servicios: Gas natural, Wifi, Electricidad
   Características: Zonas verdes, Ventanas doble acristalamiento, Seguridad, Riego automático, Pileta, Parrilla techada, Luminoso, Estilo moderno, Entrada de servicio, Centro de deportes, Cancha de tenis, Calefacción por losa radiante
 - [EHO8088425] Casa en venta en Golf 2 | USD 365.000 | Golf 2 (Costa Esmeralda), Barrio Golf Lote 368 | terreno 1038 m², construido 257 m² | 4 dormitorios, 3 baños | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8088425-Casa-en-Venta-en-Golf-2-Barrio-Golf-Lote-368
@@ -873,10 +873,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Cloaca, Cable, Electricidad, Gas natural, Teléfono
   Características: Accesibilidad c/ movilidad reducida, Aire acondicionado individual, Apto mascotas, Calefacción por gas, Carpintería de aluminio, Cochera fija, En construcción, Estilo moderno, Preinstalación de aire acondicionado, Portón levadizo, Termotanque individual, Video cámaras
   Orientación: Noreste
-- [EAP8452057] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 6 Piso 2 | terreno 411 m², construido 70 m² | 2 dormitorios, 1 baño | cochera, en construcción | https://www.epicrealestate.com.ar/p/8452057-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-6-Piso-2
-  Servicios: Agua corriente, Alumbrado público, Cloaca, Internet, Gas natural, Energia trifasica
-  Características: Calefacción por gas, Carpintería de aluminio, Cochera fija, Doble acristalamiento, En construcción, Estilo moderno, Luminoso, Parrilla individual en departamento, Riego automático, Termotanque individual, Ubicación tranquila, Ventanas doble acristalamiento
-  Orientación: Sur
 - [EAP7194306] Departamento en venta en Valeria del Mar | USD 120.000 | Valeria del Mar, Av. Espora esq. Loria al 600 | construido 78 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/7194306-Departamento-en-Venta-en-Valeria-Del-Mar-Av.-Espora-esq.-Loria-al-600
   Servicios: Agua corriente, Cloaca, Agua potable, Alumbrado público, Losa radiante general, Gas natural, Pavimento
   Características: Accesibilidad c/ movilidad reducida, Amenities, Armarios empotrados, Cochera fija, Estilo moderno, Luminoso, Parrilla techada, Parrilla individual en departamento, Portones eléctricos, Preinstalación de aire acondicionado, SUM, Balcón
