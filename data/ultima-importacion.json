@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-22",
- "publicadas": 307,
+ "fecha": "2026-12-23",
+ "publicadas": 309,
  "porTipo": {
   "campo": 1,
   "casa": 67,
-  "departamento": 180,
+  "departamento": 182,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
@@ -13,12 +13,17 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [],
+ "nuevas": [
+  "EAP15035397",
+  "EAP15033310"
+ ],
  "bajas": [
-  "EHO10468191: 320000 → 295000"
+  "ELA7987341: 110000 → 94000",
+  "ELA9492329: 39500 → 29000",
+  "ELA7963969: 106000 → 95000",
+  "EAP12839782: 119000 → 110000",
+  "EAP13353736: 129000 → 120000"
  ],
  "subas": [],
- "retiradas": [
-  "EAP8452057: Departamento en venta en Valeria del Mar | 119000"
- ]
+ "retiradas": []
 }
