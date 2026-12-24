@@ -1,29 +1,30 @@
 {
- "fecha": "2026-12-23",
- "publicadas": 309,
+ "fecha": "2026-12-24",
+ "publicadas": 311,
  "porTipo": {
   "campo": 1,
-  "casa": 67,
-  "departamento": 182,
+  "casa": 68,
+  "departamento": 184,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
   "local": 1,
-  "lote": 52
+  "lote": 51
  },
  "conProblemas": 0,
  "fallas": [],
  "nuevas": [
-  "EAP15035397",
-  "EAP15033310"
+  "EHO15024266",
+  "EAP15049864",
+  "EAP15048935"
  ],
  "bajas": [
-  "ELA7987341: 110000 → 94000",
-  "ELA9492329: 39500 → 29000",
-  "ELA7963969: 106000 → 95000",
-  "EAP12839782: 119000 → 110000",
-  "EAP13353736: 129000 → 120000"
+  "ELA8489701: 45000 → 19000",
+  "ELA8489765: 19900 → 17500",
+  "ELA8487940: 45000 → 19000"
  ],
  "subas": [],
- "retiradas": []
+ "retiradas": [
+  "ELA12037670: Terreno en venta en General Madariaga | 38000"
+ ]
 }

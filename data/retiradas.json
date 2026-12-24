@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "nota": "Propiedades que dejaron de figurar publicadas en Epic. No significa que se vendieron. El último precio publicado no es el precio de cierre.",
  "retiradas": [
   {
@@ -138,6 +138,29 @@
    "antiguedad": "A estrenar",
    "publicadaDesde": null,
    "retiradaEl": "2026-12-22",
+   "estado": "salió de publicación"
+  },
+  {
+   "id": "ELA12037670",
+   "epicId": "12037670",
+   "url": "https://www.epicrealestate.com.ar/p/12037670-Terreno-en-Venta-en-General-Madariaga-Rivadavia--al-2300",
+   "tipo": "lote",
+   "titulo": "Terreno en venta en General Madariaga",
+   "zona": "General Madariaga",
+   "localidad": "Interior Buenos Aires",
+   "direccion": "Rivadavia al 2300",
+   "ultimoPrecio": 38000,
+   "precioAnterior": null,
+   "terreno": 400,
+   "cubierta": null,
+   "total": null,
+   "ambientes": null,
+   "dormitorios": null,
+   "banos": null,
+   "cocheras": null,
+   "antiguedad": "A estrenar",
+   "publicadaDesde": null,
+   "retiradaEl": "2026-12-24",
    "estado": "salió de publicación"
   }
  ]
