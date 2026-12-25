@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "publicadas": 311,
  "porTipo": {
   "campo": 1,
@@ -13,18 +13,8 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [
-  "EHO15024266",
-  "EAP15049864",
-  "EAP15048935"
- ],
- "bajas": [
-  "ELA8489701: 45000 → 19000",
-  "ELA8489765: 19900 → 17500",
-  "ELA8487940: 45000 → 19000"
- ],
+ "nuevas": [],
+ "bajas": [],
  "subas": [],
- "retiradas": [
-  "ELA12037670: Terreno en venta en General Madariaga | 38000"
- ]
+ "retiradas": []
 }
