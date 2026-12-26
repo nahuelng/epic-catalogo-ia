@@ -1,5 +1,5 @@
 Departamentos de 2 dormitorios
-Actualizado: 2026-12-25 · 89 propiedades
+Actualizado: 2026-12-26 · 89 propiedades
 Cuándo usar este archivo: Para quien busca 2 dormitorios.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -24,8 +24,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP8487516] Departamento en venta en Pinamar | USD 120.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 50 m² | 2 dormitorios, 1 baño | pileta, antigüedad 2 años | https://www.epicrealestate.com.ar/p/8487516-Departamento-en-Venta-en-Pinamar-Dunas--al-700
 - [EAP10491129] Departamento en venta en Pinamar | USD 125.000 | Pinamar, Del Dorado al 1228 - UF 301 | terreno 466 m², construido 79 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/10491129-Departamento-en-Venta-en-Pinamar-Del-Dorado-al-1228---UF-301
 - [EAP6849691] Departamento en venta en Mar de las Pampas | USD 129.000 | Mar de las Pampas, Altos de Colonia - Colonia Marina - PB UF 1 | terreno 4800 m², construido 54 m² | 2 dormitorios, 1 baño | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/6849691-Departamento-en-Venta-en-Mar-De-Las-Pampas-Altos-de-Colonia---Colonia-Marina---PB-UF-1
-- [EAP8090257] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Del Melgacho al 1200 | terreno 600 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8090257-Departamento-en-Venta-en-Pinamar-Del-Melgacho--al-1200
 - [EAP8090977] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Av Libertador Sur al 600 | construido 61,5 m² | 2 dormitorios, 1 baño | cochera, antigüedad 27 años | https://www.epicrealestate.com.ar/p/8090977-Departamento-en-Venta-en-Pinamar-Av-Libertador-Sur-al-600
+- [EAP8090257] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Del Melgacho al 1200 | terreno 600 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8090257-Departamento-en-Venta-en-Pinamar-Del-Melgacho--al-1200
 - [EAP8693276] Departamento en venta en Pinamar | USD 150.000 | Pinamar, Avenida Nayades al 100 | terreno 3701 m², construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8693276-Departamento-en-Venta-en-Pinamar-Avenida-Nayades-al-100
 - [EAP8572972] Departamento en venta en Valeria del Mar | USD 156.000 | Valeria del Mar, Pesquero Narwal 75 | construido 75 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/8572972-Departamento-en-Venta-en-Valeria-Del-Mar-Pesquero-Narwal-75
 - [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33

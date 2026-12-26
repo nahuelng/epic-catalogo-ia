@@ -1,5 +1,5 @@
 Propiedades publicadas en los últimos 15 días
-Actualizado: 2026-12-25 · 13 propiedades
+Actualizado: 2026-12-26 · 8 propiedades
 Cuándo usar este archivo: Novedades recientes.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -7,11 +7,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP15049864] Departamento en venta en Mar de Ajo | USD 29.900 | Mar de Ajo, Lebensohn al 106 | construido 27 m² | 1 dormitorio, 1 baño | antigüedad 15 años | https://www.epicrealestate.com.ar/p/15049864-Departamento-en-Venta-en-Mar-De-Ajo-Lebensohn-al-106
 - [EAP15048935] Departamento en venta en Pinamar | USD 89.000 | Pinamar, De las Totoras 42 | construido 62,5 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 16 años | https://www.epicrealestate.com.ar/p/15048935-Departamento-en-Venta-en-Pinamar-De-las-Totoras-42
 - [EHO14982699] Casa en venta en Valeria del Mar | USD 95.000 | Valeria del Mar (Pinamar), Andes 164 | terreno 416 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, antigüedad 44 años | https://www.epicrealestate.com.ar/p/14982699-Casa-en-Venta-en-Valeria-Del-Mar-Andes-164
-- [EAP14947733] Departamento en venta en Centro | USD 100.000 | Centro (Pinamar), Nuevo Bunge - UF 41 | terreno 1288 m², construido 48,8 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947733-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-41
-- [EAP14947692] Departamento en venta en Centro | USD 109.000 | Centro (Pinamar), Nuevo Bunge - UF 43 | terreno 1288 m², construido 48,7 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947692-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-43
-- [EAP14947715] Departamento en venta en Centro | USD 110.000 | Centro (Pinamar), Nuevo Bunge - UF 42 | terreno 1288 m², construido 48,7 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947715-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-42
-- [EAP14947661] Departamento en venta en Centro | USD 125.000 | Centro (Pinamar), Nuevo Bunge - UF 46 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947661-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-46
-- [EAP14947671] Departamento en venta en Centro | USD 145.000 | Centro (Pinamar), Nuevo Bunge - UF 45 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947671-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-45
 - [EAP15033310] Departamento en venta en Pinamar | USD 165.000 | Pinamar, Simbad el marino al 300 | construido 72 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15033310-Departamento-en-Venta-en-Pinamar-Simbad-el-marino-al-300
 - [EAP15035397] Departamento en venta en Pinamar | USD 169.000 | Pinamar, boulevard humboldt al 400 | construido 71 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15035397-Departamento-en-Venta-en-Pinamar-boulevard-humboldt--al-400
 - [EHO15000339] Casa en venta en Costa del Este | USD 179.000 | Costa del Este, Los Lirios 699 Costa del Este | terreno 401 m², construido 171 m² | 4 dormitorios, 2 baños | cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/15000339-Casa-en-Venta-en-Costa-Del-Este-Los-Lirios-699--Costa-del-Este

@@ -1,5 +1,5 @@
 Propiedades en venta en Pinamar
-Actualizado: 2026-12-25 · 48 propiedades
+Actualizado: 2026-12-26 · 48 propiedades
 Cuándo usar este archivo: Para preguntas sobre Pinamar, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -22,10 +22,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP8487516] Departamento en venta en Pinamar | USD 120.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 50 m² | 2 dormitorios, 1 baño | pileta, antigüedad 2 años | https://www.epicrealestate.com.ar/p/8487516-Departamento-en-Venta-en-Pinamar-Dunas--al-700
 - [EGL8685330] Dep%C3%B3sito en venta en Pinamar | USD 120.000 | Pinamar, Ruta 11 km 400 - UF 2 | terreno 595 m², construido 200 m² | 1 ambiente | a estrenar | https://www.epicrealestate.com.ar/p/8685330-Dep%C3%B3sito-en-Venta-en-Pinamar-Ruta-11-km-400---UF-2
 - [ELA8445013] Terreno en venta en Pinamar | USD 120.000 | Pinamar, Barrio Bosques Lote 3 | terreno 1187 m² | pileta, en construcción | https://www.epicrealestate.com.ar/p/8445013-Terreno-en-Venta-en-Pinamar-Barrio-Bosques-Lote-3
-- [EAP8574898] Departamento en venta en Pinamar | USD 124.000 | Pinamar, Zeus I - 1 de Julio 1723 Pinamar | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8574898-Departamento-en-Venta-en-Pinamar-Zeus-I---1-de-Julio-1723-Pinamar
 - [EAP10491129] Departamento en venta en Pinamar | USD 125.000 | Pinamar, Del Dorado al 1228 - UF 301 | terreno 466 m², construido 79 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/10491129-Departamento-en-Venta-en-Pinamar-Del-Dorado-al-1228---UF-301
-- [EAP8090257] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Del Melgacho al 1200 | terreno 600 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8090257-Departamento-en-Venta-en-Pinamar-Del-Melgacho--al-1200
 - [EAP8090977] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Av Libertador Sur al 600 | construido 61,5 m² | 2 dormitorios, 1 baño | cochera, antigüedad 27 años | https://www.epicrealestate.com.ar/p/8090977-Departamento-en-Venta-en-Pinamar-Av-Libertador-Sur-al-600
+- [EAP8090257] Departamento en venta en Pinamar | USD 130.000 | Pinamar, Del Melgacho al 1200 | terreno 600 m², construido 80 m² | 2 dormitorios, 1 baño | cochera, a estrenar | https://www.epicrealestate.com.ar/p/8090257-Departamento-en-Venta-en-Pinamar-Del-Melgacho--al-1200
+- [EAP8574898] Departamento en venta en Pinamar | USD 139.000 | Pinamar, Zeus I - 1 de Julio 1723 Pinamar | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8574898-Departamento-en-Venta-en-Pinamar-Zeus-I---1-de-Julio-1723-Pinamar
 - [EHO12432564] Departamento en venta en Pinamar | USD 145.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 60,4 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12432564-Departamento-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EAP8693276] Departamento en venta en Pinamar | USD 150.000 | Pinamar, Avenida Nayades al 100 | terreno 3701 m², construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8693276-Departamento-en-Venta-en-Pinamar-Avenida-Nayades-al-100
 - [ELA8357813] Terreno en venta en Pinamar | USD 159.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4

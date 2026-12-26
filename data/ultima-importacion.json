@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "publicadas": 311,
  "porTipo": {
   "campo": 1,
@@ -15,6 +15,8 @@
  "fallas": [],
  "nuevas": [],
  "bajas": [],
- "subas": [],
+ "subas": [
+  "EAP8574898: 124000 → 139000"
+ ],
  "retiradas": []
 }

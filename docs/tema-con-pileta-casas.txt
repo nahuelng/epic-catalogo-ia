@@ -1,5 +1,5 @@
 Con pileta (propia o del edificio) (casas)
-Actualizado: 2026-12-25 · 34 propiedades
+Actualizado: 2026-12-26 · 34 propiedades
 Cuándo usar este archivo: Casas o departamentos con pileta.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
