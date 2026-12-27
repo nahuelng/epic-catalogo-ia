@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-26",
- "publicadas": 311,
+ "fecha": "2026-12-27",
+ "publicadas": 310,
  "porTipo": {
   "campo": 1,
-  "casa": 68,
+  "casa": 67,
   "departamento": 184,
   "depósito": 4,
   "fondo de comercio": 1,
@@ -15,8 +15,8 @@
  "fallas": [],
  "nuevas": [],
  "bajas": [],
- "subas": [
-  "EAP8574898: 124000 → 139000"
- ],
- "retiradas": []
+ "subas": [],
+ "retiradas": [
+  "EHO15024266: Casa en venta en La Herradura | 690000"
+ ]
 }
