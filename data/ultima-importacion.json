@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-27",
- "publicadas": 310,
+ "fecha": "2026-12-28",
+ "publicadas": 311,
  "porTipo": {
   "campo": 1,
   "casa": 67,
-  "departamento": 184,
+  "departamento": 185,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
@@ -13,10 +13,13 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [],
- "bajas": [],
+ "nuevas": [
+  "EAP15035840"
+ ],
+ "bajas": [
+  "ELA8445013: 120000 → 112000",
+  "ELO8642066: 307000 → 298000"
+ ],
  "subas": [],
- "retiradas": [
-  "EHO15024266: Casa en venta en La Herradura | 690000"
- ]
+ "retiradas": []
 }

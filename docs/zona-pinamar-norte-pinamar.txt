@@ -1,5 +1,5 @@
 Propiedades en venta en Pinamar Norte (Pinamar)
-Actualizado: 2026-12-27 · 49 propiedades
+Actualizado: 2026-12-28 · 50 propiedades
 Cuándo usar este archivo: Para preguntas sobre Pinamar Norte (Pinamar), de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -38,6 +38,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO7682136] Casa en venta en Pinamar Norte | USD 255.000 | Pinamar Norte (Pinamar), Av. Libertador entre Olimpo y Priamo al 4000 | terreno 842 m², construido 203 m² | 3 dormitorios, 3 baños | cochera, antigüedad 24 años | https://www.epicrealestate.com.ar/p/7682136-Casa-en-Venta-en-Pinamar-Norte-Av.-Libertador-entre-Olimpo-y-Priamo-al-4000
 - [AP8110411] Departamento en venta en Pinamar Norte | USD 256.224 | Pinamar Norte (Pinamar), Loom Forest Village - Bloque C - Piso 1 UF 102 | construido 70 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8110411-Departamento-en-Venta-en-Pinamar-Norte-Loom-Forest-Village---Bloque-C---Piso-1-UF-102
 - [EAP8501662] Departamento en venta en Pinamar Norte | USD 257.000 | Pinamar Norte (Pinamar), Florentino Ameghino – UF 614 | terreno 11694 m², construido 100 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8501662-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-%E2%80%93-UF-614
+- [EAP15035840] Departamento en venta en Pinamar Norte | USD 270.000 | Pinamar Norte (Pinamar), Boulevard Florentino Ameghino al 4600 | construido 78 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/15035840-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Florentino-Ameghino--al-4600
 - [EAP7535922] Departamento en venta en Pinamar Norte | USD 295.000 | Pinamar Norte (Pinamar), Btwins Norte - Piso 1 - Departamento 03 | construido 118 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/7535922-Departamento-en-Venta-en-Pinamar-Norte-Btwins-Norte---Piso-1---Departamento--03
 - [EAP6420289] Departamento en venta en Pinamar Norte | USD 299.000 | Pinamar Norte (Pinamar), Florentino Ameghino al 4600 Piso 5 Dpto 654 | construido 116 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 5 años | https://www.epicrealestate.com.ar/p/6420289-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-al-4600-Piso-5-Dpto-654
 - [EAP8651877] Departamento en venta en Pinamar Norte | USD 299.929 | Pinamar Norte (Pinamar), The Kalem IV - 1C al 1200 | terreno 2000 m², construido 120 m² | 2 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/8651877-Departamento-en-Venta-en-Pinamar-Norte-The-Kalem-IV---1C-al-1200

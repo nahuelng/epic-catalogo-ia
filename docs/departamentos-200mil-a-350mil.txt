@@ -1,5 +1,5 @@
 Departamentos en venta de USD 200.000 a USD 350.000
-Actualizado: 2026-12-27 · 56 propiedades
+Actualizado: 2026-12-28 · 57 propiedades
 Cuándo usar este archivo: Para preguntas de departamentos con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -39,6 +39,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP9584252] Departamento en venta en Villarobles | USD 255.000 | Villarobles, Departemento de 3 ambientes Arenas Villarobles - Comunidad Spring | terreno 10622 m², construido 87 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/9584252-Departamento-en-Venta-en-Villarobles-Departemento-de-3-ambientes-Arenas-Villarobles---Comunidad-Spring
 - [AP8110411] Departamento en venta en Pinamar Norte | USD 256.224 | Pinamar Norte (Pinamar), Loom Forest Village - Bloque C - Piso 1 UF 102 | construido 70 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8110411-Departamento-en-Venta-en-Pinamar-Norte-Loom-Forest-Village---Bloque-C---Piso-1-UF-102
 - [EAP8501662] Departamento en venta en Pinamar Norte | USD 257.000 | Pinamar Norte (Pinamar), Florentino Ameghino – UF 614 | terreno 11694 m², construido 100 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8501662-Departamento-en-Venta-en-Pinamar-Norte-Florentino-Ameghino-%E2%80%93-UF-614
+- [EAP15035840] Departamento en venta en Pinamar Norte | USD 270.000 | Pinamar Norte (Pinamar), Boulevard Florentino Ameghino al 4600 | construido 78 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 4 años | https://www.epicrealestate.com.ar/p/15035840-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Florentino-Ameghino--al-4600
 - [EAP7877678] Departamento en venta en Villarobles | USD 270.380 | Villarobles, Arenas Villarobles - Comunidad Summer UF 206 | terreno 10662 m², construido 83 m² | 2 dormitorios, 2 baños | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7877678-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-206
 - [EAP14308235] Departamento en venta en Villarobles | USD 274.548 | Villarobles, Arenas Villarobles - Comunidad Summer UF 404 | terreno 10622 m², construido 88,9 m² | 2 dormitorios, 1 baño | pileta, en construcción | https://www.epicrealestate.com.ar/p/14308235-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-404
 - [EAP6680491] Departamento en venta en Norte Playa | USD 275.000 | Norte Playa (Pinamar), Florentino Ameghino 4600 - UF 715 | terreno 11694 m², construido 80 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6680491-Departamento-en-Venta-en-Norte-Playa-Florentino-Ameghino-4600---UF-715

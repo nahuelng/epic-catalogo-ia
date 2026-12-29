@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27",
+ "generado": "2026-12-28",
  "origen": "importador",
  "propiedades": [
   {
@@ -4196,24 +4196,24 @@
    "cochera": true,
    "servicios": [
     "Agua corriente",
-    "Encargado",
+    "Internet",
     "Electricidad",
     "Wifi",
-    "Internet"
+    "Encargado"
    ],
    "destacados": [
-    "Zonas verdes",
-    "Zona apta para turismo",
-    "Ventanas de aluminio",
-    "Semi piso",
-    "Parrilla individual en departamento",
-    "En construcción",
-    "Heladera",
-    "Lavandería",
-    "Doble acristalamiento",
-    "Amenities",
+    "Parrilla",
+    "Seguridad",
     "Apto mascotas",
-    "Carpintería de aluminio"
+    "Carpintería de aluminio",
+    "Doble acristalamiento",
+    "Ubicación tranquila",
+    "En construcción",
+    "Ventanas de aluminio",
+    "Ventanas doble acristalamiento",
+    "Zona apta para turismo",
+    "Semi piso",
+    "Cerramientos de PVC"
    ]
   },
   {
@@ -10371,6 +10371,56 @@
    ]
   },
   {
+   "id": "EAP15035840",
+   "epicId": "15035840",
+   "url": "https://www.epicrealestate.com.ar/p/15035840-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Florentino-Ameghino--al-4600",
+   "tipo": "departamento",
+   "titulo": "Departamento en venta en Pinamar Norte",
+   "zona": "Pinamar Norte",
+   "localidad": "Pinamar",
+   "direccion": "Boulevard Florentino Ameghino al 4600",
+   "precio": 270000,
+   "terreno": null,
+   "cubierta": 68,
+   "semicubierta": 20,
+   "descubierta": null,
+   "total": 78,
+   "ambientes": 3,
+   "dormitorios": 2,
+   "banos": 2,
+   "cocheras": 1,
+   "antiguedad": "4 años",
+   "orientacion": null,
+   "zonificacion": null,
+   "estrenar": false,
+   "enConstruccion": false,
+   "pileta": true,
+   "cochera": true,
+   "servicios": [
+    "Agua corriente",
+    "Internet",
+    "Electricidad",
+    "Agua potable",
+    "Losa radiante general",
+    "Alumbrado público"
+   ],
+   "destacados": [
+    "Aire acondicionado individual",
+    "Amoblado",
+    "Apto mascotas",
+    "Doble acristalamiento",
+    "Suelo radiante",
+    "Estilo moderno",
+    "Ubicación tranquila",
+    "Guarda de seguridad",
+    "Armarios empotrados",
+    "Luminoso",
+    "Zona apta para turismo",
+    "Seguridad 24hs"
+   ],
+   "alta": "2026-12-28"
+  },
+  {
    "id": "EAP7877678",
    "epicId": "7877678",
    "url": "https://www.epicrealestate.com.ar/p/7877678-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-206",
@@ -11676,23 +11726,23 @@
    "cochera": false,
    "servicios": [
     "Agua corriente",
+    "Electricidad",
     "Cable",
-    "Agua potable",
-    "Electricidad"
+    "Agua potable"
    ],
    "destacados": [
-    "Accesibilidad c/ movilidad reducida",
-    "Apto mascotas",
     "Aire acondicionado individual",
-    "Amenities",
-    "Armarios empotrados",
     "Calefacción",
-    "Cancha de tenis",
     "Centro de deportes",
-    "Categoría",
-    "Cerramientos de PVC",
+    "Gimnasio",
+    "Apto mascotas",
+    "Pileta",
     "Doble acristalamiento",
-    "En construcción"
+    "Estilo moderno",
+    "Armarios empotrados",
+    "En construcción",
+    "Laundry",
+    "Pileta climatizada"
    ]
   },
   {
@@ -12478,7 +12528,7 @@
    "zona": "Centro",
    "localidad": "Pinamar",
    "direccion": "Av. Arquitecto Jorge Bunge al 1500",
-   "precio": 307000,
+   "precio": 298000,
    "terreno": null,
    "cubierta": 85,
    "semicubierta": null,
@@ -12507,8 +12557,8 @@
     "Cocina",
     "Oficina"
    ],
-   "precioAnterior": 309000,
-   "bajoEl": "2026-12-21"
+   "precioAnterior": 307000,
+   "bajoEl": "2026-12-28"
   },
   {
    "id": "ELA8489765",
@@ -14021,6 +14071,59 @@
    ]
   },
   {
+   "id": "ELA8445013",
+   "epicId": "8445013",
+   "url": "https://www.epicrealestate.com.ar/p/8445013-Terreno-en-Venta-en-Pinamar-Barrio-Bosques-Lote-3",
+   "tipo": "lote",
+   "titulo": "Terreno en venta en Pinamar",
+   "zona": "Pinamar",
+   "localidad": "Costa Atlántica",
+   "direccion": "Barrio Bosques Lote 3",
+   "precio": 112000,
+   "terreno": 1187,
+   "cubierta": null,
+   "semicubierta": null,
+   "descubierta": null,
+   "total": null,
+   "ambientes": null,
+   "dormitorios": null,
+   "banos": null,
+   "cocheras": null,
+   "antiguedad": "A estrenar",
+   "orientacion": "Norte",
+   "zonificacion": "Residencial unifamiliar",
+   "estrenar": true,
+   "enConstruccion": true,
+   "pileta": true,
+   "cochera": false,
+   "servicios": [
+    "Agua corriente",
+    "Cloaca",
+    "Gas natural",
+    "Internet",
+    "Electricidad",
+    "Agua potable",
+    "Wifi",
+    "Alumbrado público"
+   ],
+   "destacados": [
+    "Gimnasio",
+    "Solarium",
+    "Seguridad",
+    "Apto mascotas",
+    "Pileta",
+    "Seguridad privada",
+    "En construcción",
+    "Área recreativa",
+    "Arboleda autóctona",
+    "Zonas verdes",
+    "Cancha de fútbol",
+    "Cancha de tenis"
+   ],
+   "precioAnterior": 120000,
+   "bajoEl": "2026-12-28"
+  },
+  {
    "id": "ELA13112859",
    "epicId": "13112859",
    "url": "https://www.epicrealestate.com.ar/p/13112859-Terreno-en-Venta-en-Costa-Esmeralda-Residencial-2-lote-200",
@@ -14069,57 +14172,6 @@
     "Zonas verdes",
     "Cancha de golf",
     "Cancha de fútbol"
-   ]
-  },
-  {
-   "id": "ELA8445013",
-   "epicId": "8445013",
-   "url": "https://www.epicrealestate.com.ar/p/8445013-Terreno-en-Venta-en-Pinamar-Barrio-Bosques-Lote-3",
-   "tipo": "lote",
-   "titulo": "Terreno en venta en Pinamar",
-   "zona": "Pinamar",
-   "localidad": "Costa Atlántica",
-   "direccion": "Barrio Bosques Lote 3",
-   "precio": 120000,
-   "terreno": 1187,
-   "cubierta": null,
-   "semicubierta": null,
-   "descubierta": null,
-   "total": null,
-   "ambientes": null,
-   "dormitorios": null,
-   "banos": null,
-   "cocheras": null,
-   "antiguedad": "A estrenar",
-   "orientacion": "Norte",
-   "zonificacion": "Residencial unifamiliar",
-   "estrenar": true,
-   "enConstruccion": true,
-   "pileta": true,
-   "cochera": false,
-   "servicios": [
-    "Agua corriente",
-    "Cloaca",
-    "Gas natural",
-    "Internet",
-    "Electricidad",
-    "Agua potable",
-    "Wifi",
-    "Alumbrado público"
-   ],
-   "destacados": [
-    "Gimnasio",
-    "Solarium",
-    "Seguridad",
-    "Apto mascotas",
-    "Pileta",
-    "Seguridad privada",
-    "En construcción",
-    "Área recreativa",
-    "Arboleda autóctona",
-    "Zonas verdes",
-    "Cancha de fútbol",
-    "Cancha de tenis"
    ]
   },
   {
