@@ -1,5 +1,5 @@
 Departamentos en venta más de USD 350.000
-Actualizado: 2026-12-28 · 17 propiedades
+Actualizado: 2026-12-29 · 18 propiedades
 Cuándo usar este archivo: Para preguntas de departamentos con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -7,6 +7,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP14339485] Departamento en venta en Pinamar | USD 351.698 | Pinamar, Boulevard A. Humboldt, esq. Félix de Azara al 100 | terreno 6130 m², construido 106,6 m² | 2 dormitorios, 2 baños | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/14339485-Departamento-en-Venta-en-Pinamar-Boulevard-A.-Humboldt,-esq.-F%C3%A9lix-de-Azara-al-100
 - [EAP6692955] Departamento en venta en Valeria del Mar | USD 353.000 | Valeria del Mar, Rivadavia AL 100, entre Azopardo y Costanera | construido 164 m² | 3 dormitorios, 3 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/6692955-Departamento-en-Venta-en-Valeria-Del-Mar-Rivadavia-AL-100,-entre-Azopardo-y-Costanera
 - [EAP14308304] Departamento en venta en Villarobles | USD 358.038 | Villarobles, Arenas Villarobles - Comunidad Spring UF 602 | terreno 10622 m², construido 111,8 m² | 3 dormitorios, 2 baños | pileta, en construcción | https://www.epicrealestate.com.ar/p/14308304-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Spring-UF-602
+- [EAP15058861] Departamento en venta en Pinamar | USD 370.000 | Pinamar, Av. Jorge Bunge al 1800 | construido 108 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15058861-Departamento-en-Venta-en-Pinamar-Av.-Jorge-Bunge--al-1800
 - [EAP7934466] Departamento en venta en Pinamar | USD 370.000 | Pinamar, Av. Arquitecto Jorge Bunge al 1800 | terreno 2000 m², construido 90 m² | 2 dormitorios, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/7934466-Departamento-en-Venta-en-Pinamar-Av.-Arquitecto-Jorge-Bunge--al-1800
 - [EAP8651397] Departamento en venta en Centro | USD 370.000 | Centro (Pinamar), The Kalem III Plaza - 3D al 1800 | terreno 2000 m², construido 92 m² | 2 dormitorios, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8651397-Departamento-en-Venta-en-Centro-The-Kalem-III-Plaza---3D-al-1800
 - [EAP7883383] Departamento en venta en Villarobles | USD 387.530 | Villarobles, Arenas Villarobles - Comunidad Summer UF 502 | terreno 10662 m², construido 117 m² | 3 dormitorios, 2 baños | pileta, en construcción | https://www.epicrealestate.com.ar/p/7883383-Departamento-en-Venta-en-Villarobles-Arenas-Villarobles---Comunidad-Summer-UF-502

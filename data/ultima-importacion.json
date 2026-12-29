@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-28",
- "publicadas": 311,
+ "fecha": "2026-12-29",
+ "publicadas": 314,
  "porTipo": {
   "campo": 1,
-  "casa": 67,
-  "departamento": 185,
+  "casa": 68,
+  "departamento": 187,
   "depósito": 4,
   "fondo de comercio": 1,
   "hotel": 1,
@@ -14,12 +14,14 @@
  "conProblemas": 0,
  "fallas": [],
  "nuevas": [
-  "EAP15035840"
+  "EHO15059314",
+  "EAP7901718",
+  "EAP15058861",
+  "EAP15053740"
  ],
- "bajas": [
-  "ELA8445013: 120000 → 112000",
-  "ELO8642066: 307000 → 298000"
- ],
+ "bajas": [],
  "subas": [],
- "retiradas": []
+ "retiradas": [
+  "EAP9561554: Departamento en venta en Pinamar Norte | 207000"
+ ]
 }

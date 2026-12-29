@@ -1,5 +1,5 @@
 Catálogo completo de propiedades en venta de Epic Real Estate
-Actualizado: 2026-12-28 · 311 propiedades
+Actualizado: 2026-12-29 · 314 propiedades
 Cuándo usar este archivo: Para el detalle de una propiedad puntual o cuando ningún atajo alcanza.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -227,6 +227,9 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Electricidad
   Características: Luminoso, Pileta, Seguridad, Amenities, Apto mascotas, Jardín, Cocina, Living comedor, Lavadero
   Orientación: Noreste
+- [EHO15059314] Casa en venta en Valeria del Mar | USD 63.000 | Valeria del Mar (Pinamar), Venta Casa Valeria del Mar Gas natural | terreno 426 m², construido 69 m² | 1 dormitorio, 1 baño | cochera, antigüedad 38 años | https://www.epicrealestate.com.ar/p/15059314-Casa-en-Venta-en-Valeria-Del-Mar-Venta-Casa-Valeria-del-Mar-Gas-natural
+  Servicios: Electricidad, Gas natural
+  Características: Amoblado, Cocina, Patio, Living comedor
 - [EHO13218199] Casa en venta en Valeria del Mar | USD 74.000 | Valeria del Mar, Garay al 700 | terreno 600 m², construido 67 m² | 2 dormitorios, 1 baño | antigüedad 2 años | https://www.epicrealestate.com.ar/p/13218199-Casa-en-Venta-en-Valeria-Del-Mar-Garay-al-700
   Servicios: Electricidad, Wifi
   Características: Arboleda autóctona, Apto mascotas, Amoblado, Alarma, No posee calefacción, Con proyecto de construccion, Parrilla, Rejas de seguridad, Cocina, Comedor diario, Living comedor, Jardín
@@ -282,6 +285,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Electricidad
   Características: Parrilla, Amoblado, Balcón, Cocina, Living comedor
   Orientación: Sur
+- [EAP7901718] Departamento en venta en Centro | USD 85.000 | Centro (Pinamar), Av. Shaw al 800 - Rincon del Sol | terreno 2000 m², construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/7901718-Departamento-en-Venta-en-Centro-Av.-Shaw-al-800---Rincon-del-Sol
+  Servicios: Agua corriente, Cloaca, Internet, Electricidad, Wifi, Instalación eléctrica subterránea., Encargado, TV cable en el edificio
+  Características: Aire acondicionado individual, Amoblado, SUM, Carpintería de aluminio, Pileta comunitaria, Doble acristalamiento, Termo eléctrico, Zona de parrillas, Zona apta para turismo, Calefacción por aire, Seguridad portería, Cochera fija
+  Orientación: Este
 - [EAP7936798] Departamento en venta en Centro | USD 85.000 | Centro (Pinamar), Av. Bunge y Marco Polo al 600 | terreno 1200 m², construido 60 m² | 2 dormitorios, 1 baño | antigüedad 20 años | https://www.epicrealestate.com.ar/p/7936798-Departamento-en-Venta-en-Centro-Av.-Bunge-y-Marco-Polo-al-600
   Servicios: Agua corriente, Alumbrado público, Cloaca, Cable, Electricidad, Wifi, Energia trifasica, Gas natural, Internet, Pavimento, Teléfono, TV cable en el edificio
   Características: Accesibilidad c/ movilidad reducida, Amoblado, Calefacción por gas, Lavandería, Luminoso, Balcón
@@ -514,14 +521,14 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Alumbrado público, Cloaca, Wifi, Pavimento, Gas natural, Electricidad
   Características: Apto mascotas, Luminoso, Termotanque individual, Zona apta para turismo, Ubicación tranquila, Calefacción, Cocina
   Orientación: Sur
-- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
-  Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
-  Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
-  Orientación: Sudeste
 - [EAP8487513] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487513-Departamento-en-Venta-en-Pinamar-Dunas--al-700
   Servicios: Cable, Cloaca, Wifi, Pavimento, Internet, Agua corriente, Alumbrado público
   Características: Amoblado, Calefacción, Calefacción por aire, Parrilla, Pileta, Pileta comunitaria, Pileta climatizada, Quincho, Sauna, SUM, Termotanque individual, Termo eléctrico
   Orientación: Noreste
+- [EAP8487593] Departamento en venta en Pinamar | USD 62.000 | Pinamar, Dunas al 700 | terreno 2500 m², construido 30 m² | 1 dormitorio, 1 baño | pileta, antigüedad 1 año | https://www.epicrealestate.com.ar/p/8487593-Departamento-en-Venta-en-Pinamar-Dunas--al-700
+  Servicios: Agua corriente, Cloaca, Internet, Pavimento, Cable, Wifi, Alumbrado público
+  Características: Amoblado, Calefacción, Parrilla, Quincho, Sauna, SUM, Pileta, Pileta comunitaria, Termo eléctrico, Ventanas de aluminio, Calefacción por aire, Pileta climatizada
+  Orientación: Sudeste
 - [EAP13349941] Departamento en venta en Pinamar | USD 88.000 | Pinamar, De la Corvina al 1600 | construido 82,3 m² | 2 dormitorios, 2 baños | cochera, a estrenar | https://www.epicrealestate.com.ar/p/13349941-Departamento-en-Venta-en-Pinamar-De-la-Corvina--al-1600
   Servicios: Cable, Gas natural, Wifi, Cloaca, Pavimento, Alumbrado público, Electricidad
   Características: Apto mascotas, Calefacción por gas, Amoblado, Calefacción, Cochera fija, Estilo moderno, Armarios empotrados, Luminoso, Parrilla individual en departamento, Parrilla, Cocina, Living comedor
@@ -573,6 +580,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Cable, Agua potable, Wifi, Losa radiante general, Alumbrado público, TV cable en el edificio
   Características: Aire acondicionado individual, Amoblado, Calefacción, Gimnasio, Hidromasaje, Parrilla, Pileta, Riego automático, Pileta comunitaria, Detector de incendios, Caldera, Estilo moderno
   Orientación: Oeste
+- [EAP15053740] Departamento en venta en Pinamar | USD 140.000 | Pinamar, Del Odiseo al 600 | construido 111 m² | 3 dormitorios, 2 baños | cochera, antigüedad 36 años | https://www.epicrealestate.com.ar/p/15053740-Departamento-en-Venta-en-Pinamar-Del-Odiseo--al-600
+  Servicios: Agua corriente, Alumbrado público, Cloaca, Agua potable, Cable, Electricidad, Wifi, Gas natural, TV cable en el edificio
+  Características: Amoblado, Calefacción por gas, Balcón, Cocina, Living comedor
+  Orientación: Este
 - [EHO12432564] Departamento en venta en Pinamar | USD 145.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 60,4 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12432564-Departamento-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Wifi, Alumbrado público
   Características: Aire acondicionado individual, Gimnasio, Parrilla, Quincho, Sala de juegos, Sauna, Solarium, SUM, Seguridad, Apto mascotas, Pileta, Riego automático
@@ -617,6 +628,10 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
   Características: Calefacción, Gimnasio, Hidromasaje, Sala de juegos, Sauna, Solarium, SUM, Pileta, Riego automático, Pileta comunitaria, Doble acristalamiento, Estilo moderno
   Orientación: Norte
+- [EAP15058861] Departamento en venta en Pinamar | USD 370.000 | Pinamar, Av. Jorge Bunge al 1800 | construido 108 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15058861-Departamento-en-Venta-en-Pinamar-Av.-Jorge-Bunge--al-1800
+  Servicios: Agua corriente, Electricidad, Agua potable, Alumbrado público
+  Características: Aire acondicionado individual, Amoblado, Calefacción, Gimnasio, Hidromasaje, Parrilla, Quincho, Sala de juegos, Solarium, SUM, Apto mascotas, Pileta
+  Orientación: Sur
 - [EAP7934466] Departamento en venta en Pinamar | USD 370.000 | Pinamar, Av. Arquitecto Jorge Bunge al 1800 | terreno 2000 m², construido 90 m² | 2 dormitorios, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/7934466-Departamento-en-Venta-en-Pinamar-Av.-Arquitecto-Jorge-Bunge--al-1800
   Servicios: Agua corriente, Cloaca, Electricidad, Pavimento, Agua potable, Alumbrado público
   Características: Calefacción, Gimnasio, Parrilla, Sala de juegos, Solarium, SUM, Apto mascotas, Pileta, Doble acristalamiento, Suelo radiante, Estilo moderno, Preinstalación de aire acondicionado
@@ -681,10 +696,6 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Internet, Electricidad, Wifi, Losa radiante general
   Características: Parrilla, Quincho, Solarium, Apto mascotas, Pileta, Riego automático, Preinstalación de aire acondicionado, En construcción, Luminoso, Pileta climatizada, Parrilla individual en departamento, Pileta descubierta
   Orientación: Noroeste
-- [EAP9561554] Departamento en venta en Pinamar Norte | USD 207.000 | Pinamar Norte (Pinamar), Boulevard Ameghino al 700 Zeus II | terreno 1703 m², construido 83 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 1 año | https://www.epicrealestate.com.ar/p/9561554-Departamento-en-Venta-en-Pinamar-Norte-Boulevard-Ameghino-al-700-Zeus-II
-  Servicios: Agua corriente, Internet, Electricidad, Agua potable, Wifi, Alumbrado público
-  Características: Aire acondicionado individual, Amoblado, Calefacción, Parrilla, Solarium, SUM, Pileta, Pileta comunitaria, Doble acristalamiento, Estilo moderno, Ubicación tranquila, Ventanas de aluminio
-  Orientación: Norte
 - [EAP5867355] Departamento en venta en Pinamar Norte | USD 210.000 | Pinamar Norte (Pinamar), Zeus II - 1° B | construido 68 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/5867355-Departamento-en-Venta-en-Pinamar-Norte-Zeus-II---1%C2%B0-B
   Servicios: Agua corriente, Electricidad, Wifi, Losa radiante general
   Características: Aire acondicionado individual, Amoblado, Gimnasio, Hidromasaje, Parrilla, Solarium, SUM, Pileta, Riego automático, Luminoso, Seguridad digital, Pileta descubierta
@@ -840,13 +851,13 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
   Servicios: Agua corriente, Cloaca, Agua potable, Electricidad, Alumbrado público, Encargado
   Características: Parrilla, Amenities, Sauna, SUM, Luminoso, Parrilla techada, Ubicación tranquila, Pileta, Estilo moderno, Zona apta para turismo, Vista al mar, Zonas verdes
   Orientación: Norte
-- [EAP8060594] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF E | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8060594-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-E
-  Servicios: Agua corriente, Alumbrado público, Cloaca, Electricidad
-  Características: Amenities, SUM, Calefacción f/c, Calefacción por aire, Cochera fija, Laundry, Microcine, Pileta descubierta, Balcón, Cocina, Comedor diario
-  Orientación: Norte
 - [EAP8062778] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF F | construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8062778-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-F
   Servicios: Agua corriente, Cloaca, Electricidad, Alumbrado público
   Características: SUM, Laundry, Cochera fija, Microcine, Calefacción por aire, Calefacción f/c, Pileta descubierta, Amenities, Balcón, Cocina, Comedor diario
+  Orientación: Norte
+- [EAP8060594] Departamento en venta en Sur Playa | USD 136.000 | Sur Playa (Pinamar), Argentina Beach IV - 1° UF E | construido 52 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8060594-Departamento-en-Venta-en-Sur-Playa-Argentina-Beach-IV----1%C2%B0-UF-E
+  Servicios: Agua corriente, Alumbrado público, Cloaca, Electricidad
+  Características: Amenities, SUM, Calefacción f/c, Calefacción por aire, Cochera fija, Laundry, Microcine, Pileta descubierta, Balcón, Cocina, Comedor diario
   Orientación: Norte
 - [EAP7782500] Departamento en venta en Sur Playa | USD 156.000 | Sur Playa (Pinamar), Le Mar - PB UF 33 | terreno 2148 m², construido 72,6 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/7782500-Departamento-en-Venta-en-Sur-Playa-Le-Mar---PB-UF-33
   Servicios: Agua corriente, Cloaca, Gas natural, Internet, Electricidad, Agua potable, Wifi, Alumbrado público

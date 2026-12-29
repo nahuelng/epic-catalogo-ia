@@ -1,11 +1,12 @@
 Propiedades en venta en Centro (Pinamar)
-Actualizado: 2026-12-28 · 30 propiedades
+Actualizado: 2026-12-29 · 31 propiedades
 Cuándo usar este archivo: Para preguntas sobre Centro (Pinamar), de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 
 - [EFC9872899] Fondo de Comercio en venta en Centro | USD 31.000 | Centro (Pinamar), Avenida constitución al 400 | construido 81 m² | 1 baño | a estrenar | https://www.epicrealestate.com.ar/p/9872899-Fondo-de-Comercio-en-Venta-en-Centro-Avenida-constituci%C3%B3n-al-400
 - [EAP8503534] Departamento en venta en Centro | USD 70.000 | Centro (Pinamar), Patagonia II - 4° UF 54 | construido 48 m² | 1 dormitorio, 1 baño | antigüedad 17 años | https://www.epicrealestate.com.ar/p/8503534-Departamento-en-Venta-en-Centro-Patagonia-II---4%C2%B0-UF-54
+- [EAP7901718] Departamento en venta en Centro | USD 85.000 | Centro (Pinamar), Av. Shaw al 800 - Rincon del Sol | terreno 2000 m², construido 51 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 10 años | https://www.epicrealestate.com.ar/p/7901718-Departamento-en-Venta-en-Centro-Av.-Shaw-al-800---Rincon-del-Sol
 - [EAP7936798] Departamento en venta en Centro | USD 85.000 | Centro (Pinamar), Av. Bunge y Marco Polo al 600 | terreno 1200 m², construido 60 m² | 2 dormitorios, 1 baño | antigüedad 20 años | https://www.epicrealestate.com.ar/p/7936798-Departamento-en-Venta-en-Centro-Av.-Bunge-y-Marco-Polo-al-600
 - [EAP7880666] Departamento en venta en Centro | USD 99.000 | Centro (Pinamar), De la Corvina al 1300 | terreno 1000 m², construido 60 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/7880666-Departamento-en-Venta-en-Centro-De-la-Corvina-al-1300
 - [EAP14947733] Departamento en venta en Centro | USD 100.000 | Centro (Pinamar), Nuevo Bunge - UF 41 | terreno 1288 m², construido 48,8 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947733-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-41
