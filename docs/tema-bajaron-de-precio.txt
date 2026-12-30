@@ -1,5 +1,5 @@
 Propiedades que bajaron de precio en los últimos 45 días
-Actualizado: 2026-12-29 · 27 propiedades
+Actualizado: 2026-12-30 · 28 propiedades
 Cuándo usar este archivo: Oportunidades: bajaron de precio hace poco.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -30,4 +30,5 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EHO6359249] Casa en venta en Senderos IV | USD 290.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441
 - [EHO10468191] Casa en venta en Ecuestre | USD 295.000 | Ecuestre (Costa Esmeralda), Costa Esmeralda - Barrio Ecuestre Lote 252 | terreno 1000 m², construido 225 m² | 3 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años, bajó de precio | https://www.epicrealestate.com.ar/p/10468191-Casa-en-Venta-en-Ecuestre-Costa-Esmeralda---Barrio-Ecuestre-Lote-252
 - [ELO8642066] Local en venta en Centro | USD 298.000 | Centro (Pinamar), Av. Arquitecto Jorge Bunge al 1500 | construido 85 m² | 1 baño, 3 ambientes | antigüedad 2 años, bajó de precio | https://www.epicrealestate.com.ar/p/8642066-Local-en-Venta-en-Centro-Av.-Arquitecto-Jorge-Bunge-al-1500
+- [EHO8093129] Casa en venta en Costa Esmeralda | USD 330.000 | Costa Esmeralda, Barrio Deportiva al 100 | terreno 1014 m², construido 335 m² | 4 dormitorios, 4 baños | cochera, antigüedad 8 años, bajó de precio | https://www.epicrealestate.com.ar/p/8093129-Casa-en-Venta-en-Costa-Esmeralda-Barrio-Deportiva-al-100
 - [EHO5841541] Casa en venta en Marítimo I | USD 699.000 | Marítimo I (Costa Esmeralda), 45 | terreno 1000 m², construido 448 m² | 5 dormitorios, 6 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/5841541-Casa-en-Venta-en-Mar%C3%ADtimo-I-Mar%C3%ADtimo-I-45

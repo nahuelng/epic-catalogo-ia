@@ -1,5 +1,5 @@
 Propiedades en venta en Centro (Pinamar)
-Actualizado: 2026-12-29 · 31 propiedades
+Actualizado: 2026-12-30 · 32 propiedades
 Cuándo usar este archivo: Para preguntas sobre Centro (Pinamar), de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -17,6 +17,7 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP8070381] Departamento en venta en Centro | USD 120.000 | Centro (Pinamar), Estilo IV - 2° UF 13 | construido 48,9 m² | 1 dormitorio, 1 baño | pileta, cochera, antigüedad 9 años | https://www.epicrealestate.com.ar/p/8070381-Departamento-en-Venta-en-Centro-Estilo-IV---2%C2%B0-UF-13
 - [EAP5991383] Departamento en venta en Centro | USD 120.000 | Centro (Pinamar), Constitución al 1900 | terreno 62 m², construido 61,4 m² | 1 dormitorio, 1 baño | pileta, antigüedad 7 años | https://www.epicrealestate.com.ar/p/5991383-Departamento-en-Venta-en-Centro-Constituci%C3%B3n-al-1900
 - [EAP14947661] Departamento en venta en Centro | USD 125.000 | Centro (Pinamar), Nuevo Bunge - UF 46 | terreno 1288 m², construido 51,6 m² | 1 dormitorio | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/14947661-Departamento-en-Venta-en-Centro-Nuevo-Bunge---UF-46
+- [EAP15000265] Departamento en venta en Centro | USD 135.000 | Centro (Pinamar), Acqua - UF 403 | terreno 1905 m², construido 41 m² | 1 dormitorio, 1 baño | pileta, a estrenar | https://www.epicrealestate.com.ar/p/15000265-Departamento-en-Venta-en-Centro-Acqua---UF-403
 - [EAP8674089] Departamento en venta en Centro | USD 135.000 | Centro (Pinamar), Las Cañitas - Piso 6 - UF 601 | terreno 665 m², construido 40 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/8674089-Departamento-en-Venta-en-Centro-Las-Ca%C3%B1itas---Piso-6---UF-601
 - [AP7205585] Departamento en venta en Centro | USD 135.932 | Centro (Pinamar), Acqua - UF 203 | terreno 1905 m², construido 41 m² | 1 dormitorio, 1 baño | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7205585-Departamento-en-Venta-en-Centro-Acqua---UF-203
 - [EAP7007323] Departamento en venta en Centro | USD 139.000 | Centro (Pinamar), Zeus I - 1° B | terreno 1000 m², construido 48 m² | 1 dormitorio, 1 baño | pileta, antigüedad 3 años | https://www.epicrealestate.com.ar/p/7007323-Departamento-en-Venta-en-Centro-Zeus-I---1%C2%B0-B
