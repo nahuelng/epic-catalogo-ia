@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "publicadas": 318,
  "porTipo": {
   "campo": 1,
@@ -13,15 +13,8 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [
-  "EAP15062968",
-  "EAP15062217",
-  "EAP15000265",
-  "ELO15060067"
- ],
- "bajas": [
-  "EHO8093129: 379000 → 330000"
- ],
+ "nuevas": [],
+ "bajas": [],
  "subas": [],
  "retiradas": []
 }
