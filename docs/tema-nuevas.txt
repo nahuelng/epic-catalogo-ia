@@ -1,5 +1,5 @@
 Propiedades publicadas en los últimos 15 días
-Actualizado: 2027-01-01 · 13 propiedades
+Actualizado: 2027-01-02 · 14 propiedades
 Cuándo usar este archivo: Novedades recientes.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -17,3 +17,4 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP15058861] Departamento en venta en Pinamar | USD 370.000 | Pinamar, Av. Jorge Bunge al 1800 | construido 108 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15058861-Departamento-en-Venta-en-Pinamar-Av.-Jorge-Bunge--al-1800
 - [EAP15062217] Departamento en venta en Pinamar | USD 380.000 | Pinamar, Av. Bunge al 1800 | construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15062217-Departamento-en-Venta-en-Pinamar-Av.-Bunge--al-1800
 - [EAP15062968] Departamento en venta en Pinamar | USD 520.000 | Pinamar, Av. Bunge al 1500 | construido 135 m² | 2 dormitorios, 2 baños | pileta, cochera, antigüedad 2 años | https://www.epicrealestate.com.ar/p/15062968-Departamento-en-Venta-en-Pinamar-Av.-Bunge--al-1500
+- [EHO15024266] Casa en venta en La Herradura | USD 690.000 | La Herradura (Pinamar), Boulevard La Herradura al 200 | terreno 1636 m², construido 289 m² | 4 dormitorios, 3 baños | pileta, cochera, antigüedad 12 años | https://www.epicrealestate.com.ar/p/15024266-Casa-en-Venta-en-La-Herradura-Boulevard-La-Herradura-al-200

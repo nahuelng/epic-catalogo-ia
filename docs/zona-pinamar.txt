@@ -1,5 +1,5 @@
 Propiedades en venta en Pinamar
-Actualizado: 2027-01-01 · 53 propiedades
+Actualizado: 2027-01-02 · 53 propiedades
 Cuándo usar este archivo: Para preguntas sobre Pinamar, de cualquier tipo.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -29,8 +29,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [EAP15053740] Departamento en venta en Pinamar | USD 140.000 | Pinamar, Del Odiseo al 600 | construido 111 m² | 3 dormitorios, 2 baños | cochera, antigüedad 36 años | https://www.epicrealestate.com.ar/p/15053740-Departamento-en-Venta-en-Pinamar-Del-Odiseo--al-600
 - [EHO12432564] Departamento en venta en Pinamar | USD 145.000 | Pinamar, Cul de Sac Félix de Azara s/n al 100 | terreno 9957 m², construido 60,4 m² | 1 dormitorio, 1 baño | pileta, cochera, en construcción | https://www.epicrealestate.com.ar/p/12432564-Departamento-en-Venta-en-Pinamar-Cul-de-Sac-F%C3%A9lix-de-Azara-s/n-al-100
 - [EAP8693276] Departamento en venta en Pinamar | USD 150.000 | Pinamar, Avenida Nayades al 100 | terreno 3701 m², construido 107 m² | 2 dormitorios, 2 baños | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/8693276-Departamento-en-Venta-en-Pinamar-Avenida-Nayades-al-100
-- [ELA8357813] Terreno en venta en Pinamar | USD 159.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4
-- [ELA8358142] Terreno en venta en Pinamar | USD 162.000 | Pinamar, Av.Libertador E/ Selene y Penelope Lote 5 | terreno 1162 m² | a estrenar | https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5
+- [ELA8357813] Terreno en venta en Pinamar | USD 150.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4
+- [ELA8358142] Terreno en venta en Pinamar | USD 153.000 | Pinamar, Av.Libertador E/ Selene y Penelope Lote 5 | terreno 1162 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5
 - [EAP15033310] Departamento en venta en Pinamar | USD 165.000 | Pinamar, Simbad el marino al 300 | construido 72 m² | 2 dormitorios, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15033310-Departamento-en-Venta-en-Pinamar-Simbad-el-marino-al-300
 - [EAP15035397] Departamento en venta en Pinamar | USD 169.000 | Pinamar, boulevard humboldt al 400 | construido 71 m² | 1 dormitorio, 1 baño | pileta, cochera, a estrenar | https://www.epicrealestate.com.ar/p/15035397-Departamento-en-Venta-en-Pinamar-boulevard-humboldt--al-400
 - [EAP8009255] Casa en venta en Pinamar | USD 175.000 | Pinamar, Berlin Woods - UF 14 al 400 | terreno 222 m², construido 86 m² | 2 dormitorios, 1 baño | cochera, antigüedad 3 años | https://www.epicrealestate.com.ar/p/8009255-Casa-en-Venta-en-Pinamar-Berlin-Woods---UF-14-al-400

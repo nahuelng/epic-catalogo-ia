@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "origen": "importador",
  "propiedades": [
   {
@@ -3125,6 +3125,56 @@
     "Caldera",
     "Estilo moderno"
    ]
+  },
+  {
+   "id": "EHO15024266",
+   "epicId": "15024266",
+   "url": "https://www.epicrealestate.com.ar/p/15024266-Casa-en-Venta-en-La-Herradura-Boulevard-La-Herradura-al-200",
+   "tipo": "casa",
+   "titulo": "Casa en venta en La Herradura",
+   "zona": "La Herradura",
+   "localidad": "Pinamar",
+   "direccion": "Boulevard La Herradura al 200",
+   "precio": 690000,
+   "terreno": 1636,
+   "cubierta": 250,
+   "semicubierta": 30,
+   "descubierta": 20,
+   "total": 289,
+   "ambientes": 5,
+   "dormitorios": 4,
+   "banos": 3,
+   "cocheras": 1,
+   "antiguedad": "12 años",
+   "orientacion": "Este",
+   "zonificacion": null,
+   "estrenar": false,
+   "enConstruccion": false,
+   "pileta": true,
+   "cochera": true,
+   "servicios": [
+    "Agua corriente",
+    "Gas natural",
+    "Electricidad",
+    "Pavimento",
+    "Teléfono",
+    "Wifi"
+   ],
+   "destacados": [
+    "Aire acondicionado individual",
+    "Hidromasaje",
+    "Solarium",
+    "Riego automático",
+    "Estilo moderno",
+    "Ubicación tranquila",
+    "Armarios empotrados",
+    "Ventanas doble acristalamiento",
+    "Vista al polo",
+    "Seguridad 24hs",
+    "Calefacción por gas",
+    "Pileta climatizada"
+   ],
+   "alta": "2027-01-02"
   },
   {
    "id": "EHO5841541",
@@ -6748,7 +6798,7 @@
    "zona": "Sur Playa",
    "localidad": "Pinamar",
    "direccion": "Argentina Beach IV - 1° UF E",
-   "precio": 136000,
+   "precio": 138000,
    "terreno": null,
    "cubierta": 43,
    "semicubierta": null,
@@ -6794,7 +6844,7 @@
    "zona": "Sur Playa",
    "localidad": "Pinamar",
    "direccion": "Argentina Beach IV - 1° UF F",
-   "precio": 136000,
+   "precio": 138000,
    "terreno": null,
    "cubierta": 42,
    "semicubierta": null,
@@ -11087,22 +11137,22 @@
     "Electricidad",
     "Cable",
     "Agua potable",
-    "Alumbrado público",
-    "Wifi"
+    "Wifi",
+    "Alumbrado público"
    ],
    "destacados": [
     "Aire acondicionado individual",
+    "Gimnasio",
     "Parrilla",
+    "Solarium",
     "SUM",
     "Pileta",
     "Pileta comunitaria",
+    "Doble acristalamiento",
     "Estilo moderno",
     "Ubicación tranquila",
     "Ventanas doble acristalamiento",
-    "Luminoso",
-    "Zona apta para turismo",
-    "Pileta descubierta",
-    "Amenities"
+    "Luminoso"
    ]
   },
   {
@@ -11964,23 +12014,23 @@
    "cochera": false,
    "servicios": [
     "Agua corriente",
+    "Electricidad",
     "Cable",
-    "Agua potable",
-    "Electricidad"
+    "Agua potable"
    ],
    "destacados": [
-    "Accesibilidad c/ movilidad reducida",
-    "Apto mascotas",
     "Aire acondicionado individual",
-    "Amenities",
-    "Armarios empotrados",
     "Calefacción",
-    "Cancha de tenis",
     "Centro de deportes",
-    "Categoría",
-    "Cerramientos de PVC",
+    "Gimnasio",
+    "Apto mascotas",
+    "Pileta",
     "Doble acristalamiento",
-    "En construcción"
+    "Estilo moderno",
+    "Armarios empotrados",
+    "En construcción",
+    "Laundry",
+    "Pileta climatizada"
    ]
   },
   {
@@ -14603,6 +14653,43 @@
    ]
   },
   {
+   "id": "ELA8357813",
+   "epicId": "8357813",
+   "url": "https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4",
+   "tipo": "lote",
+   "titulo": "Terreno en venta en Pinamar",
+   "zona": "Pinamar",
+   "localidad": "Costa Atlántica",
+   "direccion": "Av. Del Libertador y Selene Lote 4",
+   "precio": 150000,
+   "terreno": 1137,
+   "cubierta": null,
+   "semicubierta": null,
+   "descubierta": null,
+   "total": null,
+   "ambientes": null,
+   "dormitorios": null,
+   "banos": null,
+   "cocheras": null,
+   "antiguedad": "A estrenar",
+   "orientacion": "Este",
+   "zonificacion": "Unifamiliar",
+   "estrenar": true,
+   "enConstruccion": false,
+   "pileta": false,
+   "cochera": false,
+   "servicios": [
+    "Agua corriente",
+    "Alumbrado público",
+    "Electricidad",
+    "Gas natural",
+    "Cloaca"
+   ],
+   "destacados": [],
+   "precioAnterior": 159000,
+   "bajoEl": "2027-01-02"
+  },
+  {
    "id": "ELA7626291",
    "epicId": "7626291",
    "url": "https://www.epicrealestate.com.ar/p/7626291-Terreno-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n--al-100",
@@ -14635,41 +14722,6 @@
    "destacados": []
   },
   {
-   "id": "ELA8357813",
-   "epicId": "8357813",
-   "url": "https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4",
-   "tipo": "lote",
-   "titulo": "Terreno en venta en Pinamar",
-   "zona": "Pinamar",
-   "localidad": "Costa Atlántica",
-   "direccion": "Av. Del Libertador y Selene Lote 4",
-   "precio": 159000,
-   "terreno": 1137,
-   "cubierta": null,
-   "semicubierta": null,
-   "descubierta": null,
-   "total": null,
-   "ambientes": null,
-   "dormitorios": null,
-   "banos": null,
-   "cocheras": null,
-   "antiguedad": "A estrenar",
-   "orientacion": "Este",
-   "zonificacion": "Unifamiliar",
-   "estrenar": true,
-   "enConstruccion": false,
-   "pileta": false,
-   "cochera": false,
-   "servicios": [
-    "Agua corriente",
-    "Alumbrado público",
-    "Electricidad",
-    "Gas natural",
-    "Cloaca"
-   ],
-   "destacados": []
-  },
-  {
    "id": "ELA8358142",
    "epicId": "8358142",
    "url": "https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5",
@@ -14678,7 +14730,7 @@
    "zona": "Pinamar",
    "localidad": "Costa Atlántica",
    "direccion": "Av.Libertador E/ Selene y Penelope Lote 5",
-   "precio": 162000,
+   "precio": 153000,
    "terreno": 1162,
    "cubierta": null,
    "semicubierta": null,
@@ -14701,7 +14753,9 @@
     "Cloaca",
     "Gas natural"
    ],
-   "destacados": []
+   "destacados": [],
+   "precioAnterior": 162000,
+   "bajoEl": "2027-01-02"
   },
   {
    "id": "ELA7781801",

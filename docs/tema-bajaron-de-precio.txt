@@ -1,5 +1,5 @@
 Propiedades que bajaron de precio en los últimos 45 días
-Actualizado: 2027-01-01 · 28 propiedades
+Actualizado: 2027-01-02 · 30 propiedades
 Cuándo usar este archivo: Oportunidades: bajaron de precio hace poco.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -25,6 +25,8 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA8445013] Terreno en venta en Pinamar | USD 112.000 | Pinamar, Barrio Bosques Lote 3 | terreno 1187 m² | pileta, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/8445013-Terreno-en-Venta-en-Pinamar-Barrio-Bosques-Lote-3
 - [EAP8453004] Departamento en venta en Valeria del Mar | USD 119.000 | Valeria del Mar (Pinamar), INTI X - UF 1 PB | terreno 411 m², construido 70,1 m² | 2 dormitorios, 1 baño | cochera, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/8453004-Departamento-en-Venta-en-Valeria-Del-Mar-INTI-X---UF-1-PB
 - [EAP13353736] Departamento en venta en Ostende | USD 120.000 | Ostende, Niza al 682 | terreno 290 m², construido 72 m² | 1 dormitorio, 1 baño | cochera, en construcción, bajó de precio | https://www.epicrealestate.com.ar/p/13353736-Departamento-en-Venta-en-Ostende-Niza-al-682
+- [ELA8357813] Terreno en venta en Pinamar | USD 150.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4
+- [ELA8358142] Terreno en venta en Pinamar | USD 153.000 | Pinamar, Av.Libertador E/ Selene y Penelope Lote 5 | terreno 1162 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5
 - [EHO7742746] Casa en venta en Álamos | USD 179.000 | Álamos (Pinamar), De La Retama entre Nautilus y Argos al 300 | terreno 630 m², construido 150 m² | 4 dormitorios, 2 baños | cochera, antigüedad 49 años, bajó de precio | https://www.epicrealestate.com.ar/p/7742746-Casa-en-Venta-en-Alamos-De-La-Retama-entre-Nautilus-y-Argos-al-300
 - [EHO8634514] Casa en venta en Villarobles | USD 225.000 | Villarobles, Albatros 204 | terreno 1000 m², construido 190 m² | 3 dormitorios, 3 baños | cochera, antigüedad 10 años, bajó de precio | https://www.epicrealestate.com.ar/p/8634514-Casa-en-Venta-en-Villarobles-Villarobles---Albatros-204
 - [EHO6359249] Casa en venta en Senderos IV | USD 290.000 | Senderos IV (Costa Esmeralda), Barrio Senderos IV Lote 441 | terreno 970 m², construido 270 m² | 4 dormitorios, 4 baños | pileta, cochera, a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/6359249-Casa-en-Venta-en-Senderos-IV-Barrio-Senderos-IV-Lote-441

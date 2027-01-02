@@ -1,5 +1,5 @@
 Lotes en venta de USD 100.000 a USD 200.000
-Actualizado: 2027-01-01 · 13 propiedades
+Actualizado: 2027-01-02 · 13 propiedades
 Cuándo usar este archivo: Para preguntas de lotes con ese presupuesto.
 Cada línea: [código] título | precio | zona y dirección | superficies, dormitorios, baños y extras | enlace a la ficha.
 Los precios están en dólares estadounidenses (USD) y pueden cambiar.
@@ -11,9 +11,9 @@ Los precios están en dólares estadounidenses (USD) y pueden cambiar.
 - [ELA13112859] Terreno en venta en Costa Esmeralda | USD 115.000 | Costa Esmeralda, Residencial 2 lote 200 | terreno 1109 m² | a estrenar | https://www.epicrealestate.com.ar/p/13112859-Terreno-en-Venta-en-Costa-Esmeralda-Residencial-2-lote-200
 - [ELA7761402] Terreno en venta en Pinamar Norte | USD 120.000 | Pinamar Norte (Pinamar), Av. Shaw y Olimpo | terreno 1074 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/7761402-Terreno-en-Venta-en-Pinamar-Norte-Av.-Shaw-y-Olimpo
 - [ELA6345186] Terreno en venta en Bosque | USD 128.000 | Bosque (Pinamar), Av. Shaw al 4000 | terreno 1099,1 m² | pileta, a estrenar | https://www.epicrealestate.com.ar/p/6345186-Terreno-en-Venta-en-Bosque-Av.-Shaw--al-4000
+- [ELA8357813] Terreno en venta en Pinamar | USD 150.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4
 - [ELA7626291] Terreno en venta en Cariló | USD 150.000 | Cariló, Cul de Sac Gorrión al 100 | terreno 916 m² | a estrenar | https://www.epicrealestate.com.ar/p/7626291-Terreno-en-Venta-en-Carilo-Cul-de-Sac-Gorri%C3%B3n--al-100
-- [ELA8357813] Terreno en venta en Pinamar | USD 159.000 | Pinamar, Av. Del Libertador y Selene Lote 4 | terreno 1137 m² | a estrenar | https://www.epicrealestate.com.ar/p/8357813-Terreno-en-Venta-en-Pinamar-Av.-Del-Libertador-y-Selene-Lote-4
-- [ELA8358142] Terreno en venta en Pinamar | USD 162.000 | Pinamar, Av.Libertador E/ Selene y Penelope Lote 5 | terreno 1162 m² | a estrenar | https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5
+- [ELA8358142] Terreno en venta en Pinamar | USD 153.000 | Pinamar, Av.Libertador E/ Selene y Penelope Lote 5 | terreno 1162 m² | a estrenar, bajó de precio | https://www.epicrealestate.com.ar/p/8358142-Terreno-en-Venta-en-Pinamar-Av.Libertador-E/-Selene-y-Penelope-Lote-5
 - [ELA7781801] Terreno en venta en Costa Esmeralda | USD 187.000 | Costa Esmeralda, Maritimo IV | terreno 1040 m² | a estrenar | https://www.epicrealestate.com.ar/p/7781801-Terreno-en-Venta-en-Costa-Esmeralda-Maritimo-IV
 - [ELA6291026] Terreno en venta en Villarobles | USD 190.000 | Villarobles, VILLA ROBLES BRISAS al 500 | terreno 1000 m² | a estrenar | https://www.epicrealestate.com.ar/p/6291026-Terreno-en-Venta-en-Villarobles-VILLA-ROBLES-BRISAS-al-500
 - [ELA8650966] Terreno en venta en Costa Esmeralda | USD 190.000 | Costa Esmeralda, Maritimo III al 100 Costa Esmeralda | terreno 995 m² | a estrenar | https://www.epicrealestate.com.ar/p/8650966-Terreno-en-Venta-en-Costa-Esmeralda-Maritimo-III-al-100--Costa-Esmeralda

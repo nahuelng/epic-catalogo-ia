@@ -1,9 +1,9 @@
 {
- "fecha": "2027-01-01",
- "publicadas": 318,
+ "fecha": "2027-01-02",
+ "publicadas": 319,
  "porTipo": {
   "campo": 1,
-  "casa": 68,
+  "casa": 69,
   "departamento": 190,
   "depósito": 4,
   "fondo de comercio": 1,
@@ -13,8 +13,16 @@
  },
  "conProblemas": 0,
  "fallas": [],
- "nuevas": [],
- "bajas": [],
- "subas": [],
+ "nuevas": [
+  "EHO15024266"
+ ],
+ "bajas": [
+  "ELA8357813: 159000 → 150000",
+  "ELA8358142: 162000 → 153000"
+ ],
+ "subas": [
+  "EAP8060594: 136000 → 138000",
+  "EAP8062778: 136000 → 138000"
+ ],
  "retiradas": []
 }
